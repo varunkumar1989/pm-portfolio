@@ -1,8 +1,8 @@
 # Varun Kumar: Product Management Portfolio
 
-Product case studies, UX teardowns, PRDs and a system design from the Airtribe **AI-First Product Management** program (2026), mentor-evaluated. Each folder is a one-page summary: problem, research, solution, prioritisation, metrics and result.
+Product case studies, UX teardowns, PRDs and a system design from the Airtribe **AI-First Product Management** program (2026), mentor-evaluated, plus an independent case study and the products I build. Each folder is a one-page summary: problem, research, solution, prioritisation, metrics and result.
 
-These are course projects, not shipped products. Numbers marked *(target)* or *(illustrative)* are assumptions, not measured results.
+The case studies are course or independent projects, not shipped products. Numbers marked *(target)* or *(illustrative)* are assumptions, not measured results.
 
 ## Start here: four strongest
 
@@ -13,7 +13,7 @@ These are course projects, not shipped products. Numbers marked *(target)* or *(
 | 3 | [OYO: UX evaluation & redesign](oyo-ux-evaluation/) | 19 friction points across guest and owner journeys, traced to one root cause; 26-screen prototype | 5/5 |
 | 4 | [Zomato: funnel & retention](zomato-funnel-retention/) | Funnel and cohort analysis on Mixpanel demo data, KPI tree, A/B test sizing, RICE roadmap | 5/5 |
 
-## All projects
+## All Airtribe projects
 
 | Project | Type | Month | Score |
 |---------|------|-------|-------|
@@ -28,6 +28,16 @@ These are course projects, not shipped products. Numbers marked *(target)* or *(
 | [Uber: Find My Ride](uber-find-my-ride/) | Discovery case study | Sep 2026 | 5/5 |
 | [SkillOS: B2B strategy](skillos-b2b-strategy/) | 0-to-1 B2B SaaS strategy | Sep 2026 | 4/5 |
 | [Nykaa: UX analysis](nykaa-ux-analysis/) | UX teardown | Sep 2026 | 5/5 |
+
+## More case studies and builds
+
+| Project | Type | Month | Status |
+|---------|------|-------|--------|
+| [Snapdeal Promise](snapdeal-promise/) | Independent product rescue case study + prototype | Oct 2026 | Complete |
+| [PM Master Handbook](pm-master-handbook/) | Interactive PM study system, live site + 444-page PDF | Nov 2026 | Live |
+| [SkillNavora](skillnavora/) | AI learning business: WhatsApp assistant, website | 2026 | Pre-launch |
+
+WorkRadar, my AI build for the program, is listed above and has its own [repository](https://github.com/varunkumar1989/WorkRadar).
 
 ## Skills in these projects
 Product discovery · user research · RICE and phased rollout · North Star and guardrail metrics · funnel and cohort analysis · A/B test design · PRD writing · UX heuristics · system design trade-offs · AI-assisted prototyping
