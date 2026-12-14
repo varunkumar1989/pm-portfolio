@@ -14,6 +14,7 @@ Nykaa's app rates 4.7 stars, yet shoppers still hesitate between finding a produ
 - Strongest insights: discovery and product trust (ratings, reviews, product detail) work well; onboarding pop-ups, silent add-to-cart and coupons that don't fit the cart erode trust.
 
 ## Solution
+Recommendations from my working analysis (the final submission was a descriptive teardown of five journeys, three user conversations and my reflections):
 - Show item price, savings, shipping and the payable total together, before payment.
 - Simplify filters: a smaller first layer, with active filters visible and reversible.
 - Explain coupon eligibility and the best available saving beside the cart total.

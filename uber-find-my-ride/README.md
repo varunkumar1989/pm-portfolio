@@ -42,3 +42,4 @@ Shift Uber from a passive map pin to an active pickup coordinator, in-app only:
 ## Artifacts
 - Loom walkthrough: https://www.loom.com/share/da15d6cf9520446f9d7f0600e96c3930
 - Portfolio page: https://varun-pm-resume.netlify.app/projects/uber/
+- [Case study (PDF, interviewee names removed)](Uber_Find_My_Ride.pdf)

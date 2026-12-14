@@ -41,3 +41,4 @@ Companies spend heavily on training, but their LMS logs activity (courses comple
 ## Artifacts
 - Loom walkthrough: https://www.loom.com/share/7579cf7b74754560b0007a284a090b3d
 - Portfolio page: https://varun-pm-resume.netlify.app/projects/skillos/
+- [Strategy deck (PDF, 5 slides)](SkillOS_Detailed_5slide.pdf)
