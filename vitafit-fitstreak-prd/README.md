@@ -40,5 +40,3 @@ VitaFit members sign up motivated, then drift away in weeks 2 to 4: progress is 
 
 ## Artifacts
 - Loom walkthroughs: https://www.loom.com/share/a4d7e4a1a8394004b0514c9bcf2765aa and https://www.loom.com/share/19b2fd47203f425fb1a5f3ae0445679f
-- PRD and 12-slide deck: FitStreak_PRD_Varun_Kumar.pdf, FitStreak_Presentation_Varun_Kumar.pdf
-- TODO(Varun): confirm these match the final Nov 7 submission (Drive copies are older drafts) and add links.

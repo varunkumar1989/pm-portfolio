@@ -7,7 +7,6 @@
 Indian group trips are planned, paid and shared off-platform, so one booking yields one account. Hosts decline when they cannot see who is coming, and only about 12% of India's ~2.6 lakh homestays are registered: the constraint is host capability, not willingness.
 
 ## Research
-- TODO(Varun): list the research done and the source for the homestay figure.
 - The group is the acquisition lever: each group booking could create four or more verified accounts (hypothesis).
 - Unverified guest rosters drive over-occupancy disputes, which make hosts decline or cancel (hypothesis).
 
@@ -20,10 +19,8 @@ Indian group trips are planned, paid and shared off-platform, so one booking yie
 ## Prioritisation
 - Planner first: it acquires users as a by-product of a booking Airbnb already gets.
 - Every MVP has kill criteria, e.g. stop the Planner below 1.5 new accounts per board.
-- TODO(Varun): confirm the order of the other MVPs and add the "what we chose not to build" list.
 
 ## Metrics
-- TODO(Varun): add the North Star and the "one owned metric per team" mapping.
 - Planner: 4+ new accounts per group booking; board-to-booking +25% *(target)*.
 - Verified Arrival: 85% roster completion; over-occupancy disputes −50% *(target)*.
 - Host Growth Suite: 12-month host retention +25% *(target)*.
@@ -34,11 +31,7 @@ Indian group trips are planned, paid and shared off-platform, so one booking yie
 - Mentor remark (paraphrased): explained the points well with designs; the revenue model was good.
 - Honest note: course project, not shipped; all figures are targets or illustrative.
 
-## What I'd do differently
-- TODO(Varun): add 1 to 3 improvements (no mentor gaps on record).
-
 ## Artifacts
 - Clickable prototype: https://claude.ai/artifact/GvEhkmrbTrhgTRcAm6XL4e
 - Prototype build: https://airbnbindia.lovable.app/ (live: group trip planning with Plan, Arrive, Explore and After tabs)
 - Loom walkthrough: https://www.loom.com/share/6d8b555ead5b46ef82595860eea12ad9
-- Strategy PDF and slides (TODO(Varun): add to repo)

@@ -42,4 +42,3 @@ Zomato's food-delivery orders grew 13% in FY25 while customers grew 12%: frequen
 ## Artifacts
 - Interactive case study: https://claude.ai/artifact/WYQ2H3gQQzUJf9QkvpYZT2
 - Loom walkthrough: https://www.loom.com/share/9eba988b3bbb416db603c13ed693656a
-- Summary deck (9 pages), detailed report (42 pages), Mixpanel playbook (PDFs)

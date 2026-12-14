@@ -19,7 +19,6 @@ Nykaa's app rates 4.7 stars, yet shoppers still hesitate between finding a produ
 - Explain coupon eligibility and the best available saving beside the cart total.
 - Tone down promotions while a shopper searches, reviews the cart or pays.
 - Let shoppers filter reviews by concern, product variant and recency.
-- TODO(Varun): these five come from the Sep 14 draft; confirm they match the final deck.
 
 ## Prioritisation
 - Ranked the five recommendations in the order above, led by checkout and pricing clarity because it has the highest impact on purchase confidence.
@@ -27,7 +26,6 @@ Nykaa's app rates 4.7 stars, yet shoppers still hesitate between finding a produ
 
 ## Metrics
 - The analysis did not tie recommendations to product metrics; the mentor flagged this.
-- TODO(Varun): if your final deck mapped any recommendation to a metric, add it here, marked *(target)*.
 
 ## Result
 - Mentor evaluation: 5/5, marked Top submission. Mentor, paraphrased: strong AI-assisted deck and presentation, breadth and depth of journeys, clear smooth-to-frustrating step cards, and multiple user perspectives.
@@ -40,4 +38,3 @@ Nykaa's app rates 4.7 stars, yet shoppers still hesitate between finding a produ
 ## Artifacts
 - Loom walkthrough: https://www.loom.com/share/fa1a2644bd7c4e9aa8ec3f197caac644
 - Portfolio page: https://varun-pm-resume.netlify.app/projects/nykaa/
-- TODO(Varun): add the final submitted deck. The Drive PDFs and the PDF linked from the portfolio page are an earlier haircare-journey draft with placeholder interview slides, not the sunscreen and Cetaphil version.

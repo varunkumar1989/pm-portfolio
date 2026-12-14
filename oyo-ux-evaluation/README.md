@@ -42,4 +42,3 @@ OYO's travellers and hotel owners lose trust at the same moment: when the app sa
 ## Artifacts
 - Live prototype: https://oyo-varun-v3.netlify.app/
 - Loom walkthroughs: https://www.loom.com/share/3367fa55e15549b79bb7bd8740b8b7c6 and https://www.loom.com/share/c24c4fa6c69940acac5edeaab105b5de
-- TODO(Varun): add the 10-page deck PDF after checking all owner screenshots are fully redacted.

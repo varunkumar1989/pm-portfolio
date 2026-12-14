@@ -32,11 +32,8 @@ PulseReel, a fictional short-video app for 60M young Indian users, ranks for eng
 - Honest note: course project, not shipped; company and cases are fictional; numbers are targets or illustrative unless stated.
 
 ## What I'd do differently
-- TODO(Varun): add mentor feedback once evaluated.
 - From the PRD: staffing and case volumes are assumptions, so the backtest and shadow mode must prove them first.
 
 ## Artifacts
 - [Live demo and PRD site](https://lucky-elf-ab851c.netlify.app/)
 - [Loom walkthrough](https://www.loom.com/share/96e83ce473df44f2a7eb7dd62be6dca1)
-- PulseReel_Flashpoint_Brief_5pg_Varun_Kumar.pdf and PulseReel_Flashpoint_Detailed_PRD_Varun_Kumar.pdf.
-- TODO(Varun): add both PDFs to this folder and link them here.

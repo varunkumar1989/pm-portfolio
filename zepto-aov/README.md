@@ -28,7 +28,6 @@ Three fixes at the three moments baskets stall:
 - North Star: AOV uplift, +15 to 20% *(target)*.
 - Supporting: attach rate, items per order, incremental margin, repeat rate.
 - Guardrail: session-to-order drop-off; transparent price and a clear skip protect speed.
-- TODO(Varun): confirm sources for the ₹480 AOV target, 5% cohort rollout and guardrails (protect order frequency, welcome small orders, no dark patterns).
 
 ## Result
 - Mentor evaluation: 5/5 on all five criteria (interview depth, relevance, RICE rigour, Loom communication, clarity); Top submission. Mentor noted a polished deck, out-of-the-box ideas and strong competitor comparison.
@@ -41,4 +40,3 @@ Three fixes at the three moments baskets stall:
 ## Artifacts
 - Loom walkthrough: https://www.loom.com/share/c400097ef5e64af4a2bd5c267bf121ce
 - Portfolio page: https://varun-pm-resume.netlify.app/projects/zepto/
-- Deck: Zepto_AOV_Assignment_Varun_Kumar_Compact_6_Slides.pdf, plus companion report

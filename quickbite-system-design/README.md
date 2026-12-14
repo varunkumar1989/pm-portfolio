@@ -38,5 +38,3 @@ QuickBite, a food-delivery app (case scenario), must grow from 5,000 to 20 lakh 
 ## Artifacts
 - [Interactive prototype](https://claude.ai/artifact/RAeU9BWDrSQ2PaH6ysJDqa): one order traced hop by hop, four simulators (load balancing, cache stampede, replica lag, stateful login), four incident drills.
 - [Loom walkthrough](https://www.loom.com/share/238bc0d0500640389afe97c80ccf53a2)
-- QuickBite_Brief_Varun_Kumar.pdf (10 pages) and QuickBite_Detailed_Brief_Varun_Kumar.pdf (18 pages).
-- TODO(Varun): add both PDFs to this folder and link them here.
