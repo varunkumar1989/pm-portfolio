@@ -36,8 +36,10 @@ The case studies are course or independent projects, not shipped products. Numbe
 | [Snapdeal Promise](snapdeal-promise/) | Independent product rescue case study + prototype | Oct 2026 | Complete |
 | [PM Master Handbook](pm-master-handbook/) | Interactive PM study system, live site + 444-page PDF | Nov 2026 | Live |
 | [SkillNavora](skillnavora/) | AI learning business: WhatsApp assistant, website | 2026 | Pre-launch |
+| [Case studies collection](case-studies-collection/) | Full files for OYO, Zomato, Noon, Klook, Slack, Nykaa, Uber, Zepto, SkillOS: decks, reports, prototypes | 2026 | Complete |
+| [Resume site and deployed case studies](deployed-resume-site/) | Source of the resume and case-study website, plus a ready-to-upload Netlify zip | 2026 | Live |
 
-WorkRadar, my AI build for the program, is listed above and has its own [repository](https://github.com/varunkumar1989/WorkRadar).
+WorkRadar, my AI build for the program, is listed above and has its own [repository](https://github.com/varunkumar1989/Work-radar).
 
 ## Skills in these projects
 Product discovery · user research · RICE and phased rollout · North Star and guardrail metrics · funnel and cohort analysis · A/B test design · PRD writing · UX heuristics · system design trade-offs · AI-assisted prototyping
