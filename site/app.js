@@ -40,7 +40,8 @@ function home() {
   <section id="builds" class="band"><div class="wrap">
     <div class="head"><h2>AI builds</h2><p>Working products I designed and built with AI tools, from the idea and PRD to a live app.</p></div>
     <div class="grid">${BUILDS.map(b => `
-      <div class="card click" data-href="${esc(b.links[0][1])}"><div class="meta"><span>${esc(b.tag)}</span></div><h3>${esc(b.name)}</h3><p>${esc(b.what)}</p><div class="foot">${linkRow(b.links)}</div></div>`).join("")}</div>
+      <div class="card click" data-href="${esc(b.links[0][1])}"><div class="meta"><span>${esc(b.tag)}</span></div><h3>${esc(b.name)}</h3><p>${esc(b.what)}</p><div class="foot">${linkRow(b.links)}</div></div>`).join("")}
+      <div class="card soon"><div class="meta"><span>Coming January 2027</span></div><h3>More projects coming soon</h3><p>New AI products and tools I am building now. Check back in January.</p></div></div>
   </div></section>
 
   <section id="more"><div class="wrap">
@@ -50,7 +51,7 @@ function home() {
   </div></section>
 
   <section id="experience" class="band"><div class="wrap">
-    <div class="head"><h2>Experience</h2><p>15 years across operations, analytics and business analysis.</p><a class="btn" href="${P.resume}" download>Download resume (PDF)</a></div>
+    <div class="head"><h2>Experience</h2><p>15+ years across operations, analytics and business analysis.</p><a class="btn" href="${P.resume}" download>Download resume (PDF)</a></div>
     <div class="jobs">${JOBS.map(j => `
       <div class="job"><div><h3>${esc(j.org)}</h3><div class="when">${esc(j.when)}</div></div>
       <div>${j.roles.map(([r,d]) => `<div class="role"><h4>${esc(r)}</h4><p>${esc(d)}</p></div>`).join("")}</div></div>`).join("")}</div>

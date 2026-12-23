@@ -107,3 +107,6 @@ aside .links{flex-direction:column;gap:2px}
 
 .card.click{cursor:pointer}.card.click:hover{transform:translateY(-3px);border-color:var(--blue);box-shadow:0 12px 30px rgba(20,42,85,.12)}
 .head .btn{color:var(--blue)}
+
+.card.soon{border:2px dashed var(--line);background:transparent;justify-content:center;text-align:left}
+.card.soon h3{color:var(--blue)}

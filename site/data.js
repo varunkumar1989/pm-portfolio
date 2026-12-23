@@ -4,7 +4,7 @@ const GH = "https://github.com/varunkumar1989/pm-portfolio/blob/main/";
 const PROFILE = {
   name: "Varun Kumar",
   role: "Product Manager · Senior Business Analyst",
-  line: "I turn customer problems into product decisions, backed by 15 years in operations and analytics, 11+ of them at American Express.",
+  line: "I turn customer problems into product decisions, backed by 15+ years in operations and analytics, 11+ of them at American Express.",
   status: "Open to Product Manager, AI Product Manager, APM and Senior Business Analyst roles",
   email: "varun.kumar44@yahoo.com",
   phone: "+91 95829 37173",
@@ -17,7 +17,7 @@ const PROFILE = {
 };
 
 const STATS = [
-  ["15", "years in operations and analytics", "experience"],
+  ["15+", "years in operations and analytics", "experience"],
   ["11+", "years at American Express", "experience"],
   ["8 of 10", "mentor-scored projects at 5/5", "work"],
   ["6", "Top submission tags from the mentor", "work"]
@@ -265,6 +265,8 @@ const AIRTRIBE = [
   }
 ];
 
+// To add a new project or tool: copy one line below, change name, what, tag and links, and save.
+// The first link opens when someone clicks the card. A "More projects coming soon" card always shows last.
 const BUILDS = [
   { name: "WorkRadar", what: "AI work-prioritisation dashboard for managers. Fixed rules rank the work; AI writes only a checked morning brief.", tag: "Airtribe build · Dec 2026", links: [["Live app", "https://work-radar-jxzu.vercel.app/work-radar-v2/"], ["Code", "https://github.com/varunkumar1989/Work-radar"], ["Case study", "#workradar"]] },
   { name: "ThikanawithAI", what: "Trip-to-stay recommender: describe a trip in English or Hinglish and get a scored, explained shortlist of stays. Rules rank, you decide.", tag: "Personal build", links: [["Live app", "https://thikana-phi.vercel.app"], ["Code", "https://github.com/varunkumar1989/Thikana"]] },
@@ -290,11 +292,11 @@ const MORE = [
 const JOBS = [
   { org: "American Express", when: "Jul 2015 to present · Gurugram", roles: [
     ["Lead Account Analyst, Global New Accounts · Dec 2025 to present", "Leads root cause analysis on recurring customer issues, forecasts call and chat volumes for staffing, drives automation projects, owns chat and call flows, and trains teams on process changes. Works on AML reviews, fraud risk assessments and time-sensitive verification."],
-    ["Analyst, Canada and US Market Operations (business analysis) · Nov 2018 to Dec 2025", "Worked with the GBI team on the American Express Canada website: requirements gathering, process mapping, gap analysis, user stories, BRDs and stakeholder management."],
+    ["Analyst, Operations (Canada and US markets) · Nov 2018 to Dec 2025", "Worked with the GBI team on the American Express Canada website: requirements gathering, process mapping, gap analysis, user stories, BRDs and stakeholder management."],
     ["Chat Operations, US market · Jul 2015 to Nov 2018", "Supported US card members through chat and complaint resolution, and monitored chat volumes, trends and exceptions across calling, chat and back-office teams."]
   ]},
-  { org: "FIS Global (Vodafone UK account)", when: "2014 to Jul 2015 · Gurugram", roles: [["Senior Associate, operations", "Handled customer calls, chats and back-office support for UK telecom customers."]] },
-  { org: "iEnergizer", when: "4 years", roles: [["Chat specialist, upselling and service", "Handled customer chats focused on upselling and service."]] }
+  { org: "FIS Global (Vodafone UK account)", when: "2014 to Jul 2015 · Gurugram", roles: [["Senior Associate", "Handled customer calls, chats and back-office support for UK telecom customers."]] },
+  { org: "iEnergizer", when: "4 years", roles: [["Customer Service Specialist", "Handled customer chats for service requests and upselling."]] }
 ];
 
 const SKILLS = [
