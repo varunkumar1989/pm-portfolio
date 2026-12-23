@@ -1,0 +1,4 @@
+# Netlify: publish the portfolio from the site folder (no build step)
+[build]
+  base = "site"
+  publish = "."
