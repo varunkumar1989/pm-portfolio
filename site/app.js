@@ -17,14 +17,14 @@ function home() {
       <p class="role">${esc(P.role)}</p>
       <p class="line">${esc(P.line)}</p>
       <span class="open">${esc(P.status)}</span>
-      <div class="cta"><a class="btn solid" href="#" data-go="work">See my case studies</a><a class="btn" href="${P.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="${P.github}" target="_blank" rel="noopener">GitHub</a></div>
+      <div class="cta"><a class="btn solid" href="#" data-go="work">See my case studies</a><a class="btn" href="${P.resume}" download>Download resume</a><a class="btn" href="${P.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="${P.github}" target="_blank" rel="noopener">GitHub</a></div>
     </div>
     <div class="pic"><img src="assets/profile.png" alt="Portrait of Varun Kumar">
       <div class="chip a"><b>${scored.filter(p=>p.score===5).length}/${scored.length}</b>projects scored 5/5</div>
       <div class="chip b"><b>11+ yrs</b>American Express</div>
     </div>
   </div></header>
-  <div class="wrap stats">${STATS.map(([n,t]) => `<div><b>${esc(n)}</b><span>${esc(t)}</span></div>`).join("")}</div>
+  <div class="wrap stats">${STATS.map(([n,t,go]) => `<a href="#" data-go="${go}"><b>${esc(n)}</b><span>${esc(t)}</span></a>`).join("")}</div>
 
   <section id="work"><div class="wrap">
     <div class="head"><h2>Product case studies</h2><p>Twelve projects from Airtribe's AI-First Product Management program, each reviewed by a mentor. Open any card for the full assignment brief, the rubric with my scores, what I did, feedback and every file.</p></div>
@@ -40,17 +40,17 @@ function home() {
   <section id="builds" class="band"><div class="wrap">
     <div class="head"><h2>AI builds</h2><p>Working products I designed and built with AI tools, from the idea and PRD to a live app.</p></div>
     <div class="grid">${BUILDS.map(b => `
-      <div class="card"><div class="meta"><span>${esc(b.tag)}</span></div><h3>${esc(b.name)}</h3><p>${esc(b.what)}</p><div class="foot">${linkRow(b.links)}</div></div>`).join("")}</div>
+      <div class="card click" data-href="${esc(b.links[0][1])}"><div class="meta"><span>${esc(b.tag)}</span></div><h3>${esc(b.name)}</h3><p>${esc(b.what)}</p><div class="foot">${linkRow(b.links)}</div></div>`).join("")}</div>
   </div></section>
 
   <section id="more"><div class="wrap">
     <div class="head"><h2>More case studies</h2><p>Independent product rescues and UX evaluations, not affiliated with the companies named.</p></div>
     <div class="grid">${MORE.map(b => `
-      <div class="card"><div class="meta"><span>${esc(b.tag)}</span></div><h3>${esc(b.name)}</h3><p>${esc(b.what)}</p><div class="foot">${linkRow(b.links)}</div></div>`).join("")}</div>
+      <div class="card click" data-href="${esc(b.links[0][1])}"><div class="meta"><span>${esc(b.tag)}</span></div><h3>${esc(b.name)}</h3><p>${esc(b.what)}</p><div class="foot">${linkRow(b.links)}</div></div>`).join("")}</div>
   </div></section>
 
   <section id="experience" class="band"><div class="wrap">
-    <div class="head"><h2>Experience</h2><p>18 years across customer operations, analytics and business analysis.</p></div>
+    <div class="head"><h2>Experience</h2><p>15 years across operations, analytics and business analysis.</p><a class="btn" href="${P.resume}" download>Download resume (PDF)</a></div>
     <div class="jobs">${JOBS.map(j => `
       <div class="job"><div><h3>${esc(j.org)}</h3><div class="when">${esc(j.when)}</div></div>
       <div>${j.roles.map(([r,d]) => `<div class="role"><h4>${esc(r)}</h4><p>${esc(d)}</p></div>`).join("")}</div></div>`).join("")}</div>
@@ -100,7 +100,7 @@ function detail(p) {
 const footer = () => `<footer id="contact"><div class="wrap">
   <h2>Let's talk</h2>
   <p>I'm looking for Product Manager, AI Product Manager, APM and Senior Business Analyst roles, ideally in fintech and BFSI. Email ${esc(P.email)} or call ${esc(P.phone)}.</p>
-  <div class="cta"><a class="btn solid" href="mailto:${esc(P.email)}">Email me</a><a class="btn" href="${P.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="${P.github}" target="_blank" rel="noopener">GitHub</a></div>
+  <div class="cta"><a class="btn solid" href="mailto:${esc(P.email)}">Email me</a><a class="btn" href="${P.resume}" download>Resume (PDF)</a><a class="btn" href="${P.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="${P.github}" target="_blank" rel="noopener">GitHub</a></div>
   <small>© 2026 ${esc(P.name)} · ${esc(P.location)}</small>
 </div></footer>`;
 
@@ -114,6 +114,8 @@ function render() {
 }
 let pending = null;
 document.addEventListener("click", e => {
+  const c = e.target.closest(".card.click");
+  if (c && !e.target.closest("a")) { const u = c.dataset.href; if (u.startsWith("#")) location.hash = u; else window.open(u, "_blank", "noopener"); return; }
   const a = e.target.closest("[data-go]");
   if (!a) return;
   e.preventDefault();

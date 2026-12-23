@@ -4,21 +4,23 @@ const GH = "https://github.com/varunkumar1989/pm-portfolio/blob/main/";
 const PROFILE = {
   name: "Varun Kumar",
   role: "Product Manager · Senior Business Analyst",
-  line: "I turn customer problems into product decisions, backed by 18 years on the front line of customer operations, 11+ of them at American Express.",
+  line: "I turn customer problems into product decisions, backed by 15 years in operations and analytics, 11+ of them at American Express.",
   status: "Open to Product Manager, AI Product Manager, APM and Senior Business Analyst roles",
   email: "varun.kumar44@yahoo.com",
   phone: "+91 95829 37173",
   linkedin: "https://www.linkedin.com/in/varun-pm01",
   github: "https://github.com/varunkumar1989",
   repo: "https://github.com/varunkumar1989/pm-portfolio",
-  location: "Gurugram, India"
+  location: "Gurugram, India",
+  site: "https://varun-kumar-portfolio-kohl.vercel.app",
+  resume: "assets/Varun_Kumar_Resume.pdf"
 };
 
 const STATS = [
-  ["18", "years in customer operations and analytics"],
-  ["11+", "years at American Express"],
-  ["8 of 10", "mentor-scored projects at 5/5"],
-  ["6", "Top submission tags from the mentor"]
+  ["15", "years in operations and analytics", "experience"],
+  ["11+", "years at American Express", "experience"],
+  ["8 of 10", "mentor-scored projects at 5/5", "work"],
+  ["6", "Top submission tags from the mentor", "work"]
 ];
 
 // Airtribe AI-First Product Management, Cohort 43 (2026). Rubrics and scores copied from the Airtribe dashboard.
@@ -286,12 +288,12 @@ const MORE = [
 ];
 
 const JOBS = [
-  { org: "American Express", when: "2015 to present · Gurugram", roles: [
-    ["Lead Account Analyst, Global New Accounts", "Leads root cause analysis on recurring customer issues, forecasts call and chat volumes for staffing, drives automation projects, owns chat and call flows, and trains teams on process changes. Works on AML reviews, fraud risk assessments and time-sensitive verification."],
-    ["Analyst, Canada Servicing (business analysis)", "Worked with the GBI team on the American Express Canada website: requirements gathering, process mapping, gap analysis, user stories, BRDs and stakeholder management."],
-    ["Analyst, Chat Operations (US market)", "Monitored chat volumes, trends and exceptions across calling, chat and back-office teams."]
+  { org: "American Express", when: "Jul 2015 to present · Gurugram", roles: [
+    ["Lead Account Analyst, Global New Accounts · Dec 2025 to present", "Leads root cause analysis on recurring customer issues, forecasts call and chat volumes for staffing, drives automation projects, owns chat and call flows, and trains teams on process changes. Works on AML reviews, fraud risk assessments and time-sensitive verification."],
+    ["Analyst, Canada and US Market Operations (business analysis) · Nov 2018 to Dec 2025", "Worked with the GBI team on the American Express Canada website: requirements gathering, process mapping, gap analysis, user stories, BRDs and stakeholder management."],
+    ["Chat Operations, US market · Jul 2015 to Nov 2018", "Supported US card members through chat and complaint resolution, and monitored chat volumes, trends and exceptions across calling, chat and back-office teams."]
   ]},
-  { org: "FIS (Vodafone UK account)", when: "", roles: [["Operations, calls and chat", "Handled customer calls and chats for UK telecom customers."]] },
+  { org: "FIS Global (Vodafone UK account)", when: "2014 to Jul 2015 · Gurugram", roles: [["Senior Associate, operations", "Handled customer calls, chats and back-office support for UK telecom customers."]] },
   { org: "iEnergizer", when: "4 years", roles: [["Chat specialist, upselling and service", "Handled customer chats focused on upselling and service."]] }
 ];
 
