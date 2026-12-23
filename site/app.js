@@ -17,7 +17,7 @@ function home() {
       <p class="role">${esc(P.role)}</p>
       <p class="line">${esc(P.line)}</p>
       <span class="open">${esc(P.status)}</span>
-      <div class="cta"><a class="btn solid" href="#" data-go="work">See my case studies</a><a class="btn" href="${P.resume}" download>Download resume</a><a class="btn" href="${P.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="${P.github}" target="_blank" rel="noopener">GitHub</a></div>
+      <div class="cta"><a class="btn solid" href="#" data-go="work">See my case studies</a><a class="btn" href="${P.resume}" download>Download resume</a><a class="btn" href="${P.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="${P.repo}" target="_blank" rel="noopener">Case files on GitHub</a></div>
     </div>
     <div class="pic"><img src="assets/profile.png" alt="Portrait of Varun Kumar">
       <div class="chip a"><b>${scored.filter(p=>p.score===5).length}/${scored.length}</b>projects scored 5/5</div>
@@ -101,7 +101,7 @@ function detail(p) {
 const footer = () => `<footer id="contact"><div class="wrap">
   <h2>Let's talk</h2>
   <p>I'm looking for Product Manager, AI Product Manager, APM and Senior Business Analyst roles, ideally in fintech and BFSI. Email ${esc(P.email)} or call ${esc(P.phone)}.</p>
-  <div class="cta"><a class="btn solid" href="mailto:${esc(P.email)}">Email me</a><a class="btn" href="${P.resume}" download>Resume (PDF)</a><a class="btn" href="${P.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="${P.github}" target="_blank" rel="noopener">GitHub</a></div>
+  <div class="cta"><a class="btn solid" href="mailto:${esc(P.email)}">Email me</a><a class="btn" href="${P.resume}" download>Resume (PDF)</a><a class="btn" href="${P.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="${P.repo}" target="_blank" rel="noopener">Case files on GitHub</a></div>
   <small>© 2026 ${esc(P.name)} · ${esc(P.location)}</small>
 </div></footer>`;
 

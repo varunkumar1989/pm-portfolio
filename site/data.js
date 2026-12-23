@@ -9,7 +9,6 @@ const PROFILE = {
   email: "varun.kumar44@yahoo.com",
   phone: "+91 95829 37173",
   linkedin: "https://www.linkedin.com/in/varun-pm01",
-  github: "https://github.com/varunkumar1989",
   repo: "https://github.com/varunkumar1989/pm-portfolio",
   location: "Gurugram, India",
   site: "https://varun-kumar-portfolio-kohl.vercel.app",
