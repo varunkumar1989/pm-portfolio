@@ -13,7 +13,7 @@ function home() {
   return `
   <header class="hero"><div class="wrap">
     <div>
-      <h1>${esc(P.name)}</h1>
+      <h1>${esc(P.name)}<span>.</span></h1>
       <p class="role">${esc(P.role)}</p>
       <p class="line">${esc(P.line)}</p>
       <span class="open">${esc(P.status)}</span>
