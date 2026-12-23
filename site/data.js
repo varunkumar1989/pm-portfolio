@@ -294,7 +294,7 @@ const JOBS = [
   { org: "American Express", when: "Jul 2015 to present · Gurugram", roles: [
     ["Lead Account Analyst, Global New Accounts · Dec 2025 to present", "Leads root cause analysis on recurring customer issues, forecasts call and chat volumes for staffing, drives automation projects, owns chat and call flows, and trains teams on process changes. Works on AML reviews, fraud risk assessments and time-sensitive verification."],
     ["Analyst, Operations (Canada and US markets) · Nov 2018 to Dec 2025", "Worked with the GBI team on the American Express Canada website: requirements gathering, process mapping, gap analysis, user stories, BRDs and stakeholder management."],
-    ["Chat Operations, US market · Jul 2015 to Nov 2018", "Supported US card members through chat and complaint resolution, and monitored chat volumes, trends and exceptions across calling, chat and back-office teams."]
+    ["Analyst, Chat Operations (US market) · Jul 2015 to Nov 2018", "Supported US card members through chat and complaint resolution, and monitored chat volumes, trends and exceptions across calling, chat and back-office teams."]
   ]},
   { org: "FIS Global (Vodafone UK account)", when: "2014 to Jul 2015 · Gurugram", roles: [["Senior Associate", "Handled customer calls, chats and back-office support for UK telecom customers."]] },
   { org: "iEnergizer", when: "4 years", roles: [["Customer Service Specialist", "Handled customer chats for service requests and upselling."]] }
