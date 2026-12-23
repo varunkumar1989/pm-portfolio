@@ -2,7 +2,9 @@
 
 | What | Link |
 |---|---|
-| Live resume site | [final-varun-resume.netlify.app](https://final-varun-resume.netlify.app) |
+| Current resume (PDF) | [resume/Varun_Kumar_Resume.pdf](../../resume/Varun_Kumar_Resume.pdf) |
+| Resume and case-study website | [varun-resume-pm.netlify.app](https://varun-resume-pm.netlify.app) |
+| Portfolio website | [varun-kumar-portfolio-kohl.vercel.app](https://varun-kumar-portfolio-kohl.vercel.app) |
 | Resume repository (site source and Netlify zip) | [varunkumar1989/Resume](https://github.com/varunkumar1989/pm-portfolio/tree/main/deployed-resume-site) |
 | Resume page (Claude artifact) | [Open](https://claude.ai/artifact/5KQ9ZnahDY4vX5mSAvBNho) |
 | All case studies (Claude artifact) | [Open](https://claude.ai/artifact/LSjCZrSgrP9G5gLKr24vPw) |

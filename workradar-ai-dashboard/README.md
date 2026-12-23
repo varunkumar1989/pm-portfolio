@@ -1,6 +1,6 @@
 # Work Radar: what needs a manager first, and why
 
-> **Airtribe AI-First Product Management · December 2026 · In progress (due Dec 19 2026)**
+> **Airtribe AI-First Product Management · December 2026 · Submitted, awaiting score**
 > Type: Product build (PRD + UX design + AI workflow + working app) · Solo
 
 ## Problem
@@ -23,7 +23,7 @@ Users trust a visible, fixed set of rules more than an order chosen by AI. The p
 - [AI Workflow (PDF)](WorkRadar-AI-Workflow.pdf)
 
 ## Status
-In progress; the mentor score will be added after evaluation. All people, companies and messages in the demo are made up.
+Submitted; the mentor score will be added after evaluation. All people, companies and messages in the demo are made up.
 
 ## Links
 - Live app: https://work-radar-jxzu.vercel.app

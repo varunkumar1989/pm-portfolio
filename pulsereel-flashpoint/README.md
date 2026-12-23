@@ -1,6 +1,6 @@
 # PulseReel Flashpoint: telling a mobilizing rumour apart from an ordinary viral reel
 
-> **Airtribe AI-First Product Management · December 2026 · Mentor score: pending**
+> **Airtribe AI-First Product Management · December 2026 · Mentor score: 5/5 · Top submission**
 > Type: PRD · Solo
 
 ## Problem
@@ -28,7 +28,7 @@ PulseReel, a fictional short-video app for 60M young Indian users, ranks for eng
 - Backtest bar: recall ≥ 90% at precision ≥ 70% *(target)*. Case volumes are planning assumptions *(illustrative)*.
 
 ## Result
-- Evaluation pending (submitted Dec 13 2026).
+- Evaluated 5/5 on every rubric line, tagged Top submission.
 - Honest note: course project, not shipped; company and cases are fictional; numbers are targets or illustrative unless stated.
 
 ## What I'd do differently
