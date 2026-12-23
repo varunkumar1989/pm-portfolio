@@ -44,7 +44,7 @@ Still slips through: other people's names in the text ("agent Sameer") and place
 | Severity | 13/15 (87%) |
 | All three | 13/15 (87%) |
 
-The 15 reference labels came from a second AI model, not from hand labelling. Two models tend to agree more often than a model and a person, so these numbers are likely optimistic. The two misses: a sarcastic logout complaint rated high severity instead of medium, and mixed feedback ("instant recharge, but cashback took a week") read as fully negative.
+The 15 labels were drafted by a second AI model, then checked row by row and confirmed by hand. Because the starting draft came from an AI, these numbers may still be a little optimistic. The two misses: a sarcastic logout complaint rated high severity instead of medium, and mixed feedback ("instant recharge, but cashback took a week") read as fully negative.
 
 ## Build issues worth knowing
 - **Groq free tier:** 10 requests a minute and 100 a day per model. A 10 s pause, 3 retries and a backup model with its own allowance keep a 40-row run inside the limits.
