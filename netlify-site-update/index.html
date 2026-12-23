@@ -1,0 +1,1722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Varun Kumar | Product Manager &amp; Business Analyst</title>
+<meta name="description" content="Varun Kumar: Product Manager and Senior Business Analyst with 15+ years in operations and analytics, including 11+ years at American Express.">
+
+<script>
+  /* ==========================================================
+     EDIT YOUR LINKS HERE
+     Each case study opens its project page, which embeds
+     the PDF from case-studies/, e.g.
+     zepto: "projects/zepto/index.html"
+     ========================================================== */
+  window.SITE_LINKS = {
+    caseStudies: {
+      zepto:  "projects/zepto/index.html",
+      uber:   "projects/uber/index.html",
+      nykaa:  "projects/nykaa/index.html",
+      skillos:"projects/skillos/index.html"
+    },
+    resume:   "Varun_Kumar_Resume.pdf",
+    email:    "varun.kumar44@yahoo.com",
+    linkedin: "https://www.linkedin.com/in/varun-pm01"
+  };
+
+  /* Apply saved theme before paint to avoid a flash */
+  (function () {
+    try {
+      var t = localStorage.getItem("vk-theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+    document.documentElement.classList.add("js");
+  })();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy: #1F3864;
+    --navy-deep: #15284A;
+    --amber: #E9A23B;
+    --amber-strong: #C9831B;
+    --amber-soft: #FDF3E3;
+
+    --bg: #FFFFFF;
+    --bg-alt: #F5F7FB;
+    --surface: #FFFFFF;
+    --text: #1A2233;
+    --text-muted: #5A6478;
+    --border: #E2E7F0;
+    --heading: #1F3864;
+    --tag-bg: #EEF2F9;
+    --tag-text: #1F3864;
+    --header-bg: rgba(255, 255, 255, 0.88);
+    --shadow: 0 1px 2px rgba(20, 35, 70, 0.06), 0 4px 16px rgba(20, 35, 70, 0.06);
+    --shadow-hover: 0 4px 10px rgba(20, 35, 70, 0.08), 0 16px 40px rgba(20, 35, 70, 0.12);
+
+    --radius: 14px;
+    --maxw: 1140px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0E1626;
+      --bg-alt: #121C30;
+      --surface: #17233B;
+      --text: #E4E9F2;
+      --text-muted: #A0AABD;
+      --border: #26344F;
+      --heading: #F1F4FA;
+      --tag-bg: #1F2E4C;
+      --tag-text: #C9D5EC;
+      --amber-soft: #2E2516;
+      --header-bg: rgba(14, 22, 38, 0.86);
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 16px rgba(0, 0, 0, 0.25);
+      --shadow-hover: 0 4px 10px rgba(0, 0, 0, 0.35), 0 16px 40px rgba(0, 0, 0, 0.4);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0E1626;
+    --bg-alt: #121C30;
+    --surface: #17233B;
+    --text: #E4E9F2;
+    --text-muted: #A0AABD;
+    --border: #26344F;
+    --heading: #F1F4FA;
+    --tag-bg: #1F2E4C;
+    --tag-text: #C9D5EC;
+    --amber-soft: #2E2516;
+    --header-bg: rgba(14, 22, 38, 0.86);
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 16px rgba(0, 0, 0, 0.25);
+    --shadow-hover: 0 4px 10px rgba(0, 0, 0, 0.35), 0 16px 40px rgba(0, 0, 0, 0.4);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body {
+    margin: 0;
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+    transition: background-color .3s ease, color .3s ease;
+  }
+  img, svg { display: block; }
+  a { color: inherit; }
+  h1, h2, h3, h4 { color: var(--heading); line-height: 1.2; margin: 0; letter-spacing: -0.01em; }
+  p { margin: 0; }
+  ul { margin: 0; padding: 0; list-style: none; }
+
+  .container { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+  section { padding: 96px 0; }
+  section.alt { background: var(--bg-alt); }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--amber-strong);
+    margin-bottom: 10px;
+  }
+  :root[data-theme="dark"] .eyebrow { color: var(--amber); }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .eyebrow { color: var(--amber); } }
+
+  .section-title { font-size: clamp(28px, 4vw, 38px); font-weight: 800; margin-bottom: 14px; }
+  .section-lead { color: var(--text-muted); max-width: 640px; font-size: 17px; }
+  .section-head { margin-bottom: 48px; }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 13px 24px; border-radius: 10px;
+    font: inherit; font-weight: 600; font-size: 15px;
+    text-decoration: none; cursor: pointer; border: 2px solid transparent;
+    transition: transform .2s ease, background-color .2s ease, color .2s ease, border-color .2s ease, box-shadow .2s ease;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+  .btn-primary { background: var(--amber); color: #1A1406; }
+  .btn-primary:hover { background: #F2B252; box-shadow: 0 8px 24px rgba(233, 162, 59, .35); }
+  .btn-outline { border-color: rgba(255,255,255,.55); color: #fff; }
+  .btn-outline:hover { background: rgba(255,255,255,.1); border-color: #fff; }
+  .btn-navy { background: var(--navy); color: #fff; }
+  .btn-navy:hover { background: var(--navy-deep); box-shadow: 0 8px 24px rgba(31, 56, 100, .3); }
+  .btn-ghost { border-color: var(--border); color: var(--heading); background: transparent; }
+  .btn-ghost:hover { border-color: var(--amber); color: var(--amber-strong); }
+  .btn svg { width: 18px; height: 18px; }
+
+  /* ---------- Header ---------- */
+  .site-header {
+    position: sticky; top: 0; z-index: 100;
+    background: var(--header-bg);
+    backdrop-filter: saturate(160%) blur(12px);
+    -webkit-backdrop-filter: saturate(160%) blur(12px);
+    border-bottom: 1px solid transparent;
+    transition: border-color .3s ease, box-shadow .3s ease, background-color .3s ease;
+  }
+  .site-header.scrolled { border-bottom-color: var(--border); box-shadow: 0 2px 12px rgba(20,35,70,.06); }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .logo {
+    display: flex; align-items: center; gap: 10px;
+    font-weight: 800; font-size: 18px; color: var(--heading); text-decoration: none;
+  }
+  .logo-mark {
+    width: 36px; height: 36px; border-radius: 9px;
+    background: var(--navy); color: var(--amber);
+    display: grid; place-items: center; font-size: 15px; letter-spacing: .02em;
+  }
+  .nav-links { display: flex; align-items: center; gap: 4px; }
+  .nav-links a {
+    text-decoration: none; font-size: 15px; font-weight: 500; color: var(--text-muted);
+    padding: 8px 12px; border-radius: 8px; transition: color .2s, background-color .2s;
+  }
+  .nav-links a:hover, .nav-links a.active { color: var(--heading); background: var(--tag-bg); }
+  .nav-actions { display: flex; align-items: center; gap: 8px; }
+  .icon-btn {
+    width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--heading); cursor: pointer;
+    display: grid; place-items: center; transition: border-color .2s, transform .2s;
+  }
+  .icon-btn:hover { border-color: var(--amber); transform: translateY(-1px); }
+  .icon-btn svg { width: 19px; height: 19px; }
+  .theme-toggle .sun { display: none; }
+  :root[data-theme="dark"] .theme-toggle .sun { display: block; }
+  :root[data-theme="dark"] .theme-toggle .moon { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .sun { display: block; }
+    :root:not([data-theme="light"]) .theme-toggle .moon { display: none; }
+  }
+  .menu-toggle { display: none; }
+  .menu-toggle .close { display: none; }
+  .menu-open .menu-toggle .close { display: block; }
+  .menu-open .menu-toggle .burger { display: none; }
+
+  @media (max-width: 860px) {
+    .menu-toggle { display: grid; }
+    .nav-links {
+      position: absolute; top: 68px; left: 0; right: 0;
+      flex-direction: column; align-items: stretch; gap: 2px;
+      padding: 12px 16px 20px;
+      background: var(--bg); border-bottom: 1px solid var(--border);
+      box-shadow: 0 12px 24px rgba(20,35,70,.1);
+      transform: translateY(-8px); opacity: 0; visibility: hidden;
+      transition: transform .25s ease, opacity .25s ease, visibility .25s;
+    }
+    .menu-open .nav-links { transform: translateY(0); opacity: 1; visibility: visible; }
+    .nav-links a { padding: 12px 14px; font-size: 16px; }
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative; overflow: hidden;
+    background: linear-gradient(135deg, #1F3864 0%, #16294B 60%, #0F1E39 100%);
+    color: #fff;
+    padding: 120px 0 130px;
+  }
+  .hero::before, .hero::after {
+    content: ""; position: absolute; border-radius: 50%; pointer-events: none;
+  }
+  .hero::before {
+    width: 520px; height: 520px; right: -140px; top: -160px;
+    background: radial-gradient(circle, rgba(233,162,59,.28) 0%, rgba(233,162,59,0) 70%);
+  }
+  .hero::after {
+    width: 420px; height: 420px; left: -160px; bottom: -200px;
+    background: radial-gradient(circle, rgba(120,160,230,.22) 0%, rgba(120,160,230,0) 70%);
+  }
+  .hero-grid-bg {
+    position: absolute; inset: 0; pointer-events: none; opacity: .07;
+    background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse at 70% 30%, #000 0%, transparent 70%);
+    -webkit-mask-image: radial-gradient(ellipse at 70% 30%, #000 0%, transparent 70%);
+  }
+  .hero .container { position: relative; z-index: 1; }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 14px; border-radius: 999px;
+    background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16);
+    font-size: 13px; font-weight: 500; color: #DCE4F3; margin-bottom: 26px;
+  }
+  .hero-badge .dot { width: 8px; height: 8px; border-radius: 50%; background: #4ADE80; box-shadow: 0 0 0 4px rgba(74,222,128,.2); }
+  .hero-name { display: flex; align-items: center; gap: 28px; margin-bottom: 18px; }
+  .hero-photo {
+    width: 128px; height: 128px; flex-shrink: 0; object-fit: cover;
+    border-radius: 50%; border: 3px solid var(--amber);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35), 0 0 0 6px rgba(233, 162, 59, 0.12);
+  }
+  .hero h1 { color: #fff; font-size: clamp(44px, 8vw, 80px); font-weight: 800; letter-spacing: -0.03em; }
+  .hero h1 span { color: var(--amber); }
+  .hero-title {
+    font-size: clamp(17px, 2.2vw, 21px); font-weight: 600; color: #C9D5EC; margin-bottom: 26px;
+    display: flex; flex-wrap: wrap; gap: 6px 14px;
+  }
+  .hero-title .sep { color: var(--amber); }
+  .hero-line {
+    font-size: clamp(18px, 2.4vw, 23px); max-width: 720px; color: #fff; font-weight: 400;
+    border-left: 3px solid var(--amber); padding-left: 18px; margin-bottom: 40px;
+  }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; }
+
+  /* ---------- About ---------- */
+  .about-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: start; }
+  .about-text p { font-size: 17px; color: var(--text); margin-bottom: 18px; }
+  .about-text p:last-child { margin-bottom: 0; }
+  .about-text strong { color: var(--heading); }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .stat {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 26px 22px; box-shadow: var(--shadow);
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    position: relative; overflow: hidden;
+  }
+  .stat::before {
+    content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 3px; background: var(--amber);
+    transform: scaleX(0); transform-origin: left; transition: transform .3s ease;
+  }
+  .stat:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
+  .stat:hover::before { transform: scaleX(1); }
+  .stat-num { font-size: 40px; font-weight: 800; color: var(--heading); line-height: 1; margin-bottom: 8px; letter-spacing: -0.02em; }
+  .stat-num.small { font-size: 26px; line-height: 1.15; }
+  .stat-num .accent { color: var(--amber); }
+  .stat-label { font-size: 14px; color: var(--text-muted); font-weight: 500; }
+
+  /* ---------- Skills ---------- */
+  .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); border-color: rgba(233,162,59,.5); }
+  .skill-card { padding: 26px; }
+  .skill-head { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+  .skill-icon {
+    width: 44px; height: 44px; border-radius: 11px; flex-shrink: 0;
+    display: grid; place-items: center;
+    background: var(--amber-soft); color: var(--amber-strong);
+  }
+  .skill-icon svg { width: 22px; height: 22px; }
+  .skill-card h3 { font-size: 18px; font-weight: 700; }
+  .skill-list li {
+    position: relative; padding-left: 18px; font-size: 15px; color: var(--text-muted); margin-bottom: 6px;
+  }
+  .skill-list li::before {
+    content: ""; position: absolute; left: 0; top: 10px; width: 6px; height: 6px; border-radius: 2px; background: var(--amber);
+  }
+  .tools-card { margin-top: 20px; padding: 26px; }
+  .pills { display: flex; flex-wrap: wrap; gap: 10px; }
+  .pill {
+    padding: 7px 15px; border-radius: 999px; font-size: 14px; font-weight: 600;
+    background: var(--tag-bg); color: var(--tag-text); border: 1px solid var(--border);
+    transition: background-color .2s, color .2s, border-color .2s, transform .2s;
+  }
+  .pill:hover { background: var(--navy); color: #fff; border-color: var(--navy); transform: translateY(-2px); }
+
+  /* ---------- Case studies ---------- */
+  .cases { display: flex; flex-direction: column; gap: 28px; }
+  .case { padding: 36px; position: relative; overflow: hidden; }
+  .case::before {
+    content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px;
+    background: linear-gradient(180deg, var(--amber), var(--navy));
+  }
+  .case-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; margin-bottom: 26px; flex-wrap: wrap; }
+  .case-num { font-size: 13px; font-weight: 800; color: var(--amber-strong); letter-spacing: .1em; margin-bottom: 6px; }
+  .case h3 { font-size: clamp(22px, 2.8vw, 28px); font-weight: 800; margin-bottom: 6px; }
+  .case-sub { color: var(--text-muted); font-size: 16px; }
+  .industry-tag {
+    flex-shrink: 0; padding: 7px 14px; border-radius: 999px;
+    background: var(--navy); color: #fff; font-size: 13px; font-weight: 600; white-space: nowrap;
+  }
+  :root[data-theme="dark"] .industry-tag { background: var(--amber); color: #1A1406; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .industry-tag { background: var(--amber); color: #1A1406; } }
+
+  .pao { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 26px; }
+  .pao-col { background: var(--bg-alt); border-radius: 12px; padding: 20px; border: 1px solid var(--border); }
+  .pao-label {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--heading); margin-bottom: 10px;
+  }
+  .pao-label i { width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center; font-style: normal; font-size: 12px; }
+  .pao-col.problem .pao-label i { background: #FDE8E8; color: #B42318; }
+  .pao-col.approach .pao-label i { background: #E6EEFB; color: var(--navy); }
+  .pao-col.outcome .pao-label i { background: #E3F6EA; color: #1C7C45; }
+  .pao-col p { font-size: 15px; color: var(--text-muted); line-height: 1.6; }
+  .pao-col strong { color: var(--text); font-weight: 600; }
+
+  .case-bottom { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-top: 22px; border-top: 1px dashed var(--border); }
+  .frameworks { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+  .frameworks-label { font-size: 13px; font-weight: 700; color: var(--heading); margin-right: 4px; }
+  .tag {
+    padding: 4px 11px; border-radius: 6px; font-size: 13px; font-weight: 600;
+    background: var(--amber-soft); color: var(--amber-strong);
+  }
+  :root[data-theme="dark"] .tag { color: var(--amber); }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tag { color: var(--amber); } }
+  .case-link .arrow { transition: transform .2s ease; }
+  .case-link:hover .arrow { transform: translateX(4px); }
+
+  /* ---------- Timeline ---------- */
+  .timeline { position: relative; max-width: 860px; }
+  .timeline::before {
+    content: ""; position: absolute; left: 11px; top: 8px; bottom: 8px; width: 2px;
+    background: linear-gradient(180deg, var(--amber), var(--border));
+  }
+  .tl-item { position: relative; padding-left: 52px; margin-bottom: 28px; }
+  .tl-item:last-child { margin-bottom: 0; }
+  .tl-dot {
+    position: absolute; left: 0; top: 26px; width: 24px; height: 24px; border-radius: 50%;
+    background: var(--bg-alt); border: 3px solid var(--amber);
+  }
+  .tl-item.current .tl-dot { background: var(--amber); box-shadow: 0 0 0 6px rgba(233,162,59,.2); }
+  .tl-card { padding: 26px 28px; }
+  .tl-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 4px; }
+  .tl-card h3 { font-size: 21px; font-weight: 800; }
+  .tl-date { font-size: 14px; font-weight: 700; color: var(--amber-strong); white-space: nowrap; }
+  .tl-loc { font-size: 14px; color: var(--text-muted); margin-bottom: 14px; }
+  .tl-role { font-weight: 700; color: var(--heading); font-size: 16px; margin-bottom: 8px; }
+  .tl-card ul li { position: relative; padding-left: 18px; color: var(--text-muted); font-size: 15px; margin-bottom: 6px; }
+  .tl-card ul li::before { content: "▸"; position: absolute; left: 0; color: var(--amber); }
+  .tl-earlier { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
+  .tl-earlier-label { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; color: var(--text-muted); margin-bottom: 8px; }
+
+  /* ---------- Education ---------- */
+  .edu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+  .edu-card { padding: 26px; display: flex; flex-direction: column; }
+  .edu-kind { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; color: var(--amber-strong); margin-bottom: 10px; }
+  .edu-card h3 { font-size: 19px; font-weight: 800; margin-bottom: 6px; }
+  .edu-sub { color: var(--text-muted); font-size: 15px; margin-bottom: 14px; }
+  .edu-card .pills { gap: 7px; margin-top: auto; }
+  .edu-card .pill { font-size: 13px; padding: 5px 12px; font-weight: 500; }
+  .edu-card .pill.progress { border-style: dashed; border-color: var(--amber); }
+
+  /* ---------- Contact ---------- */
+  .contact-box {
+    background: linear-gradient(135deg, #1F3864 0%, #15284A 100%);
+    border-radius: 20px; padding: 64px 48px; color: #fff; text-align: center;
+    position: relative; overflow: hidden;
+  }
+  .contact-box::before {
+    content: ""; position: absolute; width: 380px; height: 380px; right: -120px; top: -140px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(233,162,59,.3) 0%, rgba(233,162,59,0) 70%);
+  }
+  .contact-box > * { position: relative; }
+  .contact-box h2 { color: #fff; font-size: clamp(28px, 4vw, 40px); font-weight: 800; margin-bottom: 14px; }
+  .contact-box .lead { color: #C9D5EC; font-size: 17px; max-width: 560px; margin: 0 auto 36px; }
+  .contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-bottom: 30px; }
+  .contact-item {
+    display: flex; align-items: center; gap: 12px; padding: 14px 20px; border-radius: 12px;
+    background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14);
+    color: #fff; text-decoration: none; font-weight: 500; transition: background-color .2s, border-color .2s, transform .2s;
+    max-width: 100%;
+  }
+  .contact-item:hover { background: rgba(255,255,255,.13); border-color: var(--amber); transform: translateY(-2px); }
+  .contact-item svg { width: 20px; height: 20px; color: var(--amber); flex-shrink: 0; }
+  .contact-item span { overflow-wrap: anywhere; }
+
+  /* ---------- Footer ---------- */
+  .site-footer { padding: 32px 0; border-top: 1px solid var(--border); background: var(--bg); }
+  .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .footer-inner p { color: var(--text-muted); font-size: 14px; }
+  .footer-social {
+    width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center;
+    color: var(--heading); border: 1px solid var(--border); transition: color .2s, border-color .2s, background-color .2s, transform .2s;
+  }
+  .footer-social:hover { background: #0A66C2; color: #fff; border-color: #0A66C2; transform: translateY(-2px); }
+  .footer-social svg { width: 18px; height: 18px; }
+
+  /* ---------- Reveal on scroll ---------- */
+  .js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+  .js .reveal.visible { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .js .reveal { opacity: 1; transform: none; transition: none; }
+    .card, .stat, .btn, .pill { transition: none; }
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 960px) {
+    .about-grid { grid-template-columns: 1fr; gap: 36px; }
+    .pao { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    .container { padding: 0 16px; }
+    section { padding: 68px 0; }
+    .hero { padding: 80px 0 90px; }
+    .hero-name { flex-direction: column; align-items: flex-start; gap: 18px; }
+    .hero-photo { width: 104px; height: 104px; }
+    .hero-cta .btn { flex: 1 1 auto; justify-content: center; }
+    .skills-grid, .edu-grid { grid-template-columns: 1fr; }
+    .stats { gap: 12px; }
+    .stat { padding: 20px 16px; }
+    .stat-num { font-size: 32px; }
+    .stat-num.small { font-size: 21px; }
+    .case { padding: 26px 20px 24px 24px; }
+    .case-bottom .btn { width: 100%; justify-content: center; }
+    .tl-item { padding-left: 40px; }
+    .tl-card { padding: 22px 20px; }
+    .contact-box { padding: 48px 20px; border-radius: 16px; }
+    .contact-item { width: 100%; justify-content: center; }
+  }
+
+  /* ---------- Added: filters, extra buttons, documents ---------- */
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+  .filters button { font: inherit; font-size: 14px; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--heading); cursor: pointer; transition: background-color .2s, color .2s, border-color .2s; }
+  .filters button:hover { border-color: var(--amber); }
+  .filters button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+  .filters button:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+  .filter-count { margin-top: 10px; font-size: 14px; color: var(--text-muted); }
+  .case[hidden] { display: none; }
+  .case-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .case-note { font-size: 14px; color: var(--text-muted); font-style: italic; }
+  .doc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; }
+  .doc-row { padding: 20px 22px; }
+  .doc-row h3 { font-size: 17px; font-weight: 800; margin-bottom: 12px; }
+  .doc-row h3 a { text-decoration: none; }
+  .doc-row h3 a:hover { color: var(--amber-strong); }
+  .resume-row { margin-bottom: 16px; }
+  .doc-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .doc-chip { display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px 7px 7px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg-alt); text-decoration: none; font-size: 14px; font-weight: 600; color: var(--heading); transition: border-color .2s, transform .2s; }
+  .doc-chip:hover { border-color: var(--amber); transform: translateY(-1px); }
+  .doc-chip small { font-weight: 500; color: var(--text-muted); }
+  .doc-chip .ic { font-size: 10.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: 3px 7px; border-radius: 6px; background: var(--navy); color: #fff; }
+  .doc-chip.proto .ic { background: var(--amber); color: #1A1406; }
+  .doc-chip.live .ic { background: #1C7C45; }
+  .doc-chip.art .ic { background: #5B3FA8; }
+  @media (max-width: 600px) { .doc-grid { grid-template-columns: 1fr; } .case-actions .btn { width: 100%; justify-content: center; } }
+
+  /* ---------- Merged from the portfolio app: highlights, how I work, final submissions, artifacts, resume ---------- */
+  .hl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 36px; }
+  .hl-card { padding: 20px 22px; }
+  .hl-card .hl-n { font-size: 12px; font-weight: 800; letter-spacing: .12em; color: var(--amber-strong); margin-bottom: 6px; }
+  .hl-card p { color: var(--text-muted); font-size: 15.5px; }
+  .hl-card strong { color: var(--heading); }
+  .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .step-card { padding: 22px; }
+  .step-card .sn { width: 36px; height: 36px; border-radius: 10px; background: var(--navy); color: var(--amber); display: grid; place-items: center; font-weight: 800; margin-bottom: 12px; }
+  .step-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 6px; }
+  .step-card p { font-size: 15px; color: var(--text-muted); }
+  .sub-head { font-size: 20px; font-weight: 800; margin: 40px 0 14px; }
+  .final-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .final-card { padding: 16px 18px; display: flex; gap: 12px; align-items: center; text-decoration: none; }
+  .final-card .ic { flex: none; width: 40px; height: 48px; border-radius: 8px; background: var(--navy); color: #fff; font-size: 10.5px; font-weight: 800; display: grid; place-items: center; }
+  .final-card b { display: block; color: var(--heading); font-size: 15.5px; }
+  .final-card small { color: var(--text-muted); font-size: 13px; }
+  .art-note { font-size: 14px; color: var(--text-muted); margin: -4px 0 14px; }
+  .resume-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 24px; align-items: start; }
+  .resume-frame { width: 100%; height: 78vh; min-height: 520px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+  .resume-side { padding: 22px; display: flex; flex-direction: column; gap: 12px; position: sticky; top: 90px; }
+  .resume-side h3 { font-size: 19px; font-weight: 800; }
+  .resume-side p { font-size: 15px; color: var(--text-muted); }
+  .resume-side .btn { justify-content: center; }
+  @media (max-width: 960px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } .final-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .resume-wrap { grid-template-columns: 1fr; } .resume-side { position: static; } }
+  @media (max-width: 600px) { .hl-grid, .steps, .final-grid { grid-template-columns: 1fr; } .resume-frame { height: 70vh; min-height: 420px; } }
+
+  /* ---------- Added Dec 2026: AI builds and newer Airtribe projects ---------- */
+  .build-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
+  .build-card { padding: 22px; display: flex; flex-direction: column; gap: 10px; }
+  .build-card h3 { color: var(--heading); font-size: 19px; }
+  .build-card p { color: var(--text-muted); font-size: 15px; }
+  .build-card .case-num { margin-bottom: 0; }
+  .build-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
+  .build-links .btn { padding: 8px 14px; font-size: 14px; }
+  .build-card.soon { border: 2px dashed var(--border); background: transparent; box-shadow: none; justify-content: center; }
+  .sub-head-gap { margin-top: 48px; }
+</style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="header">
+  <div class="container nav">
+    <a href="#home" class="logo" aria-label="Varun Kumar, home">
+      <span class="logo-mark">VK</span>
+      <span>Varun Kumar</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#case-studies">Case Studies</a>
+      <a href="#builds">AI Builds</a>
+      <a href="#documents">Documents</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle light or dark mode" title="Toggle theme">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <svg class="burger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <svg class="close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="hero-grid-bg"></div>
+  <div class="container">
+    <div class="hero-badge reveal"><span class="dot"></span> Open to Product Manager, APM &amp; Senior Business Analyst roles</div>
+    <div class="hero-name reveal">
+      <img src="profile.jpg" alt="Varun Kumar" class="hero-photo" width="128" height="128" decoding="async" fetchpriority="high">
+      <h1>Varun Kumar<span>.</span></h1>
+    </div>
+    <div class="hero-title reveal">
+      <span>Product Manager</span><span class="sep">|</span>
+      <span>Senior Business Analyst</span><span class="sep">|</span>
+      <span>AI &amp; Data-Driven Product Thinking</span>
+    </div>
+    <p class="hero-line reveal">Turning customer problems into product decisions, backed by 15+ years on the front line.</p>
+    <div class="hero-cta reveal">
+      <a href="#case-studies" class="btn btn-primary">
+        View Case Studies
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+      </a>
+      <a href="#contact" class="btn btn-outline">Contact Me</a>
+      <a href="Varun_Kumar_Resume.pdf" class="btn btn-outline" target="_blank" rel="noopener">View Resume</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">About</span>
+      <h2 class="section-title">Front-line insight, product-minded execution</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I'm a product and business analysis professional with <strong>15+ years in operations and analytics</strong>, including <strong>11+ years at American Express</strong>, where I'm currently a <strong>Lead Account Analyst in Global New Accounts</strong>.</p>
+        <p>I own chat and call flows, operational data, root cause analysis and process-change training. My RCA work has <strong>reduced call volume</strong>, I <strong>forecast call and chat volumes</strong> to plan capacity, I partnered with the GBI team to <strong>improve the American Express Canada website</strong>, and I have delivered automation and process projects with an <strong>80% success rate</strong>.</p>
+        <p>I'm trained in <strong>AI Product Management</strong> and have completed <strong>16 case studies</strong>: end-to-end product case studies across quick-commerce, mobility, e-commerce UX, food delivery and B2B SaaS, plus UX evaluations, product rescues and clickable prototypes.</p>
+      </div>
+      <div class="stats reveal">
+        <div class="stat"><div class="stat-num">15+</div><div class="stat-label">Years Experience</div></div>
+        <div class="stat"><div class="stat-num">11<span class="accent">+</span></div><div class="stat-label">Years at American Express</div></div>
+        <div class="stat"><div class="stat-num">16</div><div class="stat-label">Case Studies</div></div>
+        <div class="stat"><div class="stat-num">80<span class="accent">%</span></div><div class="stat-label">Project Success Rate</div></div>
+      </div>
+    </div>
+
+    <div class="hl-grid"><div class="card hl-card reveal"><div class="hl-n">HIGHLIGHT 01</div><p><strong>Operations-to-product bridge:</strong> owns chat and call flows, operational data and RCA, and turns on-the-ground issues into clear, testable requirements.</p></div><div class="card hl-card reveal"><div class="hl-n">HIGHLIGHT 02</div><p><strong>Data-led decisions:</strong> fetches and analyses volume data, <strong>forecasts call and chat demand</strong> and plans staffing and capacity to match it.</p></div><div class="card hl-card reveal"><div class="hl-n">HIGHLIGHT 03</div><p><strong>Delivery:</strong> automation and process-improvement projects with an <strong>80% success rate</strong>; root cause fixes that <strong>reduced call volume</strong>.</p></div><div class="card hl-card reveal"><div class="hl-n">HIGHLIGHT 04</div><p><strong>Digital experience:</strong> partnered with the <strong>GBI team</strong> to improve the American Express Canada website using chat and customer insights.</p></div></div>
+  </div>
+</section>
+
+<!-- ================= HOW I WORK ================= -->
+<section id="how" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">How I Work</span>
+      <h2 class="section-title">The same four steps on every case</h2>
+      <p class="section-lead">From the live product and real users to a measurable plan.</p>
+    </div>
+    <div class="steps">
+      <div class="card step-card reveal"><div class="sn">01</div><h3>Research</h3><p>Walk the live product, talk to users and check market data.</p></div>
+      <div class="card step-card reveal"><div class="sn">02</div><h3>Diagnose</h3><p>Map issues to heuristics and UX laws; find the root cause with 5 Whys.</p></div>
+      <div class="card step-card reveal"><div class="sn">03</div><h3>Design</h3><p>Redesign the flow and build a clickable prototype.</p></div>
+      <div class="card step-card reveal"><div class="sn">04</div><h3>Measure</h3><p>Rank with RICE, set a North Star and guardrails, plan the roadmap.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Skills</span>
+      <h2 class="section-title">What I bring to a product team</h2>
+      <p class="section-lead">A blend of product craft, business analysis rigour and hands-on data and AI skills.</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="card skill-card reveal">
+        <div class="skill-head">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <h3>Product Management</h3>
+        </div>
+        <ul class="skill-list">
+          <li>Product discovery</li>
+          <li>User research and interviews</li>
+          <li>Personas and segmentation</li>
+          <li>UX teardowns</li>
+          <li>UX and design collaboration</li>
+          <li>PRDs and user stories</li>
+          <li>RICE / ICE prioritisation</li>
+          <li>Roadmapping</li>
+          <li>Product launch</li>
+          <li>Growth and monetisation</li>
+          <li>Go-to-market (GTM)</li>
+          <li>Heuristic evaluation and clickable prototypes</li>
+        </ul>
+      </div>
+
+      <div class="card skill-card reveal">
+        <div class="skill-head">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M10 6.5h4M17.5 10v4"/></svg></div>
+          <h3>Business Analysis</h3>
+        </div>
+        <ul class="skill-list">
+          <li>Requirements gathering</li>
+          <li>Process mapping</li>
+          <li>Gap analysis</li>
+          <li>Root cause analysis (5 Whys)</li>
+          <li>BRDs</li>
+          <li>Stakeholder management</li>
+          <li>Change management</li>
+          <li>Communication</li>
+        </ul>
+      </div>
+
+      <div class="card skill-card reveal">
+        <div class="skill-head">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/></svg></div>
+          <h3>Analytics &amp; Metrics</h3>
+        </div>
+        <ul class="skill-list">
+          <li>North Star and KPI design</li>
+          <li>Guardrail metrics</li>
+          <li>Funnel and cohort analysis</li>
+          <li>A/B test design</li>
+          <li>Opportunity sizing</li>
+          <li>Volume forecasting and capacity planning</li>
+        </ul>
+      </div>
+
+      <div class="card skill-card reveal">
+        <div class="skill-head">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg></div>
+          <h3>Data</h3>
+        </div>
+        <ul class="skill-list">
+          <li>SQL</li>
+          <li>Python</li>
+          <li>Advanced Excel</li>
+          <li>Power BI</li>
+          <li>AI-assisted analysis</li>
+          <li>Machine learning (learning)</li>
+        </ul>
+      </div>
+
+      <div class="card skill-card reveal">
+        <div class="skill-head">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+          <h3>Tech &amp; AI</h3>
+        </div>
+        <ul class="skill-list">
+          <li>Tech 101 and system design basics</li>
+          <li>LLMs</li>
+          <li>RAG</li>
+          <li>AI foundations</li>
+          <li>Agentic AI</li>
+          <li>Prompt engineering</li>
+          <li>Vibe coding for PMs</li>
+          <li>Automation</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card tools-card reveal">
+      <div class="skill-head">
+        <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+        <h3>Tools</h3>
+      </div>
+      <div class="pills">
+        <span class="pill">Figma</span>
+        <span class="pill">Jira</span>
+        <span class="pill">Confluence</span>
+        <span class="pill">Notion</span>
+        <span class="pill">Miro</span>
+        <span class="pill">Claude Code</span>
+        <span class="pill">ChatGPT</span>
+        <span class="pill">Codex</span>
+        <span class="pill">Wispr Flow</span>
+        <span class="pill">Power BI</span>
+        <span class="pill">Excel</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CASE STUDIES ================= -->
+<section id="case-studies" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Case Studies</span>
+      <h2 class="section-title">16 product problems, end to end</h2>
+      <p class="section-lead">Product strategy, UX evaluations, product rescues and clickable prototypes. Each one goes from research and root cause to solutions, priorities and success metrics, with the full documents attached.</p>
+      <div class="filters" role="group" aria-label="Filter case studies"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="product" aria-pressed="false">Product strategy</button><button type="button" data-f="ux" aria-pressed="false">UX evaluation</button><button type="button" data-f="rescue" aria-pressed="false">Product rescue</button><button type="button" data-f="proto" aria-pressed="false">Prototypes</button></div>
+      <p class="filter-count" id="filterCount" aria-live="polite"></p>
+    </div>
+
+    <div class="cases">
+
+      <!-- zepto -->
+      <article class="card case reveal" data-cat="product">
+        <div class="case-top">
+          <div>
+            <div class="case-num">CASE 01</div>
+            <h3>Zepto: Increasing Average Order Value</h3>
+            <p class="case-sub">Growing basket size without hurting conversion</p>
+          </div>
+          <span class="industry-tag">Quick-commerce growth</span>
+        </div>
+        <div class="pao">
+          <div class="pao-col problem">
+            <div class="pao-label"><i>!</i>Problem</div>
+            <p><strong>90% of baskets</strong> sit in the Rs 200-499 band and <strong>70% of users</strong> stop adding items once free delivery is reached.</p>
+          </div>
+          <div class="pao-col approach">
+            <div class="pao-label"><i>→</i>Approach</div>
+            <p>Primary survey plus secondary research, 4 behavioural segments, and a 5 Whys root cause: the product is built for <strong>fast retrieval, not basket building</strong>. Designed AI Shopkeeper, 60-Second Flash Shelf and a brand-funded Mystery Box.</p>
+          </div>
+          <div class="pao-col outcome">
+            <div class="pao-label"><i>✓</i>Outcome</div>
+            <p>RICE ranked <strong>Mystery Box first</strong> as a margin-safe quick win. Now/Next/Later roadmap with AOV uplift as North Star (<strong>target +15-20%</strong>) and a session-to-order guardrail metric.</p>
+          </div>
+        </div>
+        <div class="case-bottom">
+          <div class="frameworks">
+            <span class="frameworks-label">Key frameworks</span>
+            <span class="tag">User Research</span><span class="tag">Segmentation</span><span class="tag">5 Whys</span><span class="tag">RICE</span><span class="tag">Roadmap</span><span class="tag">KPIs</span>
+          </div>
+          <a href="projects/zepto/index.html" class="btn btn-navy case-link" data-case="zepto">View full case study <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+      <!-- uber -->
+      <article class="card case reveal" data-cat="product">
+        <div class="case-top">
+          <div>
+            <div class="case-num">CASE 02</div>
+            <h3>Uber: Find My Ride</h3>
+            <p class="case-sub">Solving the last-100-metre pickup problem</p>
+          </div>
+          <span class="industry-tag">Mobility</span>
+        </div>
+        <div class="pao">
+          <div class="pao-col problem">
+            <div class="pao-label"><i>!</i>Problem</div>
+            <p><strong>75% of riders</strong> wander to find their ride, all rely on phone calls, and <strong>80%+ want</strong> guided pickup spots.</p>
+          </div>
+          <div class="pao-col approach">
+            <div class="pao-label"><i>→</i>Approach</div>
+            <p>Personas for tech park commuters, mall visitors, airport travellers and first-time riders. Strategy shift from <strong>passive map pins to active pickup coordination</strong>.</p>
+          </div>
+          <div class="pao-col outcome">
+            <div class="pao-label"><i>✓</i>Outcome</div>
+            <p><strong>AI-powered Smart Pickup Spots</strong> with compass navigation and proximity haptics; a Pickup Intelligence Graph as a data moat; Bengaluru pilot GTM. Metrics: pickup success rate, calls per pickup, cancellation rate.</p>
+          </div>
+        </div>
+        <div class="case-bottom">
+          <div class="frameworks">
+            <span class="frameworks-label">Key frameworks</span>
+            <span class="tag">Personas</span><span class="tag">RICE</span><span class="tag">AI/Data Moat</span><span class="tag">GTM</span><span class="tag">Success Metrics</span>
+          </div>
+          <a href="projects/uber/index.html" class="btn btn-navy case-link" data-case="uber">View full case study <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+      <!-- nykaa -->
+      <article class="card case reveal" data-cat="ux">
+        <div class="case-top">
+          <div>
+            <div class="case-num">CASE 03</div>
+            <h3>Nykaa: User Experience Teardown</h3>
+            <p class="case-sub">Finding where the shopping journey loses trust</p>
+          </div>
+          <span class="industry-tag">E-commerce UX</span>
+        </div>
+        <div class="pao">
+          <div class="pao-col problem">
+            <div class="pao-label"><i>!</i>Problem</div>
+            <p>Where does the shopping journey <strong>lose user trust</strong>?</p>
+          </div>
+          <div class="pao-col approach">
+            <div class="pao-label"><i>→</i>Approach</div>
+            <p>Audited search, discovery, cart and checkout; ran structured interviews with <strong>two contrasting shoppers</strong>; backed with market research.</p>
+          </div>
+          <div class="pao-col outcome">
+            <div class="pao-label"><i>✓</i>Outcome</div>
+            <p>Discovery and product trust convert well; onboarding pop-ups, silent add-to-cart and ill-fitting coupons leak trust. A <strong>4.7 star app rating vs 1.6-2.6 star</strong> long-form review sentiment shows delivery and support are bigger risks than UI.</p>
+          </div>
+        </div>
+        <div class="case-bottom">
+          <div class="frameworks">
+            <span class="frameworks-label">Key frameworks</span>
+            <span class="tag">UX Teardown</span><span class="tag">User Interviews</span><span class="tag">Journey Mapping</span>
+          </div>
+          <a href="projects/nykaa/index.html" class="btn btn-navy case-link" data-case="nykaa">View full case study <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+      <!-- skillos -->
+      <article class="card case reveal" data-cat="product">
+        <div class="case-top">
+          <div>
+            <div class="case-num">CASE 04</div>
+            <h3>SkillOS: Workforce Capability Platform</h3>
+            <p class="case-sub">A 0-to-1 B2B SaaS product concept</p>
+          </div>
+          <span class="industry-tag">B2B SaaS</span>
+        </div>
+        <div class="pao">
+          <div class="pao-col problem">
+            <div class="pao-label"><i>!</i>Problem</div>
+            <p>Leaders track <strong>course completion</strong>, not <strong>real capability growth</strong>.</p>
+          </div>
+          <div class="pao-col approach">
+            <div class="pao-label"><i>→</i>Approach</div>
+            <p>Targeted mid-market companies (<strong>500-5,000 employees</strong>) with a workflow of assessment, capability graph, AI recommendations and insights.</p>
+          </div>
+          <div class="pao-col outcome">
+            <div class="pao-label"><i>✓</i>Outcome</div>
+            <p>3-year roadmap (<strong>Measure, Develop, Predict</strong>), per-employee SaaS model, data and benchmarking moats, and a land-and-expand GTM.</p>
+          </div>
+        </div>
+        <div class="case-bottom">
+          <div class="frameworks">
+            <span class="frameworks-label">Key frameworks</span>
+            <span class="tag">Product Vision</span><span class="tag">Roadmap</span><span class="tag">Business Model</span><span class="tag">Moats</span><span class="tag">GTM</span>
+          </div>
+          <a href="projects/skillos/index.html" class="btn btn-navy case-link" data-case="skillos">View full case study <span class="arrow">→</span></a>
+        </div>
+      </article>
+
+
+      <!-- noon -->
+      <article class="card case reveal" data-cat="ux">
+        <div class="case-top">
+          <div>
+            <div class="case-num">CASE 05</div>
+            <h3>Noon UAE: First-Time Buyer Journey</h3>
+            <p class="case-sub">Heuristic evaluation from sign-up to a blocked checkout</p>
+          </div>
+          <span class="industry-tag">E-commerce UX</span>
+        </div>
+        <div class="pao">
+          <div class="pao-col problem">
+            <div class="pao-label"><i>!</i>Problem</div>
+            <p>A new user signs up, browses, adds a product and tries to check out, and is <strong>blocked by an unserviceable address</strong> with no way forward.</p>
+          </div>
+          <div class="pao-col approach">
+            <div class="pao-label"><i>→</i>Approach</div>
+            <p>Expert walkthrough of the live Noon UAE website (Oct 2026), each issue mapped to <strong>Nielsen's heuristics and UX laws</strong>: a three-step email OTP detour (Jakob), 8+ competing elements on the product page (Miller), ~24px close buttons (Fitts).</p>
+          </div>
+          <div class="pao-col outcome">
+            <div class="pao-label"><i>✓</i>Outcome</div>
+            <p><strong>7 findings and 6 redesign directions</strong>: simplify onboarding, chunk the product page, protect checkout, make errors recoverable, fix click targets, earn the star rating.</p>
+          </div>
+        </div>
+        <div class="case-bottom">
+          <div class="frameworks">
+            <span class="frameworks-label">Key frameworks</span>
+            <span class="tag">Heuristic Evaluation</span><span class="tag">Jakob&#x27;s Law</span><span class="tag">Miller&#x27;s Law</span><span class="tag">Fitts&#x27;s Law</span><span class="tag">Edge Cases</span>
+          </div>
+          <div class="case-actions"><a href="projects/noon/index.html" class="btn btn-navy case-link">View full case study <span class="arrow">→</span></a></div>
+        </div>
+      </article>
+
+      <!-- klook -->
+      <article class="card case reveal" data-cat="ux">
+        <div class="case-top">
+          <div>
+            <div class="case-num">CASE 06</div>
+            <h3>Klook: Booking a Multi-Option Trip</h3>
+            <p class="case-sub">UX evaluation and redesign of a speedboat booking flow</p>
+          </div>
+          <span class="industry-tag">Travel UX</span>
+        </div>
+        <div class="pao">
+          <div class="pao-col problem">
+            <div class="pao-label"><i>!</i>Problem</div>
+            <p>Dates, transport tiers, group size and dynamic pricing on one page create <strong>decision paralysis</strong>.</p>
+          </div>
+          <div class="pao-col approach">
+            <div class="pao-label"><i>→</i>Approach</div>
+            <p>Walked the full flow from listing to checkout and scored each issue in a usability matrix: cluttered package options, <strong>tiny guest counters</strong>, a pickup map users must decode, and <strong>dead-end error pop-ups</strong>.</p>
+          </div>
+          <div class="pao-col outcome">
+            <div class="pao-label"><i>✓</i>Outcome</div>
+            <p>A <strong>step-wise configuration wizard</strong>, larger tap targets, address validation for free pickup, and contextual error guidance to reduce cart abandonment.</p>
+          </div>
+        </div>
+        <div class="case-bottom">
+          <div class="frameworks">
+            <span class="frameworks-label">Key frameworks</span>
+            <span class="tag">Hick&#x27;s Law</span><span class="tag">Fitts&#x27;s Law</span><span class="tag">Error Recovery</span><span class="tag">Mobile UX</span>
+          </div>
+          <div class="case-actions"><a href="projects/klook/index.html" class="btn btn-navy case-link">View full case study <span class="arrow">→</span></a></div>
+        </div>
+      </article>
+
+      <!-- oyo -->
+      <article class="card case reveal" data-cat="ux proto">
+        <div class="case-top">
+          <div>
+            <div class="case-num">CASE 07</div>
+            <h3>OYO: Two Journeys, Guest and Owner</h3>
+            <p class="case-sub">One smooth OYO for the guest who books and the owner who lists</p>
+          </div>
+          <span class="industry-tag">Travel marketplace</span>
+        </div>
+        <div class="pao">
+          <div class="pao-col problem">
+            <div class="pao-label"><i>!</i>Problem</div>
+            <p>The owner listing flow accepts junk data, hides the <strong>minimum 6 rooms</strong> rule and ends with a "Welcome Aboard" screen after which <strong>the listing disappears</strong>.</p>
+          </div>
+          <div class="pao-col approach">
+            <div class="pao-label"><i>→</i>Approach</div>
+            <p>Manual walkthrough of the live app with personal data redacted; <strong>11 owner issues</strong> mapped to heuristics and Jakob, Hick, Fitts and Peak-End; guest booking issues added in v3.</p>
+          </div>
+          <div class="pao-col outcome">
+            <div class="pao-label"><i>✓</i>Outcome</div>
+            <p>P1: save reliably and validate every input (address, KYC, OTP). <strong>Clickable prototype</strong> for both journeys, with listing completion and drop-off by step as the metrics.</p>
+          </div>
+        </div>
+        <div class="case-bottom">
+          <div class="frameworks">
+            <span class="frameworks-label">Key frameworks</span>
+            <span class="tag">Heuristics</span><span class="tag">Peak-End Rule</span><span class="tag">KYC</span><span class="tag">Prototype</span><span class="tag">Metrics</span>
+          </div>
+          <div class="case-actions"><a href="projects/oyo/index.html" class="btn btn-navy case-link">View full case study <span class="arrow">→</span></a><a href="work/oyo/index.html" class="btn btn-ghost" target="_blank" rel="noopener">Prototype</a></div>
+        </div>
+      </article>
+
+      <!-- zomato -->
+      <article class="card case reveal" data-cat="ux proto">
+        <div class="case-top">
+          <div>
+            <div class="case-num">CASE 08</div>
+            <h3>Zomato: Customer and Restaurant Partner UX</h3>
+            <p class="case-sub">From menu to payment, and from kitchen to payout</p>
+          </div>
+          <span class="industry-tag">Food delivery UX</span>
+        </div>
+        <div class="pao">
+          <div class="pao-col problem">
+            <div class="pao-label"><i>!</i>Problem</div>
+            <p>Can customers see the <strong>full cost</strong> before paying, and can restaurant partners get online and understand their payouts?</p>
+          </div>
+          <div class="pao-col approach">
+            <div class="pao-label"><i>→</i>Approach</div>
+            <p>Evaluated login to tracking for customers and registration to payouts for partners. Verified every bill line against real cart screenshots: platform fee <strong>₹14.99</strong>, GST and a <strong>₹613.56</strong> total.</p>
+          </div>
+          <div class="pao-col outcome">
+            <div class="pao-label"><i>✓</i>Outcome</div>
+            <p>A <strong>clickable prototype</strong> with an itemised, honest bill and inline document checks (FSSAI, GSTIN, PAN, IFSC) for partners, plus a correction log so every claim is traceable.</p>
+          </div>
+        </div>
+        <div class="case-bottom">
+          <div class="frameworks">
+            <span class="frameworks-label">Key frameworks</span>
+            <span class="tag">Nielsen Heuristics</span><span class="tag">Hick / Fitts / Jakob</span><span class="tag">Verified Bill</span><span class="tag">Prototype</span>
+          </div>
+          <div class="case-actions"><a href="projects/zomato/index.html" class="btn btn-navy case-link">View full case study <span class="arrow">→</span></a><a href="work/zomato/index.html" class="btn btn-ghost" target="_blank" rel="noopener">Prototype</a></div>
+        </div>
+      </article>
+
+      <!-- zomato-funnel -->
+      <article class="card case reveal" data-cat="product">
+        <div class="case-top">
+          <div>
+            <div class="case-num">CASE 09</div>
+            <h3>Zomato: Funnel and Retention Analysis</h3>
+            <p class="case-sub">Food delivery metrics</p>
+          </div>
+          <span class="industry-tag">Food delivery metrics</span>
+        </div>
+        <div class="pao">
+          <div class="pao-col problem">
+            <div class="pao-label"><i>!</i>Problem</div>
+            <p>Where do Tier-1 users drop off between <strong>discovery and delivery</strong>, and why do they not come back?</p>
+          </div>
+          <div class="pao-col approach">
+            <div class="pao-label"><i>→</i>Approach</div>
+            <p>Mapped a <strong>7-stage discovery-to-delivery funnel</strong> with drop-off hypotheses, built cohort and retention analysis and set a North Star metric with metric ladders.</p>
+          </div>
+          <div class="pao-col outcome">
+            <div class="pao-label"><i>✓</i>Outcome</div>
+            <p>Prioritised <strong>9 solutions with ICE</strong>, designed A/B tests for the top two fixes and created a <strong>90-day roadmap</strong>.</p>
+          </div>
+        </div>
+        <div class="case-bottom">
+          <div class="frameworks">
+            <span class="frameworks-label">Key frameworks</span>
+            <span class="tag">Funnel Analysis</span><span class="tag">Cohorts</span><span class="tag">North Star</span><span class="tag">ICE</span><span class="tag">A/B Tests</span>
+          </div>
+          <div class="case-actions"><span class="case-note">Summary from resume · deck on request</span></div>
+        </div>
+      </article>
+
+      <!-- slack -->
+      <article class="card case reveal" data-cat="ux proto">
+        <div class="case-top">
+          <div>
+            <div class="case-num">CASE 10</div>
+            <h3>Slack: Improving Channel Creation</h3>
+            <p class="case-sub">One flow across desktop, web and iOS</p>
+          </div>
+          <span class="industry-tag">B2B collaboration</span>
+        </div>
+        <div class="pao">
+          <div class="pao-col problem">
+            <div class="pao-label"><i>!</i>Problem</div>
+            <p>Naming rules, visibility choices and adding people <strong>differ across desktop, web and iOS</strong>, and mistakes are hard to undo.</p>
+          </div>
+          <div class="pao-col approach">
+            <div class="pao-label"><i>→</i>Approach</div>
+            <p>Walked the channel-creation flow on each surface with real screenshots, mapped issues to heuristics including <strong>accessibility</strong>.</p>
+          </div>
+          <div class="pao-col outcome">
+            <div class="pao-label"><i>✓</i>Outcome</div>
+            <p>A <strong>consistent cross-platform flow</strong> with clearer visibility choices and recoverable mistakes, shown in a clickable prototype.</p>
+          </div>
+        </div>
+        <div class="case-bottom">
+          <div class="frameworks">
+            <span class="frameworks-label">Key frameworks</span>
+            <span class="tag">B2B</span><span class="tag">Cross-platform</span><span class="tag">Accessibility</span><span class="tag">Prototype</span>
+          </div>
+          <div class="case-actions"><a href="projects/slack/index.html" class="btn btn-navy case-link">View full case study <span class="arrow">→</span></a><a href="work/slack/index.html" class="btn btn-ghost" target="_blank" rel="noopener">Prototype</a></div>
+        </div>
+      </article>
+
+      <!-- snapdeal -->
+      <article class="card case reveal" data-cat="rescue proto">
+        <div class="case-top">
+          <div>
+            <div class="case-num">CASE 11</div>
+            <h3>Snapdeal: Win on Reliability, Not Lowest Price</h3>
+            <p class="case-sub">&quot;Jaisa dikha, waisa mila&quot;: a verified-value promise</p>
+          </div>
+          <span class="industry-tag">Value e-commerce</span>
+        </div>
+        <div class="pao">
+          <div class="pao-col problem">
+            <div class="pao-label"><i>!</i>Problem</div>
+            <p>Value shoppers worry that <strong>what arrives will not match what they saw</strong>, and price alone no longer wins them back.</p>
+          </div>
+          <div class="pao-col approach">
+            <div class="pao-label"><i>→</i>Approach</div>
+            <p>Diagnosed trust breaks across choose, pay, receive and resolve, and designed a <strong>verified-value promise</strong> with an interactive deck.</p>
+          </div>
+          <div class="pao-col outcome">
+            <div class="pao-label"><i>✓</i>Outcome</div>
+            <p>A reliability-first strategy with a phased plan and metrics, plus <strong>clickable prototypes</strong> of the promise.</p>
+          </div>
+        </div>
+        <div class="case-bottom">
+          <div class="frameworks">
+            <span class="frameworks-label">Key frameworks</span>
+            <span class="tag">Product Rescue</span><span class="tag">Strategy</span><span class="tag">Trust</span><span class="tag">Prototype</span>
+          </div>
+          <div class="case-actions"><a href="projects/snapdeal/index.html" class="btn btn-navy case-link">View full case study <span class="arrow">→</span></a><a href="work/snapdeal/index.html" class="btn btn-ghost" target="_blank" rel="noopener">Prototype</a></div>
+        </div>
+      </article>
+
+      <!-- hike -->
+      <article class="card case reveal" data-cat="rescue proto">
+        <div class="case-top">
+          <div>
+            <div class="case-num">CASE 12</div>
+            <h3>Hike: Fix Campus Coordination</h3>
+            <p class="case-sub">Don&#x27;t build another messenger</p>
+          </div>
+          <span class="industry-tag">Messaging</span>
+        </div>
+        <div class="pao">
+          <div class="pao-col problem">
+            <div class="pao-label"><i>!</i>Problem</div>
+            <p>A new messenger cannot beat WhatsApp's network effect, but <strong>campus clubs still struggle</strong> to coordinate events and members.</p>
+          </div>
+          <div class="pao-col approach">
+            <div class="pao-label"><i>→</i>Approach</div>
+            <p>Reframed the opportunity from messaging to coordination and designed a <strong>clubs and events layer</strong> that works alongside WhatsApp.</p>
+          </div>
+          <div class="pao-col outcome">
+            <div class="pao-label"><i>✓</i>Outcome</div>
+            <p>A <strong>90-day campus pilot</strong> with success metrics and a clickable prototype.</p>
+          </div>
+        </div>
+        <div class="case-bottom">
+          <div class="frameworks">
+            <span class="frameworks-label">Key frameworks</span>
+            <span class="tag">Product Rescue</span><span class="tag">Pivot</span><span class="tag">Pilot Plan</span><span class="tag">Prototype</span>
+          </div>
+          <div class="case-actions"><a href="projects/hike/index.html" class="btn btn-navy case-link">View full case study <span class="arrow">→</span></a><a href="work/hike/index.html" class="btn btn-ghost" target="_blank" rel="noopener">Prototype</a></div>
+        </div>
+      </article>
+
+      <!-- byjus -->
+      <article class="card case reveal" data-cat="rescue">
+        <div class="case-top">
+          <div>
+            <div class="case-num">CASE 13</div>
+            <h3>BYJU&#x27;S: Prove Learning First</h3>
+            <p class="case-sub">Small and honest restart after insolvency</p>
+          </div>
+          <span class="industry-tag">EdTech</span>
+        </div>
+        <div class="pao">
+          <div class="pao-col problem">
+            <div class="pao-label"><i>!</i>Problem</div>
+            <p>Parents <strong>lost trust</strong> after aggressive selling and insolvency; a relaunch has to earn it back.</p>
+          </div>
+          <div class="pao-col approach">
+            <div class="pao-label"><i>→</i>Approach</div>
+            <p>Narrowed scope to one grade and subject and designed a <strong>diagnostic-led Class 7 maths</strong> offer with transparent pricing.</p>
+          </div>
+          <div class="pao-col outcome">
+            <div class="pao-label"><i>✓</i>Outcome</div>
+            <p>A restart validated over <strong>one quarter</strong> that proves learning before selling.</p>
+          </div>
+        </div>
+        <div class="case-bottom">
+          <div class="frameworks">
+            <span class="frameworks-label">Key frameworks</span>
+            <span class="tag">Product Rescue</span><span class="tag">Trust</span><span class="tag">Pricing</span><span class="tag">Validation</span>
+          </div>
+          <div class="case-actions"><a href="projects/byjus/index.html" class="btn btn-navy case-link">View full case study <span class="arrow">→</span></a></div>
+        </div>
+      </article>
+
+      <!-- koo -->
+      <article class="card case reveal" data-cat="rescue">
+        <div class="case-top">
+          <div>
+            <div class="case-num">CASE 14</div>
+            <h3>Koo: A Place Where Questions Get Answered</h3>
+            <p class="case-sub">Not a Twitter for India</p>
+          </div>
+          <span class="industry-tag">Social, Indian languages</span>
+        </div>
+        <div class="pao">
+          <div class="pao-col problem">
+            <div class="pao-label"><i>!</i>Problem</div>
+            <p>A general social network in Indian languages <strong>could not hold attention</strong>.</p>
+          </div>
+          <div class="pao-col approach">
+            <div class="pao-label"><i>→</i>Approach</div>
+            <p>Picked one language and one high-value job: a <strong>Kannada crop Q&amp;A community</strong> for farmers, with partners.</p>
+          </div>
+          <div class="pao-col outcome">
+            <div class="pao-label"><i>✓</i>Outcome</div>
+            <p>A niche community plan with a <strong>validation quarter</strong> and metrics for answered questions and return visits.</p>
+          </div>
+        </div>
+        <div class="case-bottom">
+          <div class="frameworks">
+            <span class="frameworks-label">Key frameworks</span>
+            <span class="tag">Product Rescue</span><span class="tag">Vernacular</span><span class="tag">Community</span>
+          </div>
+          <div class="case-actions"><a href="projects/koo/index.html" class="btn btn-navy case-link">View full case study <span class="arrow">→</span></a></div>
+        </div>
+      </article>
+
+      <!-- limeroad -->
+      <article class="card case reveal" data-cat="rescue">
+        <div class="case-top">
+          <div>
+            <div class="case-num">CASE 15</div>
+            <h3>LimeRoad: Improve and Integrate, Don&#x27;t Relaunch</h3>
+            <p class="case-sub">Fashion e-commerce with V-Mart</p>
+          </div>
+          <span class="industry-tag">Fashion e-commerce</span>
+        </div>
+        <div class="pao">
+          <div class="pao-col problem">
+            <div class="pao-label"><i>!</i>Problem</div>
+            <p><strong>Returns and fit problems</strong> eat fashion margins; a relaunch would repeat them.</p>
+          </div>
+          <div class="pao-col approach">
+            <div class="pao-label"><i>→</i>Approach</div>
+            <p>Fix fashion purchases first, then connect to <strong>V-Mart stock</strong>.</p>
+          </div>
+          <div class="pao-col outcome">
+            <div class="pao-label"><i>✓</i>Outcome</div>
+            <p>A phased plan that scales <strong>only if fit and return metrics hold</strong>.</p>
+          </div>
+        </div>
+        <div class="case-bottom">
+          <div class="frameworks">
+            <span class="frameworks-label">Key frameworks</span>
+            <span class="tag">Product Rescue</span><span class="tag">Integration</span><span class="tag">Unit Economics</span>
+          </div>
+          <div class="case-actions"><a href="projects/limeroad/index.html" class="btn btn-navy case-link">View full case study <span class="arrow">→</span></a></div>
+        </div>
+      </article>
+
+      <!-- ravi-meena -->
+      <article class="card case reveal" data-cat="proto">
+        <div class="case-top">
+          <div>
+            <div class="case-num">CASE 16</div>
+            <h3>Ravi&#x27;s First SIP and Meena&#x27;s Tatkal Ticket</h3>
+            <p class="case-sub">Two persona-led design sprints</p>
+          </div>
+          <span class="industry-tag">Fintech and rail booking</span>
+        </div>
+        <div class="pao">
+          <div class="pao-col problem">
+            <div class="pao-label"><i>!</i>Problem</div>
+            <p>First-time investors fear <strong>jargon and loss</strong>; Tatkal bookers have seconds to act and <strong>no room for a failed payment</strong>.</p>
+          </div>
+          <div class="pao-col approach">
+            <div class="pao-label"><i>→</i>Approach</div>
+            <p>Built a persona for each user, mapped their moments of doubt and designed both flows end to end.</p>
+          </div>
+          <div class="pao-col outcome">
+            <div class="pao-label"><i>✓</i>Outcome</div>
+            <p><strong>Clickable prototypes</strong>: a first ₹500 SIP and a Tatkal booking that survives a failed payment.</p>
+          </div>
+        </div>
+        <div class="case-bottom">
+          <div class="frameworks">
+            <span class="frameworks-label">Key frameworks</span>
+            <span class="tag">Personas</span><span class="tag">Onboarding</span><span class="tag">Time Pressure</span><span class="tag">Prototype</span>
+          </div>
+          <div class="case-actions"><a href="projects/ravi-meena/index.html" class="btn btn-navy case-link">View full case study <span class="arrow">→</span></a><a href="work/ravi-meena/index.html" class="btn btn-ghost" target="_blank" rel="noopener">Prototype</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= AI BUILDS & NEWER PROJECTS (added Dec 2026) ================= -->
+<section id="builds">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">AI Builds &amp; Live Tools</span>
+      <h2 class="section-title">Products I designed and built</h2>
+      <p class="section-lead">Working apps and tools, from the idea and PRD to a live link. Every card opens in a new tab.</p>
+    </div>
+    <div class="build-grid">
+      <article class="card build-card reveal">
+        <div class="case-num">AIRTRIBE BUILD · DEC 2026</div>
+        <h3>WorkRadar</h3>
+        <p>AI work-prioritisation dashboard for managers. Fixed rules rank work from Slack, Jira, GitHub and email; AI writes only a checked morning brief.</p>
+        <div class="build-links"><a class="btn btn-navy" href="https://work-radar-jxzu.vercel.app/work-radar-v2/" target="_blank" rel="noopener">Live app</a><a class="btn btn-ghost" href="https://varun-kumar-portfolio-kohl.vercel.app/#workradar" target="_blank" rel="noopener">Case study</a><a class="btn btn-ghost" href="https://github.com/varunkumar1989/Work-radar" target="_blank" rel="noopener">Code</a></div>
+      </article>
+      <article class="card build-card reveal">
+        <div class="case-num">PERSONAL BUILD</div>
+        <h3>ThikanawithAI</h3>
+        <p>Trip-to-stay recommender: describe a trip in English or Hinglish and get a scored, explained shortlist of stays. Rules rank, you decide.</p>
+        <div class="build-links"><a class="btn btn-navy" href="https://thikana-phi.vercel.app" target="_blank" rel="noopener">Live app</a><a class="btn btn-ghost" href="https://github.com/varunkumar1989/Thikana" target="_blank" rel="noopener">Code</a></div>
+      </article>
+      <article class="card build-card reveal">
+        <div class="case-num">PERSONAL BUILD · DEC 2026</div>
+        <h3>Split with friends</h3>
+        <p>Group-trip expense splitter in rupees: share one link, log expenses in seconds and see the fewest payments to settle up. No sign-up, built for phones.</p>
+        <div class="build-links"><a class="btn btn-navy" href="https://split-bill-two-alpha.vercel.app" target="_blank" rel="noopener">Live app</a><a class="btn btn-ghost" href="https://github.com/varunkumar1989/Split-Bill/blob/main/docs/PRD.md" target="_blank" rel="noopener">PRD</a><a class="btn btn-ghost" href="https://github.com/varunkumar1989/Split-Bill" target="_blank" rel="noopener">Code</a></div>
+      </article>
+      <article class="card build-card reveal">
+        <div class="case-num">AIRTRIBE · 5/5</div>
+        <h3>PulseReel Flashpoint</h3>
+        <p>Live demo of my PRD: two-axis risk scoring, review console and context sheets for fast-mobilizing content.</p>
+        <div class="build-links"><a class="btn btn-navy" href="https://lucky-elf-ab851c.netlify.app/" target="_blank" rel="noopener">Live demo</a><a class="btn btn-ghost" href="https://varun-kumar-portfolio-kohl.vercel.app/#pulsereel" target="_blank" rel="noopener">Case study</a></div>
+      </article>
+      <article class="card build-card reveal">
+        <div class="case-num">PERSONAL BUILD · NOV 2026</div>
+        <h3>PM Master Handbook</h3>
+        <p>Interactive PM study system: 12 modules, 29 frameworks, 106 interview questions and a 444-page PDF.</p>
+        <div class="build-links"><a class="btn btn-navy" href="https://pm-master-handbook-varun.netlify.app" target="_blank" rel="noopener">Live site</a><a class="btn btn-ghost" href="https://github.com/varunkumar1989/pm-master-handbook" target="_blank" rel="noopener">Code</a></div>
+      </article>
+      <article class="card build-card reveal">
+        <div class="case-num">FOUNDER · PRE-LAUNCH</div>
+        <h3>SkillNavora</h3>
+        <p>AI learning business I'm founding: WhatsApp enquiry assistant on a structured knowledge base, and the website's information architecture.</p>
+        <div class="build-links"><a class="btn btn-navy" href="https://skillnavora.in" target="_blank" rel="noopener">Website</a></div>
+      </article>
+      <article class="card build-card reveal">
+        <div class="case-num">LEARNING LIBRARY</div>
+        <h3>AI-First Data Engineer Handbooks</h3>
+        <p>Two learning paths I curated, AI-First Data Engineer and GenAI Launchpad: SQL, Power BI, Python, ML, RAG, agents and evaluation.</p>
+        <div class="build-links"><a class="btn btn-navy" href="https://github.com/varunkumar1989/Gpt-handbook-DSA" target="_blank" rel="noopener">Handbooks</a></div>
+      </article>
+      <article class="card build-card reveal">
+        <div class="case-num">AIRTRIBE · IN PROGRESS</div>
+        <h3>Customer feedback workflow</h3>
+        <p>n8n workflow that reads feedback from a sheet, classifies it with an LLM and sends a weekly summary.</p>
+        <div class="build-links"><a class="btn btn-navy" href="https://varun-kumar-portfolio-kohl.vercel.app/#feedback-workflow" target="_blank" rel="noopener">Details</a></div>
+      </article>
+      <article class="card build-card reveal soon">
+        <div class="case-num">COMING JANUARY 2027</div>
+        <h3>More projects coming soon</h3>
+        <p>New AI products and tools I am building now. Check back in January.</p>
+        
+      </article>
+    </div>
+
+    <h3 class="sub-head reveal sub-head-gap">More Airtribe projects, mentor-scored</h3>
+    <div class="build-grid">
+      <article class="card build-card reveal">
+        <div class="case-num">AIRTRIBE · 5/5 · TOP SUBMISSION</div>
+        <h3>QuickBite: Product and System Design</h3>
+        <p>Protect orders first while scaling a food-delivery app to 20 lakh users: priorities, system design and failure plans.</p>
+        <div class="build-links"><a class="btn btn-navy" href="https://varun-kumar-portfolio-kohl.vercel.app/#quickbite" target="_blank" rel="noopener">View case study</a></div>
+      </article>
+      <article class="card build-card reveal">
+        <div class="case-num">AIRTRIBE · 5/5 · TOP SUBMISSION</div>
+        <h3>PulseReel: Fast-Mobilizing Content PRD</h3>
+        <p>Telling a mobilizing rumour apart from an ordinary viral reel, with a two-axis risk score and a review console.</p>
+        <div class="build-links"><a class="btn btn-navy" href="https://varun-kumar-portfolio-kohl.vercel.app/#pulsereel" target="_blank" rel="noopener">View case study</a></div>
+      </article>
+      <article class="card build-card reveal">
+        <div class="case-num">AIRTRIBE · 5/5 · TOP SUBMISSION</div>
+        <h3>Airbnb India: Product-Led Growth</h3>
+        <p>Turning one booking into many users: growth loops, four MVPs and the metrics to prove them.</p>
+        <div class="build-links"><a class="btn btn-navy" href="https://varun-kumar-portfolio-kohl.vercel.app/#airbnb" target="_blank" rel="noopener">View case study</a></div>
+      </article>
+      <article class="card build-card reveal">
+        <div class="case-num">AIRTRIBE · 4.8/5</div>
+        <h3>VitaFit FitStreak: Retention PRD</h3>
+        <p>A retention PRD that asks for a small test before a big launch, with a decision deck.</p>
+        <div class="build-links"><a class="btn btn-navy" href="https://varun-kumar-portfolio-kohl.vercel.app/#vitafit" target="_blank" rel="noopener">View case study</a></div>
+      </article>
+    </div>
+    <div class="build-links" style="margin-top:24px"><a class="btn btn-primary" href="https://varun-kumar-portfolio-kohl.vercel.app/" target="_blank" rel="noopener">See my full portfolio with every Airtribe project</a></div>
+  </div>
+</section>
+
+
+<!-- ================= DOCUMENTS ================= -->
+<section id="documents">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Documents &amp; Links</span>
+      <h2 class="section-title">Every document in one place</h2>
+      <p class="section-lead">32 PDFs including the resume, plus clickable prototypes and live sites. Everything opens in a new tab.</p>
+    </div>
+    <div class="doc-row card reveal resume-row"><h3>Resume</h3><div class="doc-chips"><a class="doc-chip" href="Varun_Kumar_Resume.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Varun Kumar Resume <small>2 pp</small></a></div></div>
+    <h3 class="sub-head reveal">Final submissions</h3><div class="final-grid"><a class="card final-card reveal" href="work/noon/Noon_UAE_UX_Heuristic_Evaluation.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span><span><b>Noon UAE</b><small>Heuristic evaluation · 16 pp</small></span></a><a class="card final-card reveal" href="work/klook/Klook_UX_Evaluation_Redesign.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span><span><b>Klook</b><small>UX evaluation and redesign · 8 pp</small></span></a><a class="card final-card reveal" href="work/zomato/Zomato_UX_10_Slides_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span><span><b>Zomato</b><small>10-slide evaluation · 10 pp</small></span></a><a class="card final-card reveal" href="work/zomato/Zomato_UX_Detailed_Report_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span><span><b>Zomato</b><small>Detailed report · 19 pp</small></span></a><a class="card final-card reveal" href="work/oyo/OYO_UX_Evaluation_v3_10_Pages.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span><span><b>OYO</b><small>v3 10-page deck · 10 pp</small></span></a><a class="card final-card reveal" href="work/oyo/OYO_UX_Evaluation_v3_Detailed_Report.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span><span><b>OYO</b><small>v3 detailed report · 23 pp</small></span></a><a class="card final-card reveal" href="work/slack/Slack_Channel_Creation_UX_7_Pages.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span><span><b>Slack</b><small>7-page brief · 7 pp</small></span></a><a class="card final-card reveal" href="work/slack/Slack_UX_Detailed_Report_37_Pages.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span><span><b>Slack</b><small>Detailed report · 37 pp</small></span></a><a class="card final-card reveal" href="case-studies/Zepto_AOV_Assignment_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span><span><b>Zepto</b><small>Final assignment · 16 pp</small></span></a></div>
+    <h3 class="sub-head reveal">All documents by case study</h3>
+    <div class="doc-grid"><div class="doc-row card reveal"><h3><a href="projects/zepto/index.html">Zepto: Increasing Average Order Value</a></h3><div class="doc-chips"><a class="doc-chip" href="case-studies/Zepto_AOV.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Case study <small>13 pp</small></a><a class="doc-chip" href="case-studies/Zepto_AOV_Assignment_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Final assignment (detailed) <small>16 pp</small></a><a class="doc-chip" href="case-studies/Zepto_AOV_Varun_Kumar_10_Slides.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Presentation deck <small>10 pp</small></a></div></div><div class="doc-row card reveal"><h3><a href="projects/uber/index.html">Uber: Find My Ride</a></h3><div class="doc-chips"><a class="doc-chip" href="case-studies/Uber_Find_My_Ride.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Case study <small>5 pp</small></a><a class="doc-chip" href="case-studies/Uber_Find_My_Ride_Detailed.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Detailed case study <small>16 pp</small></a></div></div><div class="doc-row card reveal"><h3><a href="projects/nykaa/index.html">Nykaa: User Experience Teardown</a></h3><div class="doc-chips"><a class="doc-chip" href="case-studies/Nykaa_UX_Analysis.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Case study <small>12 pp</small></a><a class="doc-chip" href="case-studies/Nykaa_UX_Teardown_7_Slides.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Panel presentation <small>7 pp</small></a></div></div><div class="doc-row card reveal"><h3><a href="projects/skillos/index.html">SkillOS: Workforce Capability Platform</a></h3><div class="doc-chips"><a class="doc-chip" href="case-studies/SkillOS_Product_Strategy.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Case study <small>15 pp</small></a><a class="doc-chip" href="case-studies/SkillOS_Detailed_Presentation.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Detailed presentation <small>15 pp</small></a></div></div><div class="doc-row card reveal"><h3><a href="projects/noon/index.html">Noon UAE: First-Time Buyer Journey</a></h3><div class="doc-chips"><a class="doc-chip" href="work/noon/Noon_UAE_UX_Heuristic_Evaluation.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>UX heuristic evaluation (final) <small>16 pp</small></a></div></div><div class="doc-row card reveal"><h3><a href="projects/klook/index.html">Klook: Booking a Multi-Option Trip</a></h3><div class="doc-chips"><a class="doc-chip" href="work/klook/Klook_UX_Evaluation_Redesign.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>UX evaluation and redesign (final) <small>8 pp</small></a></div></div><div class="doc-row card reveal"><h3><a href="projects/oyo/index.html">OYO: Two Journeys, Guest and Owner</a></h3><div class="doc-chips"><a class="doc-chip" href="work/oyo/OYO_UX_Evaluation_v3_10_Pages.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>10-page deck (final) <small>10 pp</small></a><a class="doc-chip" href="work/oyo/OYO_UX_Evaluation_v3_Detailed_Report.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Detailed report (final) <small>23 pp</small></a><a class="doc-chip" href="work/oyo-app/OYO_UX_Evaluation_9_Pages_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Earlier 9-page brief <small>9 pp</small></a><a class="doc-chip" href="work/oyo-app/OYO_UX_Detailed_Report_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Earlier detailed report <small>19 pp</small></a><a class="doc-chip proto" href="work/oyo/index.html" target="_blank" rel="noopener"><span class="ic">Prototype</span>Interactive case study</a><a class="doc-chip proto" href="work/oyo-v3/index.html" target="_blank" rel="noopener"><span class="ic">Prototype</span>10-page interactive (v3)</a><a class="doc-chip proto" href="work/oyo-app/index.html" target="_blank" rel="noopener"><span class="ic">Prototype</span>Booking &amp; listing prototype</a><a class="doc-chip live" href="https://oyo-varun-v3.netlify.app/" target="_blank" rel="noopener"><span class="ic">Live</span>oyo-varun-v3.netlify.app</a><a class="doc-chip art" href="https://claude.ai/artifact/X16m61bmq12RqtwcoXgvqB" target="_blank" rel="noopener"><span class="ic">Artifact</span>Claude artifact: OYO Two Journeys</a></div></div><div class="doc-row card reveal"><h3><a href="projects/zomato/index.html">Zomato: Customer and Restaurant Partner UX</a></h3><div class="doc-chips"><a class="doc-chip" href="work/zomato/Zomato_UX_10_Slides_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>10-slide evaluation (final) <small>10 pp</small></a><a class="doc-chip" href="work/zomato/Zomato_UX_Detailed_Report_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Detailed report (final) <small>19 pp</small></a><a class="doc-chip proto" href="work/zomato/index.html" target="_blank" rel="noopener"><span class="ic">Prototype</span>Customer &amp; partner prototype</a><a class="doc-chip live" href="https://zomato-varun.netlify.app/" target="_blank" rel="noopener"><span class="ic">Live</span>zomato-varun.netlify.app (earlier version)</a></div></div><div class="doc-row card reveal"><h3>Zomato: Funnel and Retention Analysis</h3><div class="doc-chips"><span class=case-note>Deck available on request</span></div></div><div class="doc-row card reveal"><h3><a href="projects/slack/index.html">Slack: Improving Channel Creation</a></h3><div class="doc-chips"><a class="doc-chip" href="work/slack/Slack_Channel_Creation_UX_7_Pages.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>7-page brief (final) <small>7 pp</small></a><a class="doc-chip" href="work/slack/Slack_UX_Detailed_Report_37_Pages.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Detailed report (final) <small>37 pp</small></a><a class="doc-chip proto" href="work/slack/index.html" target="_blank" rel="noopener"><span class="ic">Prototype</span>Channel creation prototype</a></div></div><div class="doc-row card reveal"><h3><a href="projects/snapdeal/index.html">Snapdeal: Win on Reliability, Not Lowest Price</a></h3><div class="doc-chips"><a class="doc-chip" href="work/snapdeal/Snapdeal_Promise_7_Pages_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>7-page brief <small>7 pp</small></a><a class="doc-chip" href="work/snapdeal/Snapdeal_Promise_Detailed_40_Pages_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Detailed report <small>40 pp</small></a><a class="doc-chip" href="work/snapdeal/Snapdeal_Product_Rescue_5_Pages_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Product rescue plan <small>5 pp</small></a><a class="doc-chip" href="work/snapdeal/Snapdeal_Product_Rescue_Supporting_Analysis_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Supporting analysis <small>12 pp</small></a><a class="doc-chip proto" href="work/snapdeal/index.html" target="_blank" rel="noopener"><span class="ic">Prototype</span>Interactive deck</a><a class="doc-chip proto" href="work/snapdeal/prototype.html" target="_blank" rel="noopener"><span class="ic">Prototype</span>Prototype</a></div></div><div class="doc-row card reveal"><h3><a href="projects/hike/index.html">Hike: Fix Campus Coordination</a></h3><div class="doc-chips"><a class="doc-chip" href="work/reports/hike/Hike_Product_Rescue_5_Pages_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Product rescue plan <small>5 pp</small></a><a class="doc-chip" href="work/reports/hike/Hike_Product_Rescue_Supporting_Analysis_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Supporting analysis <small>11 pp</small></a><a class="doc-chip proto" href="work/hike/index.html" target="_blank" rel="noopener"><span class="ic">Prototype</span>Campus prototype</a></div></div><div class="doc-row card reveal"><h3><a href="projects/byjus/index.html">BYJU&#x27;S: Prove Learning First</a></h3><div class="doc-chips"><a class="doc-chip" href="work/reports/byjus/BYJUS_Product_Rescue_5_Pages_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Product rescue plan <small>5 pp</small></a><a class="doc-chip" href="work/reports/byjus/BYJUS_Product_Rescue_Supporting_Analysis_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Supporting analysis <small>12 pp</small></a></div></div><div class="doc-row card reveal"><h3><a href="projects/koo/index.html">Koo: A Place Where Questions Get Answered</a></h3><div class="doc-chips"><a class="doc-chip" href="work/reports/koo/Koo_Product_Rescue_5_Pages_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Product rescue plan <small>5 pp</small></a><a class="doc-chip" href="work/reports/koo/Koo_Product_Rescue_Supporting_Analysis_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Supporting analysis <small>11 pp</small></a></div></div><div class="doc-row card reveal"><h3><a href="projects/limeroad/index.html">LimeRoad: Improve and Integrate, Don&#x27;t Relaunch</a></h3><div class="doc-chips"><a class="doc-chip" href="work/reports/limeroad/LimeRoad_Product_Rescue_5_Pages_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Product rescue plan <small>5 pp</small></a><a class="doc-chip" href="work/reports/limeroad/LimeRoad_Product_Rescue_Supporting_Analysis_Varun_Kumar.pdf" target="_blank" rel="noopener"><span class="ic">PDF</span>Supporting analysis <small>11 pp</small></a></div></div><div class="doc-row card reveal"><h3><a href="projects/ravi-meena/index.html">Ravi&#x27;s First SIP and Meena&#x27;s Tatkal Ticket</a></h3><div class="doc-chips"><a class="doc-chip proto" href="work/ravi-meena/index.html" target="_blank" rel="noopener"><span class="ic">Prototype</span>Both prototypes</a><a class="doc-chip proto" href="work/ravi-sip/index.html" target="_blank" rel="noopener"><span class="ic">Prototype</span>Ravi&#x27;s first SIP</a><a class="doc-chip proto" href="work/meena-tatkal/index.html" target="_blank" rel="noopener"><span class="ic">Prototype</span>Meena&#x27;s Tatkal ticket</a><a class="doc-chip live" href="https://ravi-meena.netlify.app/" target="_blank" rel="noopener"><span class="ic">Live</span>ravi-meena.netlify.app</a></div></div></div>
+
+    <h3 class="sub-head reveal">Claude artifacts</h3><p class="art-note reveal">Interactive versions hosted on claude.ai. Each opens for visitors once it is shared with "Anyone with the link".</p><div class="doc-grid"><div class="doc-row card reveal"><h3>Zomato</h3><div class="doc-chips"><a class="doc-chip art" href="https://claude.ai/artifact/NL8yiaHhdPBHo8Gx5SPfBL" target="_blank" rel="noopener"><span class="ic">Artifact</span>Customer & Partner Prototype</a><a class="doc-chip art" href="https://claude.ai/artifact/GQAmKHgKsu1PChwp24CcMY" target="_blank" rel="noopener"><span class="ic">Artifact</span>Flow Case Study</a><a class="doc-chip art" href="https://claude.ai/artifact/4tWSkwPvATYBeSuX7fBeac" target="_blank" rel="noopener"><span class="ic">Artifact</span>UX Evaluation</a><a class="doc-chip art" href="https://claude.ai/artifact/LZFRGCjzbMPvzdSwTmTJyj" target="_blank" rel="noopener"><span class="ic">Artifact</span>Cost Clarity Prototype</a></div></div><div class="doc-row card reveal"><h3>OYO</h3><div class="doc-chips"><a class="doc-chip art" href="https://claude.ai/artifact/X16m61bmq12RqtwcoXgvqB" target="_blank" rel="noopener"><span class="ic">Artifact</span>Two Journeys</a><a class="doc-chip art" href="https://claude.ai/artifact/GmZ4yAiPZKHGvhjAvpmEGD" target="_blank" rel="noopener"><span class="ic">Artifact</span>Journeys v3</a><a class="doc-chip art" href="https://claude.ai/artifact/Q6QratWmqF4DymaNvhp2Vm" target="_blank" rel="noopener"><span class="ic">Artifact</span>Booking & Listing Prototype</a><a class="doc-chip art" href="https://claude.ai/artifact/89oZ9KBQGDBgfgYx8vY2Ej" target="_blank" rel="noopener"><span class="ic">Artifact</span>Guest & Owner Journeys</a><a class="doc-chip art" href="https://claude.ai/artifact/Fu7d9Z2BQMbBy2K7f956uH" target="_blank" rel="noopener"><span class="ic">Artifact</span>Listing UX Audit</a></div></div><div class="doc-row card reveal"><h3>Noon UAE</h3><div class="doc-chips"><a class="doc-chip art" href="https://claude.ai/artifact/WnJNSE1AYzAQHhnBinYGzt" target="_blank" rel="noopener"><span class="ic">Artifact</span>Heuristic Evaluation</a></div></div><div class="doc-row card reveal"><h3>Klook</h3><div class="doc-chips"><a class="doc-chip art" href="https://claude.ai/artifact/NgvkYSWfS4hdnmYe1kjYhf" target="_blank" rel="noopener"><span class="ic">Artifact</span>UX Evaluation</a></div></div><div class="doc-row card reveal"><h3>Slack</h3><div class="doc-chips"><a class="doc-chip art" href="https://claude.ai/artifact/6opkweHAf8ZHoMTcuYQWQQ" target="_blank" rel="noopener"><span class="ic">Artifact</span>Onboarding UX Audit</a><a class="doc-chip art" href="https://claude.ai/artifact/5C6J3f9tkuNsRa1DzTHA9W" target="_blank" rel="noopener"><span class="ic">Artifact</span>Channel Flow Lab</a></div></div><div class="doc-row card reveal"><h3>Snapdeal</h3><div class="doc-chips"><a class="doc-chip art" href="https://claude.ai/artifact/22wDi6a2J7Ezz9aShRGExv" target="_blank" rel="noopener"><span class="ic">Artifact</span>Submission</a><a class="doc-chip art" href="https://claude.ai/artifact/WWHmvUAmoEh8kUbzgVroDd" target="_blank" rel="noopener"><span class="ic">Artifact</span>Promise</a><a class="doc-chip art" href="https://claude.ai/artifact/165AaeHDzRGgv7X3hoEddA" target="_blank" rel="noopener"><span class="ic">Artifact</span>Promise Deck</a><a class="doc-chip art" href="https://claude.ai/artifact/UrzFJ7Bb2o8aEnU5zuHaWo" target="_blank" rel="noopener"><span class="ic">Artifact</span>Product Rescue Deck</a><a class="doc-chip art" href="https://claude.ai/artifact/5qGewHRYJoWc5WnabMfsp4" target="_blank" rel="noopener"><span class="ic">Artifact</span>Verified Value Prototype</a><a class="doc-chip art" href="https://claude.ai/artifact/NgVj1hzjw6SLjYneCohAiQ" target="_blank" rel="noopener"><span class="ic">Artifact</span>Jaisa Dikha Prototype</a></div></div><div class="doc-row card reveal"><h3>Hike</h3><div class="doc-chips"><a class="doc-chip art" href="https://claude.ai/artifact/H5m1PfnwNdBC2mejgUboAz" target="_blank" rel="noopener"><span class="ic">Artifact</span>Campus Prototype</a></div></div><div class="doc-row card reveal"><h3>Ravi & Meena</h3><div class="doc-chips"><a class="doc-chip art" href="https://claude.ai/artifact/2w4JAjPQP3aG5RoKatLUzd" target="_blank" rel="noopener"><span class="ic">Artifact</span>Both Prototypes</a><a class="doc-chip art" href="https://claude.ai/artifact/P81Sr8spcgg9GJ3fdHa4cV" target="_blank" rel="noopener"><span class="ic">Artifact</span>Ravi's First SIP</a><a class="doc-chip art" href="https://claude.ai/artifact/YY3u6Q7XtSVMQUye8MvLmJ" target="_blank" rel="noopener"><span class="ic">Artifact</span>Meena's Tatkal</a></div></div><div class="doc-row card reveal"><h3>Portfolio</h3><div class="doc-chips"><a class="doc-chip art" href="https://claude.ai/artifact/XUssueQ899jEe56RcGKax8" target="_blank" rel="noopener"><span class="ic">Artifact</span>Portfolio (all case studies)</a><a class="doc-chip art" href="https://claude.ai/artifact/RgUpQiUmBigLqYnhB3nVyz" target="_blank" rel="noopener"><span class="ic">Artifact</span>Oct 26 Tracker (all PDFs)</a></div></div></div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Experience</span>
+      <h2 class="section-title">15+ years close to the customer and the data</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item current reveal">
+        <span class="tl-dot"></span>
+        <div class="card tl-card">
+          <div class="tl-meta">
+            <h3>American Express</h3>
+            <span class="tl-date">2015 - Present</span>
+          </div>
+          <div class="tl-loc">Gurugram</div>
+          <div class="tl-role">Lead Account Analyst, Global New Accounts</div>
+          <ul>
+            <li>Leads root cause analysis on recurring customer issues with partner teams, reducing call volume</li>
+            <li>Fetches and analyses operational data to forecast call and chat volumes, and plans staffing and capacity accordingly</li>
+            <li>Drives automation and process-improvement projects across multiple workstreams with an 80% success rate</li>
+            <li>Owns end-to-end chat and call flows: assesses change requests, maps impact and updates flows</li>
+            <li>Turns on-the-ground issues into clear requirements and trains teams on process changes</li>
+          </ul>
+          <div class="tl-earlier">
+            <div class="tl-earlier-label">Analyst, Operations · Canada and US markets</div>
+            <ul>
+              <li>Collaborated with GBI team stakeholders to improve the American Express Canada website using chat drivers and customer feedback</li>
+              <li>Requirements gathering, process mapping, gap analysis, user stories and BRDs, stakeholder management</li>
+            </ul>
+          </div>
+          <div class="tl-earlier">
+            <div class="tl-earlier-label">Analyst, Chat Operations · US market</div>
+            <ul>
+              <li>Joined as an analyst monitoring chat volumes, trends and exceptions</li>
+              <li>Worked across departments, including Global New Accounts calling, chat and back office, and on operational data</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-dot"></span>
+        <div class="card tl-card">
+          <div class="tl-meta">
+            <h3>FIS</h3>
+            <span class="tl-date">Vodafone UK account</span>
+          </div>
+          <div class="tl-role" style="margin-top:10px">Senior Associate</div>
+          <ul>
+            <li>Worked in operations handling customer calls and chats for UK telecom customers, resolving account and service issues</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <span class="tl-dot"></span>
+        <div class="card tl-card">
+          <div class="tl-meta">
+            <h3>iEnergizer</h3>
+            <span class="tl-date">4 years</span>
+          </div>
+          <div class="tl-role" style="margin-top:10px">Customer Service Specialist</div>
+          <ul>
+            <li>Worked in operations on customer chats focused on upselling and service, building sales and communication skills</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section id="education">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Education &amp; Learning</span>
+      <h2 class="section-title">Always building the toolkit</h2>
+    </div>
+
+    <div class="edu-grid">
+      <div class="card edu-card reveal">
+        <div class="edu-kind">Degree</div>
+        <h3>Bachelor of Computer Applications (BCA)</h3>
+        <p class="edu-sub">Sikkim Manipal University</p>
+      </div>
+
+      <div class="card edu-card reveal">
+        <div class="edu-kind">School</div>
+        <h3>Class 12</h3>
+        <p class="edu-sub">Bihar School Examination Board (BSEB)</p>
+      </div>
+
+      <div class="card edu-card reveal">
+        <div class="edu-kind">Program</div>
+        <h3>AI Product Management</h3>
+        <p class="edu-sub">End-to-end product craft with an AI-first lens.</p>
+        <div class="pills">
+          <span class="pill">UX &amp; design collaboration</span>
+          <span class="pill">PM communication</span>
+          <span class="pill">Analytics &amp; metrics</span>
+          <span class="pill">Launch</span>
+          <span class="pill">Growth &amp; monetisation</span>
+          <span class="pill">Tech 101 &amp; system design</span>
+          <span class="pill">LLMs</span>
+          <span class="pill">RAG</span>
+          <span class="pill">AI foundations</span>
+          <span class="pill">Vibe coding</span>
+          <span class="pill">Agentic AI</span>
+        </div>
+      </div>
+
+      <div class="card edu-card reveal">
+        <div class="edu-kind">Program</div>
+        <h3>Data Analytics</h3>
+        <p class="edu-sub">Hands-on analysis from query to dashboard.</p>
+        <div class="pills">
+          <span class="pill">SQL</span>
+          <span class="pill">Python</span>
+          <span class="pill">Advanced Excel</span>
+          <span class="pill">Power BI</span>
+          <span class="pill">AI-assisted analysis</span>
+          <span class="pill progress">Machine learning (in progress)</span>
+        </div>
+      </div>
+
+      <div class="card edu-card reveal">
+        <div class="edu-kind">Also learned</div>
+        <h3>Beyond product</h3>
+        <p class="edu-sub">Skills that help me think about growth and storytelling.</p>
+        <div class="pills">
+          <span class="pill">Sales</span>
+          <span class="pill">Social media marketing</span>
+          <span class="pill">Video editing</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESUME ================= -->
+<section id="resume" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Resume</span>
+      <h2 class="section-title">Product Manager · Senior Business Analyst</h2>
+      <p class="section-lead">15+ years in operations and analytics, 11+ at American Express. Two pages, ATS-friendly.</p>
+    </div>
+    <div class="resume-wrap reveal">
+      <object class="resume-frame" data="Varun_Kumar_Resume.pdf" type="application/pdf" aria-label="Varun Kumar resume PDF">
+        <p class="pdf-fallback" style="padding:32px;text-align:center">Your browser can't show the PDF here. <a href="Varun_Kumar_Resume.pdf" target="_blank" rel="noopener">Open the resume PDF</a>.</p>
+      </object>
+      <div class="card resume-side">
+        <h3>Varun Kumar</h3>
+        <p>Lead Account Analyst, Global New Accounts, American Express. Open to Product Manager, APM and Senior Business Analyst roles.</p>
+        <a class="btn btn-navy" href="Varun_Kumar_Resume.pdf" target="_blank" rel="noopener">Open resume</a>
+        <a class="btn btn-ghost" href="Varun_Kumar_Resume.pdf" download>Download PDF</a>
+        <a class="btn btn-ghost" href="#experience">See experience</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-box reveal">
+      <span class="eyebrow" style="color:var(--amber)">Contact</span>
+      <h2>Let's build something customers love</h2>
+      <p class="lead">I'm looking for Product Manager, Associate PM and Business Analyst roles. I'd love to hear from you.</p>
+      <div class="contact-links">
+        <a class="contact-item" id="emailLink" href="mailto:varun.kumar44@yahoo.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+          <span id="emailText">varun.kumar44@yahoo.com</span>
+        </a>
+        <a class="contact-item linkedin-link" href="https://www.linkedin.com/in/varun-pm01" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          <span>linkedin.com/in/varun-pm01</span>
+        </a>
+        <a class="contact-item" href="tel:+919582937173">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+91-9582937173</span>
+        </a>
+        <a class="contact-item" href="https://wa.me/919582937173" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.43 9.43 0 0 1-4.81-1.32l-.34-.2-3.58.94.96-3.49-.23-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.21 4.24-9.45 9.46-9.45 2.53 0 4.9.99 6.69 2.77a9.4 9.4 0 0 1 2.77 6.69c0 5.21-4.24 9.45-9.46 9.45zm8.05-17.5A11.32 11.32 0 0 0 12.05.67C5.78.67.67 5.77.67 12.04c0 2 .52 3.96 1.52 5.69L.57 23.67l6.08-1.6a11.36 11.36 0 0 0 5.4 1.38h.01c6.27 0 11.37-5.1 11.38-11.37 0-3.04-1.18-5.9-3.34-8.05z"/></svg>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+      <a class="btn btn-primary" id="resumeLink" href="Varun_Kumar_Resume.pdf" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+        Download Resume
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2026 Varun Kumar · Independent case studies, not affiliated with any company named.</p>
+    <a class="footer-social linkedin-link" href="https://www.linkedin.com/in/varun-pm01" target="_blank" rel="noopener noreferrer" aria-label="Varun Kumar on LinkedIn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+    </a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var L = window.SITE_LINKS || {};
+  var root = document.documentElement;
+
+  /* ---- Apply links from the config at the top ---- */
+  document.querySelectorAll(".case-link[data-case]").forEach(function (a) {
+    var href = (L.caseStudies && L.caseStudies[a.dataset.case]) || "#";
+    a.setAttribute("href", href);
+    if (href === "#") {
+      a.removeAttribute("target");
+      a.addEventListener("click", function (e) { if (a.getAttribute("href") === "#") e.preventDefault(); });
+    }
+  });
+  if (L.resume) document.getElementById("resumeLink").setAttribute("href", L.resume);
+  if (L.email) {
+    document.getElementById("emailLink").setAttribute("href", "mailto:" + L.email);
+    document.getElementById("emailText").textContent = L.email;
+  }
+  if (L.linkedin) document.querySelectorAll(".linkedin-link").forEach(function (a) { a.setAttribute("href", L.linkedin); });
+
+  /* ---- Theme toggle ---- */
+  function isDark() {
+    var t = root.getAttribute("data-theme");
+    if (t) return t === "dark";
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+  document.getElementById("themeToggle").addEventListener("click", function () {
+    var next = isDark() ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("vk-theme", next); } catch (e) {}
+  });
+
+  /* ---- Mobile menu ---- */
+  var header = document.getElementById("header");
+  var menuBtn = document.getElementById("menuToggle");
+  function setMenu(open) {
+    header.classList.toggle("menu-open", open);
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  }
+  menuBtn.addEventListener("click", function () { setMenu(!header.classList.contains("menu-open")); });
+  document.querySelectorAll("#navLinks a").forEach(function (a) { a.addEventListener("click", function () { setMenu(false); }); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+  document.addEventListener("click", function (e) { if (!header.contains(e.target)) setMenu(false); });
+
+  /* ---- Header shadow on scroll ---- */
+  function onScroll() { header.classList.toggle("scrolled", window.scrollY > 10); }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  /* ---- Reveal on scroll ---- */
+  var reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add("visible"); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add("visible"); });
+  }
+
+  /* ---- Active nav link ---- */
+  var navLinks = document.querySelectorAll("#navLinks a");
+  if ("IntersectionObserver" in window) {
+    var so = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          navLinks.forEach(function (a) { a.classList.toggle("active", a.getAttribute("href") === "#" + en.target.id); });
+        }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    document.querySelectorAll("main section[id]").forEach(function (s) { so.observe(s); });
+  }
+  /* ---- Case study filters ---- */
+  var fbtns = document.querySelectorAll(".filters button");
+  var cases = document.querySelectorAll("#case-studies .case");
+  function applyFilter(f) {
+    var n = 0;
+    fbtns.forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.f === f ? "true" : "false"); });
+    cases.forEach(function (c) {
+      var show = f === "all" || (c.dataset.cat || "").split(" ").indexOf(f) > -1;
+      c.hidden = !show; if (show) { n++; c.classList.add("visible"); }
+    });
+    var fc = document.getElementById("filterCount");
+    if (fc) fc.textContent = n + " of " + cases.length + " case studies";
+  }
+  fbtns.forEach(function (b) { b.addEventListener("click", function () { applyFilter(b.dataset.f); }); });
+  applyFilter("all");
+})();
+</script>
+</body>
+</html>
