@@ -17,7 +17,7 @@ Run now / Monday 9 AM → Read Google Sheet (≤50 rows) → Mask names, emails,
 
 | Step | How |
 |---|---|
-| Guardrail | A Code node runs **before any AI step**: drops the name and email columns, masks emails, phone numbers and the customer's own name inside the text |
+| Guardrail | A Code node runs **before any AI step**: drops the name and email columns, masks emails, phone numbers and people's names inside the text (the customer's own, other customers', and names after words like agent or friend) |
 | Classification | Groq `openai/gpt-oss-120b` returns strict JSON: theme (11 fixed values), sentiment, severity, reason. Feedback is treated as data, never as instructions. Backup: Groq `openai/gpt-oss-20b` |
 | Aggregation | Counts by theme, sentiment and severity are done in code, not by the AI |
 | Summary | Gemini 3 Flash writes one quote and one action for each of the top 3 themes. Code checks every quote word for word against the data |
@@ -29,7 +29,7 @@ Run now / Monday 9 AM → Read Google Sheet (≤50 rows) → Mask names, emails,
 | Hi, this is Priya Nair from Pune. … Call me on +91 90000 00001. | Hi, this is [NAME] from Pune. … Call me on [PHONE]. |
 | … Email me: anita.k@example.com | … Email me: [EMAIL] |
 
-Still slips through: other people's names in the text ("agent Sameer") and places ("Pune").
+Place names such as "Pune" are kept on purpose: they don't identify a person and help spot regional problems. Tested on all 40 rows with no false hits.
 
 ## Results (run of 23 Dec 2026)
 - 40 of 40 rows labelled · 63% negative · 8 high-severity rows
