@@ -18,8 +18,8 @@ const PROFILE = {
 const STATS = [
   ["15+", "years in operations and analytics", "experience"],
   ["11+", "years at American Express", "experience"],
-  ["8 of 10", "mentor-scored projects at 5/5", "work"],
-  ["6", "Top submission tags from the mentor", "work"]
+  ["9 of 11", "mentor-scored projects at 5/5", "work"],
+  ["7", "Top submission tags from the mentor", "work"]
 ];
 
 // Airtribe AI-First Product Management, Cohort 43 (2026). Rubrics and scores copied from the Airtribe dashboard.
@@ -27,9 +27,9 @@ const AIRTRIBE = [
   {
     id: "workradar", name: "WorkRadar", co: "AI product build", kind: "AI build · PRD · UX · working app", when: "Dec 2026",
     title: "WorkRadar: what a manager should act on first, and why",
-    score: null, status: "Submitted Dec 19, awaiting mentor score", top: false,
+    score: 5, top: true,
     brief: "Build WorkRadar, a web app that helps managers see the top work for the day, what happened today, what needs immediate attention and who is blocked, without checking Slack, Jira, GitHub or email one by one. Design and build an AI-powered app that gives a consolidated view of the team's work and priorities. Deliver a PRD and an AI workflow document, the source code, and a note on where AI was used and what was changed by hand.",
-    rubric: [["Product thinking", 25], ["UX and interaction design", 20], ["Working MVP", 30], ["AI workflow", 15], ["Communication and demo", 10]],
+    rubric: [["Product thinking", 25, 5], ["UX and interaction design", 20, 5], ["Working MVP", 30, 5], ["AI workflow", 15, 5], ["Communication and demo", 10, 5]],
     problem: "An engineering manager starts the day by opening Slack, Jira, GitHub and email one by one to work out who is stuck, what is late and what needs a decision. Urgent items hide among routine ones, and a blocked teammate can wait hours before anyone notices.",
     goal: "Within two minutes of opening one screen, a manager knows what to do first, why, and can act on it.",
     did: [
@@ -40,8 +40,9 @@ const AIRTRIBE = [
       "Built a second, manager's-view version; keyboard shortcuts, dark mode and a quick tour. All data is made up for a fictional company."
     ],
     metrics: ["Time to first action after opening the app (goal: under 2 minutes)", "Share of blocked items noticed the same morning", "Trust check: users can explain why an item ranks where it does"],
-    feedback: [], peers: [],
-    learned: ["The mentor score will be added after evaluation."],
+    feedback: ["Outstanding submission; the PRD and AI workflow document were concise and covered every important point.", "Made room for the AI output in the design and kept the screens clear and light on text."],
+    peers: [],
+    learned: ["Next step the mentor suggested: build agents inside the product that act for the manager, such as drafting email replies or flagging attendance."],
     files: [["PRD (PDF)", GH + "workradar-ai-dashboard/WorkRadar-PRD.pdf"], ["UX design (PDF)", GH + "workradar-ai-dashboard/WorkRadar-UX-Design.pdf"], ["AI workflow (PDF)", GH + "workradar-ai-dashboard/WorkRadar-AI-Workflow.pdf"]],
     links: [["Live app", "https://work-radar-jxzu.vercel.app/work-radar-v2/"], ["Walkthrough video", "https://work-radar-jxzu.vercel.app/work-radar-v2/video/"], ["Source code", "https://github.com/varunkumar1989/Work-radar"]]
   },
@@ -255,25 +256,26 @@ const AIRTRIBE = [
   {
     id: "feedback-workflow", name: "Feedback workflow", co: "AI automation", kind: "n8n workflow with an LLM", when: "Dec 2026",
     title: "Customer Feedback Summary Workflow",
-    score: null, status: "In progress, due Dec 26", top: false,
+    score: null, status: "Submitted Dec 24, awaiting mentor score", top: false,
     brief: "Build a workflow that reads customer feedback from a Google Sheet and sends a weekly summary to Slack or email, with LLM classification, aggregation and a privacy guardrail.",
     rubric: [["Workflow setup and automation", 25], ["LLM processing and feedback classification", 25], ["Aggregation, summary and privacy guardrail", 25], ["Evaluation, accuracy and deliverables", 25]],
-    problem: "Teams collect feedback but rarely read all of it every week.",
-    did: ["In progress. This page will be updated with the workflow, screenshots and results once it is submitted."],
-    metrics: [], feedback: [], peers: [], learned: [], files: [], links: []
+    problem: "Teams collect feedback from app reviews, surveys and support emails but rarely read all of it every week, so urgent issues sit next to praise and get missed.",
+    did: ["n8n workflow that reads 40 feedback rows from Google Sheets every Monday at 9 AM IST, or on demand.", "Privacy guardrail runs before any AI step: names, emails and phone numbers are masked.", "An LLM labels each row with theme, sentiment and severity as strict JSON; counts by theme are done in code.", "Emails the product team a top-3 summary with a checked quote and an action for each theme.", "Accuracy: 87% on 15 rows, with labels AI-drafted and checked by hand."],
+    metrics: ["Label accuracy against hand-checked rows", "High-severity items flagged in the same week"], feedback: [], peers: [], learned: [],
+    files: [["Workflow JSON, sample data and README", "https://github.com/varunkumar1989/pm-portfolio/tree/main/customer-feedback-workflow"]], links: []
   }
 ];
 
 // To add a new project or tool: copy one line below, change name, what, tag and links, and save.
 // The first link opens when someone clicks the card. A "More projects coming soon" card always shows last.
 const BUILDS = [
-  { name: "WorkRadar", what: "AI work-prioritisation dashboard for managers. Fixed rules rank the work; AI writes only a checked morning brief.", tag: "Airtribe build · Dec 2026", links: [["Live app", "https://work-radar-jxzu.vercel.app/work-radar-v2/"], ["Code", "https://github.com/varunkumar1989/Work-radar"], ["Case study", "#workradar"]] },
+  { name: "WorkRadar", what: "AI work-prioritisation dashboard for managers. Fixed rules rank the work; AI writes only a checked morning brief.", tag: "Airtribe · 5/5 · Top submission", links: [["Live app", "https://work-radar-jxzu.vercel.app/work-radar-v2/"], ["Code", "https://github.com/varunkumar1989/Work-radar"], ["Case study", "#workradar"]] },
   { name: "ThikanawithAI", what: "Trip-to-stay recommender: describe a trip in English or Hinglish and get a scored, explained shortlist of stays. Rules rank, you decide.", tag: "Personal build", links: [["Live app", "https://thikana-phi.vercel.app"], ["Code", "https://github.com/varunkumar1989/Thikana"]] },
   { name: "Split with friends", what: "Group-trip expense splitter in rupees: share one link, log expenses in seconds and see the fewest payments to settle up. No sign-up, built for phones, with a full PRD.", tag: "Personal build · Dec 2026", links: [["Live app", "https://split-bill-two-alpha.vercel.app"], ["PRD", "https://github.com/varunkumar1989/Split-Bill/blob/main/docs/PRD.md"], ["Code", "https://github.com/varunkumar1989/Split-Bill"]] },
     { name: "PM Master Handbook", what: "Interactive PM study system: 12 modules, 29 frameworks, 106 interview questions and a 444-page PDF, built from Markdown with a Python build script.", tag: "Personal build · Nov 2026", links: [["Live site", "https://pm-master-handbook-varun.netlify.app"]] },
   { name: "SkillNavora", what: "AI learning business I'm founding: WhatsApp enquiry assistant on a structured knowledge base, and the website's information architecture.", tag: "Founder · pre-launch", links: [["Website", "https://skillnavora.in"]] },
   { name: "AI-First Data Engineer Handbooks", what: "Learning library I curated: two paths (AI-First Data Engineer and GenAI Launchpad) covering SQL, Power BI, Python, ML, RAG, agents and evaluation, with practice links.", tag: "Learning library", links: [["Handbooks", "https://github.com/varunkumar1989/Gpt-handbook-DSA"]] },
-  { name: "Customer feedback workflow", what: "n8n workflow that reads feedback from a sheet, classifies it with an LLM and sends a weekly summary. In progress.", tag: "Airtribe · Dec 2026", links: [["Details", "#feedback-workflow"]] }
+  { name: "Customer feedback workflow", what: "n8n workflow that masks personal details, classifies feedback with an LLM and emails a weekly top-3 summary. 87% label accuracy on a checked sample.", tag: "Airtribe · Submitted Dec 2026", links: [["Details", "#feedback-workflow"]] }
 ];
 
 const MORE = [

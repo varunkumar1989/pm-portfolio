@@ -1,6 +1,6 @@
 # Work Radar: what needs a manager first, and why
 
-> **Airtribe AI-First Product Management · December 2026 · Submitted, awaiting score**
+> **Airtribe AI-First Product Management · December 2026 · Mentor score: 5/5 · Top submission**
 > Type: Product build (PRD + UX design + AI workflow + working app) · Solo
 
 ## Problem
@@ -23,7 +23,11 @@ Users trust a visible, fixed set of rules more than an order chosen by AI. The p
 - [AI Workflow (PDF)](WorkRadar-AI-Workflow.pdf)
 
 ## Status
-Submitted; the mentor score will be added after evaluation. All people, companies and messages in the demo are made up.
+Evaluated 5/5 on every rubric line (product thinking, UX and interaction design, working MVP, AI workflow, communication and demo) and tagged Top submission.
+
+**Mentor feedback (paraphrased):** an outstanding submission; the PRD and AI workflow document were concise and covered every important point, and the design made room for the AI output while keeping the screens clear and light on text. Suggested next step: agents inside the product that act for the manager, such as drafting email replies or flagging attendance.
+
+All people, companies and messages in the demo are made up.
 
 ## Links
 - Live app: https://work-radar-jxzu.vercel.app
