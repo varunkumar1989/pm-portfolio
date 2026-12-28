@@ -77,7 +77,7 @@ function buildCard(b, i) {
 const TOOLS = ["SQL","Python","Excel","Power BI","Mixpanel","Figma","Jira","Confluence","Notion","Miro","n8n","Claude Code","ChatGPT","Codex","Vercel","GitHub"];
 const tools = () => `<section class="w tools"><div class="sec2"><h2>Tools I Build With</h2><p>From the first question to a working product.</p></div><ul>${TOOLS.map(t => `<li><span>${esc(t)}</span></li>`).join("")}</ul></section>`;
 
-const BEST = ["workradar", "quickbite", "pulsereel", "airbnb", "zepto", "uber"].map(byId);
+const BEST = ["workradar", "quickbite", "pulsereel", "airbnb", "zepto", "uber", "nykaa", "oyo", "zomato-funnel"].map(byId);
 // One row per project for the Documents list: the first working link up front, the rest under More.
 const ARTMAP = { "Zomato": "Zomato: Customer and Restaurant Partner UX", "OYO": "OYO: Two Journeys, Guest and Owner", "Noon UAE": "Noon UAE: First-Time Buyer Journey", "Klook": "Klook: Booking a Multi-Option Trip", "Slack": "Slack: Improving Channel Creation", "Snapdeal": "Snapdeal: Win on Reliability, Not Lowest Price", "Hike": "Hike: Fix Campus Coordination", "Ravi & Meena": "Ravi's First SIP and Meena's Tatkal Ticket" };
 function DOCROWS() {
@@ -94,23 +94,23 @@ const dl = ([t, l, pg, u]) => `<a class="dl" href="${esc(u)}"${ext(u)}><i>${esc(
 
 function work() {
   const tabs = [["w-case", "Case Studies"], ["w-builds", "AI Builds"], ["w-docs", "Documents"], ["w-exp", "Experience"]];
-  return `<div class="w">
+  return `<div class="w wk">
   <h1 class="t">Work</h1><p class="lead2">${AIRTRIBE.length + MORE.length} projects: ${AIRTRIBE.length} Airtribe core assignments and ${MORE.length} independent case studies, plus my AI builds, every document and my experience.</p>
-  <nav class="jump" aria-label="Parts of my work"><div>${tabs.map(([id, l]) => `<button type="button" data-to="${id}">${esc(l)}</button>`).join("")}</div></nav>
+  <nav class="jump wtabs" aria-label="Parts of my work"><div role="tablist">${tabs.map(([id, l], i) => `<button type="button" role="tab" data-tab="${id}"${i ? "" : " aria-current=\"true\""}>${esc(l)}</button>`).join("")}</div></nav>
   <section id="w-case"><h2 class="grp">Airtribe Core Assignments</h2><p class="undr">${AIRTRIBE.length} core assignments in Airtribe's AI-First Product Management program, Cohort 43. ${scored.length} are mentor-scored: ${fives} scored 5/5, and ${tops} were marked Top Submission by mentors. The ${AIRTRIBE.length}th, the feedback workflow, is awaiting its score.</p>
   <div class="cards">${BEST.map((p, i) => `<a class="p${i === 0 ? " full" : ""}" href="#${p.id}"><div class="pic" style="margin:0"><span class="orb" aria-hidden="true">${AR}</span>${caseCover(p, "wide")}</div><h3>${esc(p.name)}</h3><p>${esc(short(p))}</p><p class="mw">${esc(p.kind)} · ${esc(result(p))}</p></a>`).join("")}</div>
   <details class="seeall"><summary><span>See All ${AIRTRIBE.length + MORE.length} Projects</span><em>${AIRTRIBE.length - BEST.length} more Airtribe assignments and ${MORE.length} independent case studies</em></summary>
   <div class="cards">${AIRTRIBE.filter(p => !BEST.includes(p)).map(p => `<a class="p" href="#${p.id}"><div class="pic" style="margin:0"><span class="orb" aria-hidden="true">${AR}</span>${caseCover(p, "wide")}</div><h3>${esc(p.name)}</h3><p>${esc(short(p))}</p><p class="mw">${esc(p.kind)} · ${esc(result(p))}</p></a>`).join("")}</div>
   <h2 class="grp">Independent Case Studies</h2><p class="undr">${MORE.length} product rescues and UX evaluations I did on my own, not affiliated with the companies named.</p>
   <ul class="list">${MORE.map(m => m.links[0][1] ? `<li><a href="${esc(m.links[0][1])}"${ext(m.links[0][1])}><b>${esc(m.name)}</b><span>${esc(m.what)}</span><i>${esc(m.tag)} ${OUT}</i></a></li>` : `<li><div class="na-row"><b>${esc(m.name)}</b><span>${esc(m.what)}</span><i>${esc(m.tag)} · Files available on request</i></div></li>`).join("")}</ul></details></section>
-  <section id="w-builds"><h2 class="grp">AI Builds</h2><p class="undr">Working products I designed and built with AI tools, from the idea and PRD to a live app.</p>
-  <div class="cards">${BUILDS.slice(0, 3).map((b, i) => buildCard(b, i + 3)).join("")}</div>
-  <details class="seeall"><summary><span>See All ${BUILDS.length} Builds</span><em>${BUILDS.length - 3} more tools, handbooks and workflows</em></summary><div class="cards">${BUILDS.slice(3).map((b, i) => buildCard(b, i + 6)).join("")}</div></details></section>
-  <section id="w-docs"><h2 class="grp">Documents</h2><p class="undr">One link per project. Open "More" for every file, deck and prototype.</p>
+  <section id="w-builds" hidden><h2 class="grp">AI Builds</h2><p class="undr">Working products I designed and built with AI tools, from the idea and PRD to a live app.</p>
+  <div class="cards">${BUILDS.slice(0, 4).map((b, i) => buildCard(b, i + 3)).join("")}</div>
+  <details class="seeall"><summary><span>See All ${BUILDS.length} Builds</span><em>${BUILDS.length - 4} more tools, handbooks and workflows</em></summary><div class="cards">${BUILDS.slice(4).map((b, i) => buildCard(b, i + 7)).join("")}</div></details></section>
+  <section id="w-docs" hidden><h2 class="grp">Documents</h2><p class="undr">One link per project. Open "More" for every file, deck and prototype.</p>
   <ul class="drows">${DOCROWS().map(r => `<li><b>${esc(r.name)}</b>${r.main ? `<a class="link" href="${esc(r.main[1])}"${ext(r.main[1])}>${esc(r.main[0])}</a>` : `<span class="link na">Files on request</span>`}${r.more.length || r.na.length ? `<details><summary>More (${r.more.length + r.na.length})</summary><div class="dls">${r.more.map(dl).join("")}${r.na.length ? `<p class="nap">Available on request: ${r.na.map(x => esc(x)).join(", ")}</p>` : ""}</div></details>` : ""}</li>`).join("")}</ul>
   <h3 class="tgh">GitHub</h3><p class="undr">The work behind each case study and app is open: decks, PRDs, code and prompts.</p>
   <div class="repos">${REPOS().map(([n, d, u]) => `<a href="${u}" target="_blank" rel="noopener"><span class="rt"><b>${esc(n)}</b><em>Public</em></span><span class="rd">${esc(d)}</span></a>`).join("")}</div></section>
-  <section id="w-exp"><h2 class="grp">Experience</h2><p class="undr">15+ years close to the customer and the data, across operations, analytics and business analysis.</p>
+  <section id="w-exp" hidden><h2 class="grp">Experience</h2><p class="undr">15+ years close to the customer and the data, across operations, analytics and business analysis.</p>
   <ol class="edu tl">${TIMELINE.map(([o, r, d]) => `<li><b>${esc(o)}</b><span>${esc(r)}</span><span class="d">${esc(d)}</span></li>`).join("")}</ol>
   <div class="rol"><ul>${JOBS.map(j => `<li><div><h3>${esc(j.org)}</h3><p class="when">${esc(j.when)}</p></div><div>${j.roles.map(([r, d]) => `<div class="rr"><h4>${esc(r)}</h4><p>${esc(d)}</p></div>`).join("")}</div></li>`).join("")}</ul></div>
   <p class="skn"><a class="link" href="${P.resume}"${RA}>Download My Resume</a></p></section>
@@ -206,6 +206,11 @@ const footer = () => `<footer class="foot"><div class="w ftop"><p>Looking for Pr
   <div class="w word" aria-hidden="true"><p>Varun Kumar</p></div></footer>`;
 
 let spy, pendingJump = "";
+function showTab(id) {
+  document.querySelectorAll(".wtabs button").forEach(b => b.toggleAttribute("aria-current", b.dataset.tab === id));
+  ["w-case", "w-builds", "w-docs", "w-exp"].forEach(s => { const el = document.getElementById(s); if (el) el.hidden = s !== id; });
+  const bar = document.querySelector(".wtabs"); if (bar && bar.getBoundingClientRect().top < 0) bar.scrollIntoView();
+}
 function render() {
   let id = location.hash.slice(1) || "home";
   const toAbout = id === "about"; if (toAbout) id = "home";
@@ -214,9 +219,10 @@ function render() {
   app.innerHTML = (p ? detail(p) : view === "work" ? work() : view === "education" ? education() : view === "skills" ? skills() : view === "resume" ? resume() : view === "contact" ? contact() : home()) + footer();
   document.title = p ? `${p.name} case study · Varun Kumar` : view === "home" ? "Varun Kumar · Product Manager portfolio" : `${view[0].toUpperCase() + view.slice(1)} · Varun Kumar`;
   document.querySelectorAll("#menu a").forEach(a => { const h = a.getAttribute("href").slice(1); if (h === (p ? "work" : view)) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
-  if (toAbout) { const m = document.querySelector("details.more"); if (m) m.open = true; document.getElementById("about-me")?.scrollIntoView(); } else if (pendingJump) { document.getElementById(pendingJump)?.scrollIntoView(); pendingJump = ""; } else window.scrollTo({ top: 0, behavior: "instant" });
+  if (toAbout) { const m = document.querySelector("details.more"); if (m) m.open = true; document.getElementById("about-me")?.scrollIntoView(); } else window.scrollTo({ top: 0, behavior: "instant" });
   if (spy) spy.disconnect();
-  if (p || view === "work") {
+  if (view === "work" && pendingJump) { showTab(pendingJump); pendingJump = ""; }
+  if (p) {
     const btns = [...document.querySelectorAll(".jump button")];
     spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) btns.forEach(b => b.toggleAttribute("aria-current", b.dataset.to === e.target.id)); }), { rootMargin: "-30% 0px -60% 0px" });
     btns.forEach(b => { const s = document.getElementById(b.dataset.to); if (s) spy.observe(s); });
@@ -224,9 +230,11 @@ function render() {
 }
 document.addEventListener("click", e => {
   const dj = e.target.closest("[data-jump]");
-  if (dj) { pendingJump = dj.dataset.jump; if (location.hash === "#work") { e.preventDefault(); document.getElementById(pendingJump)?.scrollIntoView({ behavior: "smooth" }); pendingJump = ""; } return; }
+  if (dj) { pendingJump = dj.dataset.jump; if (location.hash === "#work") { e.preventDefault(); showTab(pendingJump); pendingJump = ""; } return; }
   const th = e.target.closest("#theme");
   if (th) { const t = document.documentElement.dataset.theme === "light" ? "dark" : "light"; document.documentElement.dataset.theme = t; try { localStorage.setItem("vk-theme", t); } catch (_) {} th.setAttribute("aria-label", t === "light" ? "Switch to dark mode" : "Switch to light mode"); return; }
+  const wt = e.target.closest(".wtabs button");
+  if (wt) { showTab(wt.dataset.tab); return; }
   const j = e.target.closest(".jump button");
   if (j) { const s = document.getElementById(j.dataset.to); if (s) s.scrollIntoView({ behavior: "smooth" }); return; }
   if (e.target.closest("#copy")) { navigator.clipboard?.writeText(P.email).then(() => { e.target.closest("#copy").textContent = "Email Copied"; }); }
