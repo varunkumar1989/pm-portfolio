@@ -362,3 +362,14 @@ body{font-size:clamp(16px,1.25vw,19px)}
 .tl li:first-child{background:#DCE6F5;color:#0B1220}
 .tl .d{font-weight:500;opacity:1;margin-top:14px}
 @media (max-width:800px){.tl{grid-template-columns:minmax(0,1fr)}}
+
+/* skills page */
+.sk .lead2{max-width:44em}
+.skg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,5vw,72px) clamp(28px,4vw,64px);padding-top:clamp(40px,5vw,72px)}
+.skg section{border-top:1px solid #2F3D5C;padding-top:24px}
+.skg h2{font:400 clamp(24px,2.1vw,31px)/1.2 "Funnel Display",sans-serif;letter-spacing:-.025em}
+.skg p{color:var(--soft);font-size:17px;margin-top:8px}
+.skg ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.skg li{border:1px solid #33446A;background:#ffffff08;border-radius:99px;padding:8px 14px;font-size:15px;line-height:1.3;color:var(--cream)}
+.skn{padding-top:clamp(40px,5vw,64px)}
+@media (max-width:760px){.skg{grid-template-columns:minmax(0,1fr)}.skg li{font-size:14px;padding:7px 12px}}

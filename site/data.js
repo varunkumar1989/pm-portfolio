@@ -310,6 +310,17 @@ const SKILLS = [
   ["Tools", "Figma, Jira, Confluence, Notion, Miro, Claude Code, ChatGPT, Codex, Vercel, Netlify, GitHub"]
 ];
 
+// Skills page. Sources: his Oct 2026 resume site, one-page resumes, Airtribe projects, his builds and Amex roles.
+const SKILLSET = [
+  ["Product Management", "What I use to find the right problem and ship the right thing.", ["Product discovery", "User research and interviews", "Personas and segmentation", "Jobs to be done (JTBD)", "UX teardowns", "Heuristic evaluation", "PRDs and user stories", "RICE and ICE prioritisation", "Roadmapping", "MVP scoping", "Product launch", "Go-to-market (GTM)", "Growth loops and monetisation", "Clickable prototypes", "Working with design teams"]],
+  ["Business Analysis", "What I have done for 11+ years with operations and tech teams.", ["Requirements gathering", "Process mapping", "Gap analysis", "Root cause analysis (5 Whys)", "BRDs", "User stories", "Stakeholder management", "Change management", "Training teams on process changes"]],
+  ["Analytics And Metrics", "How I measure whether a product is working.", ["North Star and KPI trees", "Guardrail metrics", "Funnel analysis", "Cohort and retention analysis", "A/B test design", "Opportunity sizing", "Volume forecasting", "Capacity planning"]],
+  ["Data", "The tools I use to work with numbers.", ["SQL", "Python", "Advanced Excel", "Google Sheets", "Power BI", "Mixpanel", "AI-assisted analysis", "Machine learning (learning now)"]],
+  ["AI And Automation", "What I learned at Airtribe and use in my own builds.", ["AI foundations", "LLMs", "RAG", "Agentic AI", "Prompt engineering", "AI evaluation and guardrails", "Tech 101 and system design basics", "Vibe coding", "n8n workflow automation"]],
+  ["Tools", "What I work in day to day.", ["Figma", "Jira", "Confluence", "Notion", "Miro", "Claude Code", "ChatGPT", "Codex", "Lovable", "Wispr Flow", "GitHub", "Vercel", "Netlify"]],
+  ["Domain", "Where my experience comes from.", ["Fintech and card operations", "Global New Accounts", "AML reviews", "Fraud risk assessment", "Time-sensitive verification", "Chat and call flow design", "Complaint resolution", "Telecom customer support"]]
+];
+
 const EDU = [
   ["AI-First Product Management", "Airtribe · Cohort 43 · 2026 · 11 mentor-scored projects, 9 scored 5/5"],
   ["Data Analytics program", "SQL, Python, Advanced Excel, Power BI; machine learning in progress"],

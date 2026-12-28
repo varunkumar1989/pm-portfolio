@@ -126,6 +126,14 @@ function about() {
   <div class="repos">${repos.map(([n, d, u]) => `<a href="${u}" target="_blank" rel="noopener"><span class="rt"><b>${esc(n)}</b><em>Public</em></span><span class="rd">${esc(d)}</span></a>`).join("")}</div></div>`;
 }
 
+function skills() {
+  const n = SKILLSET.reduce((s, g) => s + g[2].length, 0);
+  return `<div class="w sk">
+  <h1 class="t">Skills</h1><p class="lead2">${n} skills I have learned so far, from 15+ years in operations and analytics, 11+ of them at American Express, and the Airtribe AI-First Product Management program.</p>
+  <div class="skg">${SKILLSET.map(([h, s, l]) => `<section><h2>${esc(h)}</h2><p>${esc(s)}</p><ul>${l.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section>`).join("")}</div>
+  <p class="skn"><a class="link" href="#work">See these skills in my case studies</a></p></div>`;
+}
+
 function contact() {
   return `<div class="w con">
   <h1 class="t">Say Hello</h1><p class="lead2">Write to me about a Product Manager, AI Product Manager, APM or Senior Business Analyst role, ideally in fintech and BFSI.</p>
@@ -163,7 +171,7 @@ function detail(p) {
 }
 
 const footer = () => `<footer class="foot"><div class="w ftop"><p>Looking for Product Manager, AI Product Manager, APM and Senior Business Analyst roles, ideally in fintech and BFSI.</p>
-  <nav aria-label="Footer"><div><h2>Pages</h2><ul><li><a href="#home">Home</a></li><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></div>
+  <nav aria-label="Footer"><div><h2>Pages</h2><ul><li><a href="#home">Home</a></li><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul></div>
   <div><h2>Elsewhere</h2><ul><li><a href="${P.linkedin}" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="${P.repo}" target="_blank" rel="noopener">GitHub</a></li><li><a href="${P.resume}"${RA}>Resume</a></li></ul></div>
   <div><h2>Contact</h2><ul><li><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></li><li><a href="tel:${esc(P.phone.replace(/\s/g, ""))}">${esc(P.phone)}</a></li><li>${esc(P.location)}</li></ul></div></nav></div>
   <div class="w word" aria-hidden="true"><p>Varun Kumar</p></div></footer>`;
@@ -172,8 +180,8 @@ let spy;
 function render() {
   const id = location.hash.slice(1) || "home";
   const p = byId(id);
-  const view = p ? "case" : ["work", "about", "contact"].includes(id) ? id : "home";
-  app.innerHTML = (p ? detail(p) : view === "work" ? work() : view === "about" ? about() : view === "contact" ? contact() : home()) + footer();
+  const view = p ? "case" : ["work", "about", "skills", "contact"].includes(id) ? id : "home";
+  app.innerHTML = (p ? detail(p) : view === "work" ? work() : view === "about" ? about() : view === "skills" ? skills() : view === "contact" ? contact() : home()) + footer();
   document.title = p ? `${p.name} case study · Varun Kumar` : view === "home" ? "Varun Kumar · Product Manager portfolio" : `${view[0].toUpperCase() + view.slice(1)} · Varun Kumar`;
   document.querySelectorAll("#menu a").forEach(a => { const h = a.getAttribute("href").slice(1); if (h === (p ? "work" : view)) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   window.scrollTo({ top: 0, behavior: "instant" });
