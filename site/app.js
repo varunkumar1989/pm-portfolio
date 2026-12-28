@@ -5,7 +5,7 @@ const P = PROFILE;
 const ext = u => u.startsWith("#") || u.startsWith("mailto:") || u.startsWith("tel:") ? "" : ' target="_blank" rel="noopener"';
 const AR = '<svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>';
 const OUT = '<svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M8.5 6H18v9.5"/></svg>';
-const PAL = [["#E3E4C6","#15181c"],["#1E3A2D","#ECEBDD"],["#12414A","#ECEBDD"],["#F0C468","#15181c"],["#A9DCE2","#15181c"],["#2b2f36","#ECEBDD"],["#F2D691","#15181c"],["#A9D6B8","#15181c"]];
+const PAL = [["#DCE6F5","#0B1220"],["#1B2D4F","#E8EEF8"],["#13344A","#E8EEF8"],["#7CB7FF","#0B1220"],["#C9D6EA","#0B1220"],["#243049","#E8EEF8"],["#F2D9A6","#0B1220"],["#BFE3D6","#0B1220"]];
 const byId = id => AIRTRIBE.find(p => p.id === id);
 const short = p => p.title.includes(":") ? p.title.split(":").slice(1).join(":").trim().replace(/^./, c => c.toUpperCase()) : p.title;
 const result = p => p.score != null ? `${p.score}/5${p.top ? " · Top submission" : ""}` : p.status;
@@ -126,7 +126,7 @@ function detail(p) {
   add("s-metrics", "Metrics", p.metrics.length ? `<h2 class="big" id="s-metrics">How I Would Measure It</h2><p>Targets and signals for a first trial, not measured results.</p><ol class="why">${p.metrics.map((d, n) => `<li><span class="nn" aria-hidden="true">${n + 1}</span><p>${esc(d)}</p></li>`).join("")}</ol>` : "");
   add("s-review", "Mentor’s Review", p.feedback.length ? `<section class="mq" id="s-review"><h2>Mentor’s Review</h2>${p.feedback.map(f => `<blockquote>${esc(f)}</blockquote>`).join("")}<p>Airtribe mentor, paraphrased.</p></section>` : "");
   add("s-peers", "Peer Reviews", p.peers.length ? `<section class="mq" id="s-peers"><h2>Peer Reviews</h2>${p.peers.map(f => `<blockquote>${esc(f)}</blockquote>`).join("")}<p>Cohort peers, paraphrased.</p></section>` : "");
-  add("s-learn", "Learnings", p.learned.length ? `<section class="learn${i % 2 ? " dk" : ""}" id="s-learn" style="--lc:${i % 2 ? "#12414A" : "#E3E4C6"}"><h2>What I Would Do Differently</h2><ul>${p.learned.map(l => `<li>${esc(l)}</li>`).join("")}</ul></section>` : "");
+  add("s-learn", "Learnings", p.learned.length ? `<section class="learn${i % 2 ? " dk" : ""}" id="s-learn" style="--lc:${i % 2 ? "#1B2D4F" : "#DCE6F5"}"><h2>What I Would Do Differently</h2><ul>${p.learned.map(l => `<li>${esc(l)}</li>`).join("")}</ul></section>` : "");
   const files = [...p.files, ...p.links];
   add("s-files", "Files", files.length ? `<section class="srcs" id="s-files"><h2 class="big" style="padding-top:clamp(96px,12vw,170px)">Files And Links</h2><p>Every document for this project. More is in my GitHub repository.</p><ul class="list">${files.map(([t, u]) => `<li><a href="${esc(u)}"${ext(u)}><b>${esc(t)}</b><span>${esc(p.name)}</span><i>${u.includes("github.com") ? "GitHub" : "Open"} ${OUT}</i></a></li>`).join("")}</ul></section>` : "");
   return `
