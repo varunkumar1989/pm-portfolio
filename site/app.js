@@ -61,7 +61,7 @@ function buildCard(b, i) {
 }
 
 const TOOLS = ["SQL","Python","Excel","Power BI","Mixpanel","Figma","Jira","Confluence","Notion","Miro","n8n","Claude Code","ChatGPT","Codex","Vercel","GitHub"];
-const tools = () => `<section class="w tools"><div class="sec2"><h2>Tools I Build With</h2><p>From the first question to a working product.</p></div><ul>${TOOLS.map(t => `<li><i aria-hidden="true">${esc(t.replace(/[^A-Za-z0-9 ]/g, "").split(" ").map(x => x[0]).join("").slice(0, 2))}</i><span>${esc(t)}</span></li>`).join("")}</ul></section>`;
+const tools = () => `<section class="w tools"><div class="sec2"><h2>Tools I Build With</h2><p>From the first question to a working product.</p></div><ul>${TOOLS.map(t => `<li><i aria-hidden="true">${esc((t.includes(" ") ? t.split(" ").map(x => x[0]).join("") : t.slice(0, 2)).slice(0, 2))}</i><span>${esc(t)}</span></li>`).join("")}</ul></section>`;
 
 function work() {
   return `<div class="w">
@@ -132,7 +132,6 @@ function detail(p) {
   return `
   <div class="back w"><a href="#work">${AR}<span>All Work</span></a></div>
   <article class="case w">
-    <div class="pic" style="margin:0 0 clamp(40px,5vw,72px)">${caseCover(p, "wide")}</div>
     <h1>${esc(p.name)}</h1><p class="lead">${esc(short(p))}</p>
     <dl class="facts"><div><dt>Area</dt><dd>${esc(p.co)}</dd></div><div><dt>Type</dt><dd>${esc(p.kind)}</dd></div><div><dt>When</dt><dd>${esc(p.when)}</dd></div><div><dt>Result</dt><dd>${p.score != null ? `${p.score}/5 mentor score${p.top ? ", Top submission" : ""}` : esc(p.status)}</dd></div></dl>
     ${files.length ? `<div class="links">${files.map(l => pill(l)).join("")}</div>` : ""}
@@ -157,7 +156,7 @@ function render() {
   app.innerHTML = (p ? detail(p) : view === "work" ? work() : view === "about" ? about() : view === "contact" ? contact() : home()) + footer();
   document.title = p ? `${p.name} case study · Varun Kumar` : view === "home" ? "Varun Kumar · Product Manager portfolio" : `${view[0].toUpperCase() + view.slice(1)} · Varun Kumar`;
   document.querySelectorAll("#menu a").forEach(a => { const h = a.getAttribute("href").slice(1); if (h === (p ? "work" : view)) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
-  window.scrollTo(0, 0);
+  window.scrollTo({ top: 0, behavior: "instant" });
   if (spy) spy.disconnect();
   if (p) {
     const btns = [...document.querySelectorAll(".jump button")];
