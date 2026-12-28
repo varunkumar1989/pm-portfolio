@@ -18,8 +18,8 @@ const PROFILE = {
 const STATS = [
   ["15+", "years in operations and analytics", "experience"],
   ["11+", "years at American Express", "experience"],
-  ["9 of 11", "mentor-scored projects at 5/5", "work"],
-  ["7", "Top submission tags from the mentor", "work"]
+  ["9 of 11", "mentor-scored projects scored 5/5", "work"],
+  ["7", "projects marked Top Submission by mentors", "work"]
 ];
 
 // Airtribe AI-First Product Management, Cohort 43 (2026). Rubrics and scores copied from the Airtribe dashboard.
@@ -297,8 +297,8 @@ const JOBS = [
     ["Analyst, Operations (Canada and US markets) · Nov 2018 to Dec 2025", "Worked with the GBI team on the American Express Canada website: requirements gathering, process mapping, gap analysis, user stories, BRDs and stakeholder management."],
     ["Analyst, Chat Operations (US market) · Jul 2015 to Nov 2018", "Supported US card members through chat and complaint resolution, and monitored chat volumes, trends and exceptions across calling, chat and back-office teams."]
   ]},
-  { org: "FIS Global (Vodafone UK account)", when: "2014 to Jul 2015 · Gurugram", roles: [["Senior Associate", "Handled customer calls, chats and back-office support for UK telecom customers."]] },
-  { org: "iEnergizer", when: "4 years", roles: [["Customer Service Specialist", "Handled customer chats for service requests and upselling."]] }
+  { org: "FIS Global (Vodafone UK account)", when: "About 9 months [DATES: TODO] · Gurugram", roles: [["Senior Associate", "Handled customer calls, chats and back-office support for UK telecom customers."]] },
+  { org: "iEnergizer", when: "About 4 years [DATES: TODO]", roles: [["Customer Service Specialist", "Handled customer chats for service requests and upselling."]] }
 ];
 
 const SKILLS = [
@@ -311,8 +311,8 @@ const SKILLS = [
 ];
 
 const EDU = [
-  ["AI-First Product Management", "Airtribe · Cohort 43 · 2026 · 12 mentor-reviewed projects"],
+  ["AI-First Product Management", "Airtribe · Cohort 43 · 2026 · 11 mentor-scored projects, 9 scored 5/5"],
   ["Data Analytics program", "SQL, Python, Advanced Excel, Power BI; machine learning in progress"],
-  ["Bachelor of Computer Applications (BCA)", "Sikkim Manipal University"],
+  ["Bachelor of Computer Applications (BCA)", "Sikkim Manipal University · 2008 to 2011"],
   ["Class 12", "Bihar School Examination Board (BSEB)"]
 ];
