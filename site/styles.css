@@ -450,3 +450,8 @@ body{font-size:clamp(16px,1.25vw,19px)}
 [data-theme=light] .dl:hover{border-color:#1F5FBF}
 [data-theme=light] .soon .cv{border-color:#C3CCDB}
 [data-theme=light]{--fade:linear-gradient(180deg,#0B1220 22%,#4A5670 100%);--glow:radial-gradient(90% 85vh at 50% -12vh,#DCE6F5 0,#EEF2F8 42%,#F5F7FB 100%)}
+[data-theme=light] .mine figure{color:#F4F7FB}
+[data-theme=light] .ftop h2,[data-theme=light] .cards .mw{color:#4A5670}
+[data-theme=light] .word p{color:#9AA6BC}
+.lgo .av{width:38px;height:38px;border-radius:50%;object-fit:cover;object-position:50% 30%;border:1px solid #ffffff55;flex:none}
+[data-theme=light] .lgo .av{border-color:#0B122033}

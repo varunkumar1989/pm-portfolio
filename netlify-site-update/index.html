@@ -75,7 +75,7 @@
       --heading: #F1F4FA;
       --tag-bg: #1F2E4C;
       --tag-text: #C9D5EC;
-      --amber-soft: #2E2516;
+      --amber-soft: #2E2516; --amber-strong: #F2B661;
       --header-bg: rgba(14, 22, 38, 0.86);
       --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 16px rgba(0, 0, 0, 0.25);
       --shadow-hover: 0 4px 10px rgba(0, 0, 0, 0.35), 0 16px 40px rgba(0, 0, 0, 0.4);
@@ -91,7 +91,7 @@
     --heading: #F1F4FA;
     --tag-bg: #1F2E4C;
     --tag-text: #C9D5EC;
-    --amber-soft: #2E2516;
+    --amber-soft: #2E2516; --amber-strong: #F2B661;
     --header-bg: rgba(14, 22, 38, 0.86);
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 16px rgba(0, 0, 0, 0.25);
     --shadow-hover: 0 4px 10px rgba(0, 0, 0, 0.35), 0 16px 40px rgba(0, 0, 0, 0.4);
@@ -167,8 +167,9 @@
     display: flex; align-items: center; gap: 10px;
     font-weight: 800; font-size: 18px; color: var(--heading); text-decoration: none;
   }
+  .logo-mark img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: 50% 30%; display: block; }
   .logo-mark {
-    width: 36px; height: 36px; border-radius: 9px;
+    width: 36px; height: 36px; border-radius: 50%; overflow: hidden; border: 1px solid var(--border);
     background: var(--navy); color: var(--amber);
     display: grid; place-items: center; font-size: 15px; letter-spacing: .02em;
   }
@@ -492,8 +493,8 @@
   .doc-chips { display: flex; flex-wrap: wrap; gap: 8px; }
   .doc-chip { display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px 7px 7px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg-alt); text-decoration: none; font-size: 14px; font-weight: 600; color: var(--heading); transition: border-color .2s, transform .2s; }
   .doc-chip:hover { border-color: var(--amber); transform: translateY(-1px); }
-  .doc-chip small { font-weight: 500; color: var(--text-muted); }
-  .doc-chip .ic { font-size: 10.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: 3px 7px; border-radius: 6px; background: var(--navy); color: #fff; }
+  .doc-chip small { font-size: 13px; font-weight: 500; color: var(--text-muted); }
+  .doc-chip .ic { font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: 3px 7px; border-radius: 6px; background: var(--navy); color: #fff; }
   .doc-chip.proto .ic { background: var(--amber); color: #1A1406; }
   .doc-chip.live .ic { background: #1C7C45; }
   .doc-chip.art .ic { background: #5B3FA8; }
@@ -551,7 +552,7 @@
 <header class="site-header" id="header">
   <div class="container nav">
     <a href="#home" class="logo" aria-label="Varun Kumar, home">
-      <span class="logo-mark">VK</span>
+      <span class="logo-mark"><img src="avatar.jpg" alt="" width="36" height="36"></span>
       <span>Varun Kumar</span>
     </a>
 
@@ -615,12 +616,12 @@
       <div class="about-text reveal">
         <p>I'm a product and business analysis professional with <strong>15+ years in operations and analytics</strong>, including <strong>11+ years at American Express</strong>, where I'm currently a <strong>Lead Account Analyst in Global New Accounts</strong>.</p>
         <p>I own chat and call flows, operational data, root cause analysis and process-change training. My RCA work has <strong>reduced call volume</strong>, I <strong>forecast call and chat volumes</strong> to plan capacity, and I partnered with the GBI team to <strong>improve the American Express Canada website</strong>. I also drive automation and process-improvement projects.</p>
-        <p>I'm trained in <strong>AI Product Management</strong> and have completed <strong>16 case studies</strong>: end-to-end product case studies across quick-commerce, mobility, e-commerce UX, food delivery and B2B SaaS, plus UX evaluations, product rescues and clickable prototypes.</p>
+        <p>I'm trained in <strong>AI Product Management</strong> and have completed <strong>22 projects</strong>: 12 Airtribe core assignments and 10 independent case studies, across quick-commerce, mobility, e-commerce UX, food delivery and B2B SaaS, including UX evaluations, product rescues and clickable prototypes.</p>
       </div>
       <div class="stats reveal">
         <div class="stat"><div class="stat-num">15+</div><div class="stat-label">Years Experience</div></div>
         <div class="stat"><div class="stat-num">11<span class="accent">+</span></div><div class="stat-label">Years at American Express</div></div>
-        <div class="stat"><div class="stat-num">16</div><div class="stat-label">Case Studies</div></div>
+        <div class="stat"><div class="stat-num">22</div><div class="stat-label">Projects</div></div>
         <div class="stat"><div class="stat-num">9/11</div><div class="stat-label">Airtribe Projects Scored 5/5</div></div>
       </div>
     </div>
@@ -653,8 +654,8 @@
     <div class="section-head reveal">
       <nav class="work-jump" aria-label="Parts of my work"><a href="#case-studies">Case Studies</a><a href="#builds">AI Builds</a><a href="#documents">Documents</a><a href="#experience">Experience</a></nav>
       <span class="eyebrow">Work · Case Studies</span>
-      <h2 class="section-title">16 product problems, end to end</h2>
-      <p class="section-lead">Product strategy, UX evaluations, product rescues and clickable prototypes. Each one goes from research and root cause to solutions, priorities and success metrics, with the full documents attached.</p>
+      <h2 class="section-title">16 case studies, end to end</h2>
+      <p class="section-lead">6 Airtribe core assignments and 10 independent case studies. Product strategy, UX evaluations, product rescues and clickable prototypes. Each one goes from research and root cause to solutions, priorities and success metrics, with the full documents attached. The other 6 Airtribe core assignments are under AI Builds.</p>
       <div class="filters" role="group" aria-label="Filter case studies"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="product" aria-pressed="false">Product strategy</button><button type="button" data-f="ux" aria-pressed="false">UX evaluation</button><button type="button" data-f="rescue" aria-pressed="false">Product rescue</button><button type="button" data-f="proto" aria-pressed="false">Prototypes</button></div>
       <p class="filter-count" id="filterCount" aria-live="polite"></p>
     </div>
@@ -1380,7 +1381,7 @@
       <div class="card edu-card reveal">
         <div class="edu-kind">Degree</div>
         <h3>Bachelor of Computer Applications (BCA)</h3>
-        <p class="edu-sub">Sikkim Manipal University</p>
+        <p class="edu-sub">Sikkim Manipal University · 2008 to 2011</p>
       </div>
 
       <div class="card edu-card reveal">

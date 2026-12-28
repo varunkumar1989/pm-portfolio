@@ -89,17 +89,18 @@ const tools = () => `<section class="w tools"><div class="sec2"><h2>Tools I Buil
 
 function work() {
   const tabs = [["w-case", "Case Studies"], ["w-builds", "AI Builds"], ["w-docs", "Documents"], ["w-exp", "Experience"]];
+  const dn = t => DOCS.reduce((s, g) => s + g[2].filter(x => x[0] === t).length, 0);
   const dl = ([t, l, pg, u]) => `<a class="dl" href="${esc(u)}" target="_blank" rel="noopener"><i>${esc(t)}</i><span>${esc(l)}</span>${pg ? `<em>${esc(pg)}</em>` : ""}</a>`;
   return `<div class="w">
-  <h1 class="t">Work</h1><p class="lead2">Product case studies, AI builds, every document, and my experience, all on one page.</p>
+  <h1 class="t">Work</h1><p class="lead2">${AIRTRIBE.length + MORE.length} projects: ${AIRTRIBE.length} Airtribe core assignments and ${MORE.length} independent case studies, plus my AI builds, every document and my experience.</p>
   <nav class="jump" aria-label="Parts of my work"><div>${tabs.map(([id, l]) => `<button type="button" data-to="${id}">${esc(l)}</button>`).join("")}</div></nav>
-  <section id="w-case"><h2 class="grp">Airtribe Core Assignments</h2><p class="undr">Airtribe's AI-First Product Management program, Cohort 43: ${scored.length} mentor-scored projects, ${fives} scored 5/5, and ${tops} marked Top Submission by mentors. One more, the feedback workflow, is awaiting its score.</p>
+  <section id="w-case"><h2 class="grp">Airtribe Core Assignments</h2><p class="undr">${AIRTRIBE.length} core assignments in Airtribe's AI-First Product Management program, Cohort 43. ${scored.length} are mentor-scored: ${fives} scored 5/5, and ${tops} were marked Top Submission by mentors. The ${AIRTRIBE.length}th, the feedback workflow, is awaiting its score.</p>
   <div class="cards">${AIRTRIBE.map((p, i) => `<a class="p${i === 0 ? " full" : ""}" href="#${p.id}"><div class="pic" style="margin:0"><span class="orb" aria-hidden="true">${AR}</span>${caseCover(p, "wide")}</div><h3>${esc(p.name)}</h3><p>${esc(short(p))}</p><p class="mw">${esc(p.kind)} · ${esc(result(p))}</p></a>`).join("")}</div>
-  <h2 class="grp">More Case Studies</h2><p class="undr">Independent product rescues and UX evaluations, not affiliated with the companies named.</p>
+  <h2 class="grp">Independent Case Studies</h2><p class="undr">${MORE.length} product rescues and UX evaluations I did on my own, not affiliated with the companies named.</p>
   <ul class="list">${MORE.map(m => `<li><a href="${esc(m.links[0][1])}"${ext(m.links[0][1])}><b>${esc(m.name)}</b><span>${esc(m.what)}</span><i>${esc(m.tag)} ${OUT}</i></a></li>`).join("")}</ul></section>
   <section id="w-builds"><h2 class="grp">AI Builds</h2><p class="undr">Working products I designed and built with AI tools, from the idea and PRD to a live app.</p>
   <div class="cards">${BUILDS.map((b, i) => buildCard(b, i + 3)).join("")}</div></section>
-  <section id="w-docs"><h2 class="grp">Documents</h2><p class="undr">Every document in one place: ${DOCS.reduce((s, g) => s + g[2].length, 0)} files across ${DOCS.length} case studies, plus my resume and the Claude artifacts behind the prototypes.</p>
+  <section id="w-docs"><h2 class="grp">Documents</h2><p class="undr">Every document in one place, for ${DOCS.length} projects: ${dn("PDF") + 1} PDFs including my resume, ${dn("Prototype")} clickable prototypes, ${dn("Live")} live sites and ${ARTS.reduce((s, g) => s + g[1].length, 0)} Claude artifacts.</p>
   <div class="docs"><div class="dg"><h3>Resume</h3><div class="dls">${dl(["PDF", "Varun Kumar Resume", "2 pp", P.resume])}</div></div>
   ${DOCS.map(([h, pg, l]) => `<div class="dg"><h3>${pg ? `<a href="${esc(pg)}" target="_blank" rel="noopener">${esc(h)} ${OUT}</a>` : esc(h)}</h3><div class="dls">${l.map(dl).join("")}</div></div>`).join("")}</div>
   <h3 class="tgh">Claude Artifacts</h3><p class="undr">Interactive versions of the case studies and prototypes.</p>
