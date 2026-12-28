@@ -93,7 +93,7 @@ function work() {
   return `<div class="w">
   <h1 class="t">Work</h1><p class="lead2">Product case studies, AI builds, every document, and my experience, all on one page.</p>
   <nav class="jump" aria-label="Parts of my work"><div>${tabs.map(([id, l]) => `<button type="button" data-to="${id}">${esc(l)}</button>`).join("")}</div></nav>
-  <section id="w-case"><h2 class="grp">Airtribe Case Studies</h2><p class="undr">Airtribe's AI-First Product Management program, Cohort 43: ${scored.length} mentor-scored projects, ${fives} scored 5/5, and ${tops} marked Top Submission by mentors. One more, the feedback workflow, is awaiting its score.</p>
+  <section id="w-case"><h2 class="grp">Airtribe Core Assignments</h2><p class="undr">Airtribe's AI-First Product Management program, Cohort 43: ${scored.length} mentor-scored projects, ${fives} scored 5/5, and ${tops} marked Top Submission by mentors. One more, the feedback workflow, is awaiting its score.</p>
   <div class="cards">${AIRTRIBE.map((p, i) => `<a class="p${i === 0 ? " full" : ""}" href="#${p.id}"><div class="pic" style="margin:0"><span class="orb" aria-hidden="true">${AR}</span>${caseCover(p, "wide")}</div><h3>${esc(p.name)}</h3><p>${esc(short(p))}</p><p class="mw">${esc(p.kind)} · ${esc(result(p))}</p></a>`).join("")}</div>
   <h2 class="grp">More Case Studies</h2><p class="undr">Independent product rescues and UX evaluations, not affiliated with the companies named.</p>
   <ul class="list">${MORE.map(m => `<li><a href="${esc(m.links[0][1])}"${ext(m.links[0][1])}><b>${esc(m.name)}</b><span>${esc(m.what)}</span><i>${esc(m.tag)} ${OUT}</i></a></li>`).join("")}</ul></section>
