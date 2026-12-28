@@ -39,7 +39,7 @@ function home() {
     </div>
     <figure class="me"><img src="assets/profile.png" alt="Portrait of Varun Kumar" width="420" height="420"><figcaption><b>Lead Account Analyst, American Express</b><span>${esc(P.email)}</span><span>${esc(P.phone)}</span></figcaption></figure>
   </section>
-  <div class="w"><ul class="proof">${STATS.map(([n, t, go]) => `<li><a href="#${go === "experience" ? "about" : "work"}"><b>${esc(n)}</b><span>${esc(t)}</span></a></li>`).join("")}</ul></div>
+  <div class="w"><ul class="proof">${STATS.map(([n, t, go]) => `<li><a href="#${go}"><b>${esc(n)}</b><span>${esc(t)}</span></a></li>`).join("")}</ul></div>
 
   <div class="sec w"><h2>Top Submissions</h2><p class="sech">Mentor-scored work from Airtribe's AI-First Product Management program.</p></div>
   <section class="topw">
@@ -62,11 +62,17 @@ function home() {
     <h3 class="tgh">Education and Learning</h3><ul class="tiles">${[["Airtribe","AI-First Product Management"],["Sikkim Manipal University","BCA, 2008 to 2011"]].map(([b, s]) => `<li class="on"><b>${esc(b)}</b><span>${esc(s)}</span></li>`).join("")}</ul>
     <p class="undr">Where I have worked, the kind of work I did there, and where I studied.</p></section>
 
+  <section class="w" id="about-me"><div class="sec2"><h2>About Me</h2><p>Front-line insight, product-minded execution.</p></div>
+  <ol class="steps">${ABOUT_STEPS().map(([b, s, p]) => `<li><b>${esc(b)}</b><p><strong>${esc(s)}</strong>${esc(p)}</p></li>`).join("")}</ol></section>
+
+  <section class="w str hw"><div class="sec2"><h2>How I Work</h2><p>The same four steps on every case, from the live product and real users to a measurable plan.</p></div>
+    <ul>${HOWSTEPS.map(([k, v], i) => `<li><span class="nn">0${i + 1}</span><h3>${esc(k)}</h3><p>${esc(v)}</p></li>`).join("")}</ul></section>
+
   <section class="w role"><h2>I Work Where Customer Problems Meet Product Decisions, Turning Messy Operations Into Clear Requirements.</h2>
     <div class="how"><p class="lead3">From root cause analysis at American Express to mentor-scored product case studies, I work where the decisions get made.</p>
-    <div><h3>How I Work</h3><p>At American Express I lead root cause analysis on recurring customer issues, forecast call and chat volumes for staffing, own chat and call flows, and have written requirements, process maps, BRDs and user stories with the GBI team for the Canada website.</p><p>In Airtribe's AI-First Product Management program I took that into ${scored.length} mentor-scored product projects, ${fives} scored 5/5, and I now build working products with AI tools.</p><p><a class="link" href="#about">Know Me</a></p></div></div></section>
+    <div><h3>How I Work</h3><p>At American Express I lead root cause analysis on recurring customer issues, forecast call and chat volumes for staffing, own chat and call flows, and have written requirements, process maps, BRDs and user stories with the GBI team for the Canada website.</p><p>In Airtribe's AI-First Product Management program I took that into ${scored.length} mentor-scored product projects, ${fives} scored 5/5, and I now build working products with AI tools.</p><p><a class="link" href="#skills">See My Skills</a></p></div></div></section>
 
-  <section class="w str"><div class="sec2"><h2>Strategy To Execution</h2><p>Every product needs both a clear problem and careful delivery. These are the skills I bring to each step.</p></div>
+  <section class="w str"><div class="sec2"><h2>Strategy To Execution</h2><p>Every product needs both a clear problem and careful delivery. These are the skills I bring to each step. <a class="inl" href="#skills">See all my skills</a>.</p></div>
     <ul>${SKILLS.map(([k, v]) => `<li><h3>${esc(k)}</h3><p>${esc(v)}</p></li>`).join("")}</ul></section>
   ${tools()}
   <section class="w mine"><figure><blockquote>I turn customer problems into product decisions.</blockquote><figcaption>${esc(P.name)}</figcaption></figure></section>
@@ -82,48 +88,63 @@ const TOOLS = ["SQL","Python","Excel","Power BI","Mixpanel","Figma","Jira","Conf
 const tools = () => `<section class="w tools"><div class="sec2"><h2>Tools I Build With</h2><p>From the first question to a working product.</p></div><ul>${TOOLS.map(t => `<li><span>${esc(t)}</span></li>`).join("")}</ul></section>`;
 
 function work() {
+  const tabs = [["w-case", "Case Studies"], ["w-builds", "AI Builds"], ["w-docs", "Documents"], ["w-exp", "Experience"]];
+  const dl = ([t, l, pg, u]) => `<a class="dl" href="${esc(u)}" target="_blank" rel="noopener"><i>${esc(t)}</i><span>${esc(l)}</span>${pg ? `<em>${esc(pg)}</em>` : ""}</a>`;
   return `<div class="w">
-  <h1 class="t">Work</h1><p class="lead2">Product case studies, AI builds and UX evaluations, from mentor-scored projects to live apps.</p>
-  <h2 class="grp">Airtribe Case Studies</h2><p class="undr">Airtribe's AI-First Product Management program, Cohort 43: ${scored.length} mentor-scored projects, ${fives} scored 5/5, and ${tops} marked Top Submission by mentors. One more, the feedback workflow, is awaiting its score.</p>
+  <h1 class="t">Work</h1><p class="lead2">Product case studies, AI builds, every document, and my experience, all on one page.</p>
+  <nav class="jump" aria-label="Parts of my work"><div>${tabs.map(([id, l]) => `<button type="button" data-to="${id}">${esc(l)}</button>`).join("")}</div></nav>
+  <section id="w-case"><h2 class="grp">Airtribe Case Studies</h2><p class="undr">Airtribe's AI-First Product Management program, Cohort 43: ${scored.length} mentor-scored projects, ${fives} scored 5/5, and ${tops} marked Top Submission by mentors. One more, the feedback workflow, is awaiting its score.</p>
   <div class="cards">${AIRTRIBE.map((p, i) => `<a class="p${i === 0 ? " full" : ""}" href="#${p.id}"><div class="pic" style="margin:0"><span class="orb" aria-hidden="true">${AR}</span>${caseCover(p, "wide")}</div><h3>${esc(p.name)}</h3><p>${esc(short(p))}</p><p class="mw">${esc(p.kind)} · ${esc(result(p))}</p></a>`).join("")}</div>
-  <h2 class="grp">AI Builds</h2><p class="undr">Working products I designed and built with AI tools, from the idea and PRD to a live app.</p>
-  <div class="cards">${BUILDS.map((b, i) => buildCard(b, i + 3)).join("")}<div class="p soon"><div class="pic" style="margin:0"><div class="cv wide"><div class="m"><span>Coming January 2027</span></div><div class="nm">More projects coming soon</div><div class="bt"></div></div></div><h3>More projects coming soon</h3><p>New AI products and tools I am building now. Check back in January.</p></div></div>
   <h2 class="grp">More Case Studies</h2><p class="undr">Independent product rescues and UX evaluations, not affiliated with the companies named.</p>
-  <ul class="list">${MORE.map(m => `<li><a href="${esc(m.links[0][1])}"${ext(m.links[0][1])}><b>${esc(m.name)}</b><span>${esc(m.what)}</span><i>${esc(m.tag)} ${OUT}</i></a></li>`).join("")}</ul>
+  <ul class="list">${MORE.map(m => `<li><a href="${esc(m.links[0][1])}"${ext(m.links[0][1])}><b>${esc(m.name)}</b><span>${esc(m.what)}</span><i>${esc(m.tag)} ${OUT}</i></a></li>`).join("")}</ul></section>
+  <section id="w-builds"><h2 class="grp">AI Builds</h2><p class="undr">Working products I designed and built with AI tools, from the idea and PRD to a live app.</p>
+  <div class="cards">${BUILDS.map((b, i) => buildCard(b, i + 3)).join("")}</div></section>
+  <section id="w-docs"><h2 class="grp">Documents</h2><p class="undr">Every document in one place: ${DOCS.reduce((s, g) => s + g[2].length, 0)} files across ${DOCS.length} case studies, plus my resume and the Claude artifacts behind the prototypes.</p>
+  <div class="docs"><div class="dg"><h3>Resume</h3><div class="dls">${dl(["PDF", "Varun Kumar Resume", "2 pp", P.resume])}</div></div>
+  ${DOCS.map(([h, pg, l]) => `<div class="dg"><h3>${pg ? `<a href="${esc(pg)}" target="_blank" rel="noopener">${esc(h)} ${OUT}</a>` : esc(h)}</h3><div class="dls">${l.map(dl).join("")}</div></div>`).join("")}</div>
+  <h3 class="tgh">Claude Artifacts</h3><p class="undr">Interactive versions of the case studies and prototypes.</p>
+  <div class="docs">${ARTS.map(([h, l]) => `<div class="dg"><h3>${esc(h)}</h3><div class="dls">${l.map(dl).join("")}</div></div>`).join("")}</div>
+  <h3 class="tgh">GitHub</h3><p class="undr">The work behind each case study and app is open: decks, PRDs, code and prompts.</p>
+  <div class="repos">${REPOS().map(([n, d, u]) => `<a href="${u}" target="_blank" rel="noopener"><span class="rt"><b>${esc(n)}</b><em>Public</em></span><span class="rd">${esc(d)}</span></a>`).join("")}</div></section>
+  <section id="w-exp"><h2 class="grp">Experience</h2><p class="undr">15+ years close to the customer and the data, across operations, analytics and business analysis.</p>
+  <ol class="edu tl">${TIMELINE.map(([o, r, d]) => `<li><b>${esc(o)}</b><span>${esc(r)}</span><span class="d">${esc(d)}</span></li>`).join("")}</ol>
+  <div class="rol"><ul>${JOBS.map(j => `<li><div><h3>${esc(j.org)}</h3><p class="when">${esc(j.when)}</p></div><div>${j.roles.map(([r, d]) => `<div class="rr"><h4>${esc(r)}</h4><p>${esc(d)}</p></div>`).join("")}</div></li>`).join("")}</ul></div>
+  <p class="skn"><a class="link" href="${P.resume}"${RA}>Download My Resume</a></p></section>
   </div>`;
 }
 
-function about() {
-  const steps = [
+const ABOUT_STEPS = () => [
     ["AI PM", "I Am Moving Into Product Management.", `In Airtribe's AI-First Product Management program I did ${scored.length} mentor-scored projects, ${fives} scored 5/5, and ${tops} were marked Top Submission by mentors. One more is awaiting its score. I also build working apps with AI, such as WorkRadar, ThikanawithAI and Split with friends.`],
     ["Amex", "11+ Years At American Express.", "As Lead Account Analyst in Global New Accounts I lead root cause analysis on recurring customer issues, forecast call and chat volumes, drive automation and own chat and call flows, and work on AML reviews and fraud risk assessments."],
     ["Analyst", "I Write Requirements Teams Can Build From.", "With the GBI team on the American Express Canada website I did requirements gathering, process mapping, gap analysis, user stories, BRDs and stakeholder management."],
     ["Ops", "15+ Years Close To Customers.", "I started in customer chat and calls at iEnergizer, supported UK telecom customers at FIS Global on the Vodafone UK account, then ran US chat operations at American Express."]
   ];
-  const repos = [
+const REPOS = () => [
     ["pm-portfolio", "Every case study, deck, report and my resume, in one place.", P.repo],
     ["Work-radar", "AI work-prioritisation dashboard for managers.", "https://github.com/varunkumar1989/Work-radar"],
     ["Thikana", "Trip-to-stay recommender in English or Hinglish.", "https://github.com/varunkumar1989/Thikana"],
     ["Split-Bill", "Group-trip expense splitter with a full PRD.", "https://github.com/varunkumar1989/Split-Bill"],
     ["Gpt-handbook-DSA", "AI-First Data Engineer and GenAI learning handbooks.", "https://github.com/varunkumar1989/Gpt-handbook-DSA"]
   ];
-  return `<div class="w">
-  <section class="ab"><h1>I Turn Customer Problems Into Product Decisions, And Now I Build Them With AI.</h1><img class="por" src="assets/profile.png" alt="Portrait of Varun Kumar" width="400" height="400"></section>
-  <ol class="steps">${steps.map(([b, s, p]) => `<li><b>${esc(b)}</b><p><strong>${esc(s)}</strong>${esc(p)}</p></li>`).join("")}</ol>
+
+function education() {
+  return `<div class="w ed">
+  <h1 class="t">Education</h1><p class="lead2">Always building the toolkit: a computer applications degree, the Airtribe AI-First Product Management program and hands-on data analytics.</p>
   <section class="aw"><h2>From The Airtribe Mentors</h2><ul><li><b>${scored.length}</b><span>mentor-scored projects, Cohort 43</span></li><li><b>${fives} of ${scored.length}</b><span>mentor-scored projects scored 5/5</span></li><li><b>${tops}</b><span>projects marked Top Submission by mentors</span></li></ul></section>
-  <div class="sec2"><h2>Career Timeline</h2></div>
-  <ol class="edu tl">${TIMELINE.map(([o, r, d]) => `<li><b>${esc(o)}</b><span>${esc(r)}</span><span class="d">${esc(d)}</span></li>`).join("")}</ol>
-  <div class="sec"><h2>Experience</h2><a class="link" href="${P.resume}"${RA}>Download My Resume</a></div>
-  <p class="lead2">15+ years across operations, analytics and business analysis.</p>
-  <div class="rol"><ul>${JOBS.map(j => `<li><div><h3>${esc(j.org)}</h3><p class="when">${esc(j.when)}</p></div><div>${j.roles.map(([r, d]) => `<div class="rr"><h4>${esc(r)}</h4><p>${esc(d)}</p></div>`).join("")}</div></li>`).join("")}</ul></div>
-  <section class="str"><div class="sec2"><h2>What I Bring</h2></div><ul>${SKILLS.map(([k, v]) => `<li><h3>${esc(k)}</h3><p>${esc(v)}</p></li>`).join("")}</ul></section>
-  <div class="sec2"><h2>Education and Learning</h2></div>
+  <div class="sec2"><h2>Degree And School</h2></div>
   <ul class="edu">${EDU.map(([k, v]) => `<li><b>${esc(k)}</b><span>${esc(v)}</span></li>`).join("")}</ul>
-  </div>
-  ${tools()}
-  <div class="w"><div class="sec"><h2>GitHub</h2><a class="link" href="${P.repo}" target="_blank" rel="noopener">Open My Portfolio Repository</a></div>
-  <p class="lead2">The work behind each case study and app is open: decks, PRDs, code and prompts.</p>
-  <div class="repos">${repos.map(([n, d, u]) => `<a href="${u}" target="_blank" rel="noopener"><span class="rt"><b>${esc(n)}</b><em>Public</em></span><span class="rd">${esc(d)}</span></a>`).join("")}</div></div>`;
+  <div class="sec2"><h2>Programs And Learning</h2><p>What each program covered.</p></div>
+  <div class="skg">${PROGRAMS.map(([h, s, l]) => `<section><h2>${esc(h)}</h2><p>${esc(s)}</p><ul>${l.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section>`).join("")}</div>
+  <p class="skn"><a class="link" href="#work">See The Airtribe Case Studies</a></p></div>`;
+}
+
+function resume() {
+  return `<div class="w rsm">
+  <h1 class="t">Resume</h1><p class="lead2">Product Manager · Senior Business Analyst. 15+ years in operations and analytics, 11+ at American Express. Two pages, ATS-friendly.</p>
+  <div class="cta"><a class="go" href="${P.resume}"${RA}>Download The PDF ${AR}</a><a class="link" href="${P.resume}" target="_blank" rel="noopener">Open In A New Tab</a><a class="link" href="#contact">Contact Me</a></div>
+  <div class="sec2"><h2>What's In The Resume</h2></div>
+  <ul class="rpts">${RESUME_POINTS.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+  <p class="skn"><a class="link" href="#work" data-jump="w-exp">See My Experience</a></p></div>`;
 }
 
 function skills() {
@@ -131,14 +152,15 @@ function skills() {
   return `<div class="w sk">
   <h1 class="t">Skills</h1><p class="lead2">${n} skills I have learned so far, from 15+ years in operations and analytics, 11+ of them at American Express, and the Airtribe AI-First Product Management program.</p>
   <div class="skg">${SKILLSET.map(([h, s, l]) => `<section><h2>${esc(h)}</h2><p>${esc(s)}</p><ul>${l.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section>`).join("")}</div>
-  <p class="skn"><a class="link" href="#work">See these skills in my case studies</a></p></div>`;
+  <p class="skn"><a class="link" href="#work">See These Skills In My Case Studies</a></p></div>
+  ${tools()}`;
 }
 
 function contact() {
   return `<div class="w con">
   <h1 class="t">Say Hello</h1><p class="lead2">Write to me about a Product Manager, AI Product Manager, APM or Senior Business Analyst role, ideally in fintech and BFSI.</p>
   <a class="mail" href="mailto:${esc(P.email)}">${esc(P.email)}</a>
-  <div class="ways"><button class="link" id="copy" type="button">Copy Email</button><a class="link" href="${P.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a class="link" href="${P.repo}" target="_blank" rel="noopener">GitHub</a><a class="link" href="${P.resume}"${RA}>Resume</a><a class="link" href="tel:${esc(P.phone.replace(/\s/g, ""))}">Call ${esc(P.phone)}</a></div>
+  <div class="ways"><button class="link" id="copy" type="button">Copy Email</button><a class="link" href="${P.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a class="link" href="${P.repo}" target="_blank" rel="noopener">GitHub</a><a class="link" href="${P.resume}"${RA}>Resume</a><a class="link" href="tel:${esc(P.phone.replace(/\s/g, ""))}">Call ${esc(P.phone)}</a><a class="link" href="https://wa.me/${esc(P.phone.replace(/\D/g, ""))}" target="_blank" rel="noopener">WhatsApp</a></div>
   </div>`;
 }
 
@@ -171,28 +193,33 @@ function detail(p) {
 }
 
 const footer = () => `<footer class="foot"><div class="w ftop"><p>Looking for Product Manager, AI Product Manager, APM and Senior Business Analyst roles, ideally in fintech and BFSI.</p>
-  <nav aria-label="Footer"><div><h2>Pages</h2><ul><li><a href="#home">Home</a></li><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul></div>
+  <nav aria-label="Footer"><div><h2>Pages</h2><ul><li><a href="#home">Home</a></li><li><a href="#work">Work</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#resume">Resume</a></li><li><a href="#contact">Contact</a></li></ul></div>
   <div><h2>Elsewhere</h2><ul><li><a href="${P.linkedin}" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="${P.repo}" target="_blank" rel="noopener">GitHub</a></li><li><a href="${P.resume}"${RA}>Resume</a></li></ul></div>
   <div><h2>Contact</h2><ul><li><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></li><li><a href="tel:${esc(P.phone.replace(/\s/g, ""))}">${esc(P.phone)}</a></li><li>${esc(P.location)}</li></ul></div></nav></div>
   <div class="w word" aria-hidden="true"><p>Varun Kumar</p></div></footer>`;
 
-let spy;
+let spy, pendingJump = "";
 function render() {
-  const id = location.hash.slice(1) || "home";
+  let id = location.hash.slice(1) || "home";
+  const toAbout = id === "about"; if (toAbout) id = "home";
   const p = byId(id);
-  const view = p ? "case" : ["work", "about", "skills", "contact"].includes(id) ? id : "home";
-  app.innerHTML = (p ? detail(p) : view === "work" ? work() : view === "about" ? about() : view === "skills" ? skills() : view === "contact" ? contact() : home()) + footer();
+  const view = p ? "case" : ["work", "education", "skills", "resume", "contact"].includes(id) ? id : "home";
+  app.innerHTML = (p ? detail(p) : view === "work" ? work() : view === "education" ? education() : view === "skills" ? skills() : view === "resume" ? resume() : view === "contact" ? contact() : home()) + footer();
   document.title = p ? `${p.name} case study · Varun Kumar` : view === "home" ? "Varun Kumar · Product Manager portfolio" : `${view[0].toUpperCase() + view.slice(1)} · Varun Kumar`;
   document.querySelectorAll("#menu a").forEach(a => { const h = a.getAttribute("href").slice(1); if (h === (p ? "work" : view)) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
-  window.scrollTo({ top: 0, behavior: "instant" });
+  if (toAbout) document.getElementById("about-me")?.scrollIntoView(); else if (pendingJump) { document.getElementById(pendingJump)?.scrollIntoView(); pendingJump = ""; } else window.scrollTo({ top: 0, behavior: "instant" });
   if (spy) spy.disconnect();
-  if (p) {
+  if (p || view === "work") {
     const btns = [...document.querySelectorAll(".jump button")];
     spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) btns.forEach(b => b.toggleAttribute("aria-current", b.dataset.to === e.target.id)); }), { rootMargin: "-30% 0px -60% 0px" });
     btns.forEach(b => { const s = document.getElementById(b.dataset.to); if (s) spy.observe(s); });
   }
 }
 document.addEventListener("click", e => {
+  const dj = e.target.closest("[data-jump]");
+  if (dj) { pendingJump = dj.dataset.jump; if (location.hash === "#work") { e.preventDefault(); document.getElementById(pendingJump)?.scrollIntoView({ behavior: "smooth" }); pendingJump = ""; } return; }
+  const th = e.target.closest("#theme");
+  if (th) { const t = document.documentElement.dataset.theme === "light" ? "dark" : "light"; document.documentElement.dataset.theme = t; try { localStorage.setItem("vk-theme", t); } catch (_) {} th.setAttribute("aria-label", t === "light" ? "Switch to dark mode" : "Switch to light mode"); return; }
   const j = e.target.closest(".jump button");
   if (j) { const s = document.getElementById(j.dataset.to); if (s) s.scrollIntoView({ behavior: "smooth" }); return; }
   if (e.target.closest("#copy")) { navigator.clipboard?.writeText(P.email).then(() => { e.target.closest("#copy").textContent = "Email Copied"; }); }

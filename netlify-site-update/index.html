@@ -468,6 +468,12 @@
   }
 
   /* ---------- Added: filters, extra buttons, documents ---------- */
+  .nav-links a.nav-cta { border: 1px solid var(--heading); color: var(--heading); font-weight: 600; margin-left: 6px; }
+  .nav-links a.nav-cta:hover, .nav-links a.nav-cta.active { background: var(--heading); color: var(--bg, #fff); }
+  .work-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .work-jump a { font-size: 14px; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--heading); text-decoration: none; transition: border-color .2s; }
+  .work-jump a:hover { border-color: var(--amber); }
+  .work-jump a:first-child { background: var(--navy); border-color: var(--navy); color: #fff; }
   .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
   .filters button { font: inherit; font-size: 14px; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--heading); cursor: pointer; transition: background-color .2s, color .2s, border-color .2s; }
   .filters button:hover { border-color: var(--amber); }
@@ -550,12 +556,11 @@
     </a>
 
     <nav class="nav-links" id="navLinks" aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#case-studies">Case Studies</a>
-      <a href="#builds">AI Builds</a>
-      <a href="#experience">Experience</a>
-      <a href="#resume">Resume</a>
-      <a href="#contact">Contact</a>
+      <a href="#home" data-s="home about how">Home</a>
+      <a href="#case-studies" data-s="case-studies builds documents experience">Work</a>
+      <a href="#education" data-s="education">Education</a>
+      <a href="#skills" data-s="skills">Skills</a>
+      <a class="nav-cta" href="#resume" data-s="resume contact">Resume</a>
     </nav>
 
     <div class="nav-actions">
@@ -642,128 +647,12 @@
 </section>
 
 <!-- ================= SKILLS ================= -->
-<section id="skills">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Skills</span>
-      <h2 class="section-title">What I bring to a product team</h2>
-      <p class="section-lead">A blend of product craft, business analysis rigour and hands-on data and AI skills.</p>
-    </div>
-
-    <div class="skills-grid">
-      <div class="card skill-card reveal">
-        <div class="skill-head">
-          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></div>
-          <h3>Product Management</h3>
-        </div>
-        <ul class="skill-list">
-          <li>Product discovery</li>
-          <li>User research and interviews</li>
-          <li>Personas and segmentation</li>
-          <li>UX teardowns</li>
-          <li>UX and design collaboration</li>
-          <li>PRDs and user stories</li>
-          <li>RICE / ICE prioritisation</li>
-          <li>Roadmapping</li>
-          <li>Product launch</li>
-          <li>Growth and monetisation</li>
-          <li>Go-to-market (GTM)</li>
-          <li>Heuristic evaluation and clickable prototypes</li>
-        </ul>
-      </div>
-
-      <div class="card skill-card reveal">
-        <div class="skill-head">
-          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M10 6.5h4M17.5 10v4"/></svg></div>
-          <h3>Business Analysis</h3>
-        </div>
-        <ul class="skill-list">
-          <li>Requirements gathering</li>
-          <li>Process mapping</li>
-          <li>Gap analysis</li>
-          <li>Root cause analysis (5 Whys)</li>
-          <li>BRDs</li>
-          <li>Stakeholder management</li>
-          <li>Change management</li>
-          <li>Communication</li>
-        </ul>
-      </div>
-
-      <div class="card skill-card reveal">
-        <div class="skill-head">
-          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/></svg></div>
-          <h3>Analytics &amp; Metrics</h3>
-        </div>
-        <ul class="skill-list">
-          <li>North Star and KPI design</li>
-          <li>Guardrail metrics</li>
-          <li>Funnel and cohort analysis</li>
-          <li>A/B test design</li>
-          <li>Opportunity sizing</li>
-          <li>Volume forecasting and capacity planning</li>
-        </ul>
-      </div>
-
-      <div class="card skill-card reveal">
-        <div class="skill-head">
-          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg></div>
-          <h3>Data</h3>
-        </div>
-        <ul class="skill-list">
-          <li>SQL</li>
-          <li>Python</li>
-          <li>Advanced Excel</li>
-          <li>Power BI</li>
-          <li>AI-assisted analysis</li>
-          <li>Machine learning (learning)</li>
-        </ul>
-      </div>
-
-      <div class="card skill-card reveal">
-        <div class="skill-head">
-          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
-          <h3>Tech &amp; AI</h3>
-        </div>
-        <ul class="skill-list">
-          <li>Tech 101 and system design basics</li>
-          <li>LLMs</li>
-          <li>RAG</li>
-          <li>AI foundations</li>
-          <li>Agentic AI</li>
-          <li>Prompt engineering</li>
-          <li>Vibe coding for PMs</li>
-          <li>Automation</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="card tools-card reveal">
-      <div class="skill-head">
-        <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
-        <h3>Tools</h3>
-      </div>
-      <div class="pills">
-        <span class="pill">Figma</span>
-        <span class="pill">Jira</span>
-        <span class="pill">Confluence</span>
-        <span class="pill">Notion</span>
-        <span class="pill">Miro</span>
-        <span class="pill">Claude Code</span>
-        <span class="pill">ChatGPT</span>
-        <span class="pill">Codex</span>
-        <span class="pill">Wispr Flow</span>
-        <span class="pill">Power BI</span>
-        <span class="pill">Excel</span>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ================= CASE STUDIES ================= -->
 <section id="case-studies" class="alt">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow">Case Studies</span>
+      <nav class="work-jump" aria-label="Parts of my work"><a href="#case-studies">Case Studies</a><a href="#builds">AI Builds</a><a href="#documents">Documents</a><a href="#experience">Experience</a></nav>
+      <span class="eyebrow">Work · Case Studies</span>
       <h2 class="section-title">16 product problems, end to end</h2>
       <p class="section-lead">Product strategy, UX evaluations, product rescues and clickable prototypes. Each one goes from research and root cause to solutions, priorities and success metrics, with the full documents attached.</p>
       <div class="filters" role="group" aria-label="Filter case studies"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="product" aria-pressed="false">Product strategy</button><button type="button" data-f="ux" aria-pressed="false">UX evaluation</button><button type="button" data-f="rescue" aria-pressed="false">Product rescue</button><button type="button" data-f="proto" aria-pressed="false">Prototypes</button></div>
@@ -1547,8 +1436,164 @@
   </div>
 </section>
 
+<section id="skills" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Skills</span>
+      <h2 class="section-title">What I bring to a product team</h2>
+      <p class="section-lead">74 skills and tools I have learned so far, from 15+ years in operations and analytics, 11+ of them at American Express, and the Airtribe AI-First Product Management program.</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="card skill-card reveal">
+        <div class="skill-head">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <h3>Product Management</h3>
+        </div>
+        <ul class="skill-list">
+          <li>Product discovery</li>
+          <li>User research and interviews</li>
+          <li>Personas and segmentation</li>
+          <li>Jobs to be done (JTBD)</li>
+          <li>UX teardowns</li>
+          <li>Heuristic evaluation</li>
+          <li>PRDs and user stories</li>
+          <li>RICE and ICE prioritisation</li>
+          <li>Roadmapping</li>
+          <li>MVP scoping</li>
+          <li>Product launch</li>
+          <li>Go-to-market (GTM)</li>
+          <li>Growth loops and monetisation</li>
+          <li>Clickable prototypes</li>
+          <li>Working with design teams</li>
+          <li>PM communication</li>
+        </ul>
+      </div>
+
+      <div class="card skill-card reveal">
+        <div class="skill-head">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M10 6.5h4M17.5 10v4"/></svg></div>
+          <h3>Business Analysis</h3>
+        </div>
+        <ul class="skill-list">
+          <li>Requirements gathering</li>
+          <li>Process mapping</li>
+          <li>Gap analysis</li>
+          <li>Root cause analysis (5 Whys)</li>
+          <li>BRDs</li>
+          <li>User stories</li>
+          <li>Stakeholder management</li>
+          <li>Change management</li>
+          <li>Training teams on process changes</li>
+        </ul>
+      </div>
+
+      <div class="card skill-card reveal">
+        <div class="skill-head">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/></svg></div>
+          <h3>Analytics &amp; Metrics</h3>
+        </div>
+        <ul class="skill-list">
+          <li>North Star and KPI trees</li>
+          <li>Guardrail metrics</li>
+          <li>Funnel analysis</li>
+          <li>Cohort and retention analysis</li>
+          <li>A/B test design</li>
+          <li>Opportunity sizing</li>
+          <li>Volume forecasting</li>
+          <li>Capacity planning</li>
+        </ul>
+      </div>
+
+      <div class="card skill-card reveal">
+        <div class="skill-head">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg></div>
+          <h3>Data</h3>
+        </div>
+        <ul class="skill-list">
+          <li>SQL</li>
+          <li>Python</li>
+          <li>Advanced Excel</li>
+          <li>Google Sheets</li>
+          <li>Power BI</li>
+          <li>Mixpanel</li>
+          <li>AI-assisted analysis</li>
+          <li>Machine learning (learning now)</li>
+        </ul>
+      </div>
+
+      <div class="card skill-card reveal">
+        <div class="skill-head">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+          <h3>Tech &amp; AI</h3>
+        </div>
+        <ul class="skill-list">
+          <li>AI foundations</li>
+          <li>LLMs</li>
+          <li>RAG</li>
+          <li>Agentic AI</li>
+          <li>Prompt engineering</li>
+          <li>AI evaluation and guardrails</li>
+          <li>Tech 101 and system design basics</li>
+          <li>Vibe coding</li>
+          <li>n8n workflow automation</li>
+        </ul>
+      </div>
+      <div class="card skill-card reveal">
+        <div class="skill-head">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg></div>
+          <h3>Beyond Product</h3>
+        </div>
+        <ul class="skill-list">
+          <li>Sales</li>
+          <li>Social media marketing</li>
+          <li>Video editing</li>
+        </ul>
+      </div>
+      <div class="card skill-card reveal">
+        <div class="skill-head">
+          <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
+          <h3>Domain</h3>
+        </div>
+        <ul class="skill-list">
+          <li>Fintech and card operations</li>
+          <li>Global New Accounts</li>
+          <li>AML reviews</li>
+          <li>Fraud risk assessment</li>
+          <li>Time-sensitive verification</li>
+          <li>Chat and call flow design</li>
+          <li>Complaint resolution</li>
+          <li>Telecom customer support</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card tools-card reveal">
+      <div class="skill-head">
+        <div class="skill-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+        <h3>Tools</h3>
+      </div>
+      <div class="pills">
+        <span class="pill">Figma</span>
+        <span class="pill">Jira</span>
+        <span class="pill">Confluence</span>
+        <span class="pill">Notion</span>
+        <span class="pill">Miro</span>
+        <span class="pill">Claude Code</span>
+        <span class="pill">ChatGPT</span>
+        <span class="pill">Codex</span>
+        <span class="pill">Lovable</span>
+        <span class="pill">Wispr Flow</span>
+        <span class="pill">GitHub</span>
+        <span class="pill">Vercel</span>
+        <span class="pill">Netlify</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= RESUME ================= -->
-<section id="resume" class="alt">
+<section id="resume">
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">Resume</span>
@@ -1579,7 +1624,7 @@
 </section>
 
 <!-- ================= CONTACT ================= -->
-<section id="contact">
+<section id="contact" class="alt">
   <div class="container">
     <div class="contact-box reveal">
       <span class="eyebrow" style="color:var(--amber)">Contact</span>
@@ -1693,7 +1738,7 @@
     var so = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (en.isIntersecting) {
-          navLinks.forEach(function (a) { a.classList.toggle("active", a.getAttribute("href") === "#" + en.target.id); });
+          navLinks.forEach(function (a) { a.classList.toggle("active", (" " + (a.dataset.s || a.getAttribute("href").slice(1)) + " ").indexOf(" " + en.target.id + " ") > -1); });
         }
       });
     }, { rootMargin: "-45% 0px -50% 0px" });
