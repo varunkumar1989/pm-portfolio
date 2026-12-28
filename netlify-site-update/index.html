@@ -44,7 +44,7 @@
     --navy: #1F3864;
     --navy-deep: #15284A;
     --amber: #E9A23B;
-    --amber-strong: #C9831B;
+    --amber-strong: #8F5A00;
     --amber-soft: #FDF3E3;
 
     --bg: #FFFFFF;
@@ -342,10 +342,10 @@
   .pao-col { background: var(--bg-alt); border-radius: 12px; padding: 20px; border: 1px solid var(--border); }
   .pao-label {
     display: flex; align-items: center; gap: 8px;
-    font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+    font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
     color: var(--heading); margin-bottom: 10px;
   }
-  .pao-label i { width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center; font-style: normal; font-size: 12px; }
+  .pao-label i { width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center; font-style: normal; font-size: 13px; }
   .pao-col.problem .pao-label i { background: #FDE8E8; color: #B42318; }
   .pao-col.approach .pao-label i { background: #E6EEFB; color: var(--navy); }
   .pao-col.outcome .pao-label i { background: #E3F6EA; color: #1C7C45; }
@@ -386,12 +386,12 @@
   .tl-card ul li { position: relative; padding-left: 18px; color: var(--text-muted); font-size: 15px; margin-bottom: 6px; }
   .tl-card ul li::before { content: "▸"; position: absolute; left: 0; color: var(--amber); }
   .tl-earlier { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
-  .tl-earlier-label { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; color: var(--text-muted); margin-bottom: 8px; }
+  .tl-earlier-label { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; color: var(--text-muted); margin-bottom: 8px; }
 
   /* ---------- Education ---------- */
   .edu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
   .edu-card { padding: 26px; display: flex; flex-direction: column; }
-  .edu-kind { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; color: var(--amber-strong); margin-bottom: 10px; }
+  .edu-kind { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; color: var(--amber-strong); margin-bottom: 10px; }
   .edu-card h3 { font-size: 19px; font-weight: 800; margin-bottom: 6px; }
   .edu-sub { color: var(--text-muted); font-size: 15px; margin-bottom: 14px; }
   .edu-card .pills { gap: 7px; margin-top: auto; }
@@ -496,7 +496,7 @@
   /* ---------- Merged from the portfolio app: highlights, how I work, final submissions, artifacts, resume ---------- */
   .hl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 36px; }
   .hl-card { padding: 20px 22px; }
-  .hl-card .hl-n { font-size: 12px; font-weight: 800; letter-spacing: .12em; color: var(--amber-strong); margin-bottom: 6px; }
+  .hl-card .hl-n { font-size: 13px; font-weight: 800; letter-spacing: .12em; color: var(--amber-strong); margin-bottom: 6px; }
   .hl-card p { color: var(--text-muted); font-size: 15.5px; }
   .hl-card strong { color: var(--heading); }
   .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
@@ -530,6 +530,12 @@
   .build-links .btn { padding: 8px 14px; font-size: 14px; }
   .build-card.soon { border: 2px dashed var(--border); background: transparent; box-shadow: none; justify-content: center; }
   .sub-head-gap { margin-top: 48px; }
+  .resume-summary { padding: 28px; }
+  .resume-summary h3 { font-size: 20px; font-weight: 800; color: var(--heading); margin: 0 0 12px; }
+  .resume-summary ul { margin: 0 0 22px; padding-left: 20px; color: var(--text); }
+  .resume-summary li { margin: 6px 0; }
+  .tl-meta { flex-wrap: wrap; gap: 4px 12px; }
+  .tl-date { white-space: normal; }
 </style>
 </head>
 
@@ -545,12 +551,9 @@
 
     <nav class="nav-links" id="navLinks" aria-label="Main">
       <a href="#about">About</a>
-      <a href="#skills">Skills</a>
       <a href="#case-studies">Case Studies</a>
       <a href="#builds">AI Builds</a>
-      <a href="#documents">Documents</a>
       <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
       <a href="#resume">Resume</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -574,7 +577,7 @@
 <section class="hero" id="home">
   <div class="hero-grid-bg"></div>
   <div class="container">
-    <div class="hero-badge reveal"><span class="dot"></span> Open to Product Manager, APM &amp; Senior Business Analyst roles</div>
+    <div class="hero-badge reveal"><span class="dot"></span> Open to Product Manager, AI PM, APM &amp; Senior Business Analyst roles in fintech and BFSI</div>
     <div class="hero-name reveal">
       <img src="profile.jpg" alt="Varun Kumar" class="hero-photo" width="128" height="128" decoding="async" fetchpriority="high">
       <h1>Varun Kumar<span>.</span></h1>
@@ -584,14 +587,14 @@
       <span>Senior Business Analyst</span><span class="sep">|</span>
       <span>AI &amp; Data-Driven Product Thinking</span>
     </div>
-    <p class="hero-line reveal">Turning customer problems into product decisions, backed by 15+ years on the front line.</p>
+    <p class="hero-line reveal">Turning customer problems into product decisions, backed by 15+ years in operations and analytics, 11+ of them at American Express. 9 of 11 mentor-scored Airtribe projects scored 5/5, and 7 were marked Top Submission by mentors.</p>
     <div class="hero-cta reveal">
       <a href="#case-studies" class="btn btn-primary">
         View Case Studies
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
       </a>
       <a href="#contact" class="btn btn-outline">Contact Me</a>
-      <a href="Varun_Kumar_Resume.pdf" class="btn btn-outline" target="_blank" rel="noopener">View Resume</a>
+      <a href="Varun_Kumar_Resume.pdf" class="btn btn-outline" download>Download Resume</a>
     </div>
   </div>
 </section>
@@ -1353,12 +1356,6 @@
         <p>n8n workflow that masks personal details, labels feedback with an LLM and emails a weekly top-3 summary. 87% label accuracy on a hand-checked sample.</p>
         <div class="build-links"><a class="btn btn-navy" href="https://varun-kumar-portfolio-kohl.vercel.app/#feedback-workflow" target="_blank" rel="noopener">Case study</a><a class="btn btn-ghost" href="https://github.com/varunkumar1989/pm-portfolio/tree/main/customer-feedback-workflow" target="_blank" rel="noopener">Workflow files</a></div>
       </article>
-      <article class="card build-card reveal soon">
-        <div class="case-num">COMING JANUARY 2027</div>
-        <h3>More projects coming soon</h3>
-        <p>New AI products and tools I am building now. Check back in January.</p>
-        
-      </article>
     </div>
 
     <h3 class="sub-head reveal sub-head-gap">More Airtribe projects, mentor-scored</h3>
@@ -1423,7 +1420,7 @@
         <div class="card tl-card">
           <div class="tl-meta">
             <h3>American Express</h3>
-            <span class="tl-date">2015 - Present</span>
+            <span class="tl-date">July 2015 - Present</span>
           </div>
           <div class="tl-loc">Gurugram</div>
           <div class="tl-role">Lead Account Analyst, Global New Accounts</div>
@@ -1455,8 +1452,8 @@
         <span class="tl-dot"></span>
         <div class="card tl-card">
           <div class="tl-meta">
-            <h3>FIS</h3>
-            <span class="tl-date">Vodafone UK account</span>
+            <h3>FIS Global (Vodafone UK account)</h3>
+            <span class="tl-date">About 9 months [DATES: TODO]</span>
           </div>
           <div class="tl-role" style="margin-top:10px">Senior Associate</div>
           <ul>
@@ -1470,7 +1467,7 @@
         <div class="card tl-card">
           <div class="tl-meta">
             <h3>iEnergizer</h3>
-            <span class="tl-date">4 years</span>
+            <span class="tl-date">About 4 years [DATES: TODO]</span>
           </div>
           <div class="tl-role" style="margin-top:10px">Customer Service Specialist</div>
           <ul>
@@ -1559,9 +1556,17 @@
       <p class="section-lead">15+ years in operations and analytics, 11+ at American Express. Two pages, ATS-friendly.</p>
     </div>
     <div class="resume-wrap reveal">
-      <object class="resume-frame" data="Varun_Kumar_Resume.pdf" type="application/pdf" aria-label="Varun Kumar resume PDF">
-        <p class="pdf-fallback" style="padding:32px;text-align:center">Your browser can't show the PDF here. <a href="Varun_Kumar_Resume.pdf" target="_blank" rel="noopener">Open the resume PDF</a>.</p>
-      </object>
+      <div class="card resume-summary">
+        <h3>What's in the resume</h3>
+        <ul>
+          <li>15+ years in operations and analytics, 11+ at American Express</li>
+          <li>Lead Account Analyst, Global New Accounts: root cause analysis, volume forecasting, chat and call flows, automation</li>
+          <li>Requirements, process maps, gap analysis, user stories and BRDs with the GBI team for the Canada website</li>
+          <li>Airtribe AI-First Product Management: 9 of 11 mentor-scored projects scored 5/5, 7 marked Top Submission</li>
+          <li>AI builds: WorkRadar, ThikanawithAI, Split with friends and a customer feedback workflow in n8n</li>
+        </ul>
+        <a class="btn btn-primary" href="Varun_Kumar_Resume.pdf" download>Download the 2-page PDF</a>
+      </div>
       <div class="card resume-side">
         <h3>Varun Kumar</h3>
         <p>Lead Account Analyst, Global New Accounts, American Express. Open to Product Manager, APM and Senior Business Analyst roles.</p>
