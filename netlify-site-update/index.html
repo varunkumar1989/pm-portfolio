@@ -471,6 +471,16 @@
   /* ---------- Added: filters, extra buttons, documents ---------- */
   .nav-links a.nav-cta { border: 1px solid var(--heading); color: var(--heading); font-weight: 600; margin-left: 6px; }
   .nav-links a.nav-cta:hover, .nav-links a.nav-cta.active { background: var(--heading); color: var(--bg, #fff); }
+  .wtabs-bar { position: sticky; top: 68px; z-index: 40; background: var(--bg-alt); border-bottom: 1px solid var(--border); padding: 14px 0; }
+  .wtabs-bar .work-jump { margin: 0; }
+  .wtabs-bar .work-jump a:first-child { background: var(--surface); border-color: var(--border); color: var(--heading); }
+  .wtabs-bar .work-jump a[aria-selected="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+  :root[data-theme="dark"] .wtabs-bar .work-jump a[aria-selected="true"] { background: var(--amber); border-color: var(--amber); color: #1A1406; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .wtabs-bar .work-jump a[aria-selected="true"] { background: var(--amber); border-color: var(--amber); color: #1A1406; } }
+  section.wpanel[hidden] { display: none; }
+  .cases > .see-all { grid-column: 1 / -1; justify-self: center; margin-top: 10px; }
+  @media (max-width: 560px) { .wtabs-bar .work-jump { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .wtabs-bar .work-jump a { flex: 0 0 auto; padding: 7px 13px; } .wtabs-bar { padding: 10px 0; } }
+  section.wpanel { padding-top: 48px; }
   .work-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
   .work-jump a { font-size: 14px; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--heading); text-decoration: none; transition: border-color .2s; }
   .work-jump a:hover { border-color: var(--amber); }
@@ -486,6 +496,27 @@
   .see-more[open] > summary { margin-bottom: 22px; }
   .top-skills { margin-top: 8px; }
   .top-skills .pill { font-size: 15px; padding: 9px 16px; }
+  /* compact case cards: first one featured, the rest in a grid */
+  .cases { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .cases .case { padding: 22px; display: flex; flex-direction: column; }
+  .cases .case .case-top { margin-bottom: 14px; flex-direction: column; gap: 10px; }
+  .cases .case h3 { font-size: 19px; }
+  .cases .case .case-sub { font-size: 15px; }
+  .cases .case .pao { display: none; }
+  .cases .case .case-bottom { margin-top: auto; padding-top: 14px; }
+  .cases .case .case-bottom > .frameworks { display: none; }
+  .cases .case .case-bottom > .case-link { padding: 9px 14px; font-size: 14px; }
+  .cases .case .case-actions { width: 100%; }
+  .cases .case .case-actions .btn { padding: 9px 14px; font-size: 14px; }
+  .cases .case .case-actions .btn:not(.case-link) { display: none; }
+  .cases .case.featured { grid-column: 1 / -1; padding: 30px; }
+  .cases .case.featured .case-top { flex-direction: row; }
+  .cases .case.featured h3 { font-size: clamp(22px, 2.6vw, 28px); }
+  .cases .case.featured .pao { display: grid; margin-bottom: 18px; }
+  .cases .case.featured .case-bottom > .frameworks { display: flex; }
+  .cases .case.featured .case-actions .btn:not(.case-link) { display: inline-flex; }
+  @media (max-width: 900px) { .cases { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .cases { grid-template-columns: minmax(0, 1fr); } .cases .case.featured .case-top { flex-direction: column; } .cases .case.featured .pao, .cases .case.featured .case-bottom > .frameworks { display: none; } }
   .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
   .filters button { font: inherit; font-size: 14px; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--heading); cursor: pointer; transition: background-color .2s, color .2s, border-color .2s; }
   .filters button:hover { border-color: var(--amber); }
@@ -660,10 +691,10 @@
 
 <!-- ================= SKILLS ================= -->
 <!-- ================= CASE STUDIES ================= -->
-<section id="case-studies" class="alt">
+<div class="wtabs-bar" id="work"><div class="container"><nav class="work-jump" role="tablist" aria-label="Parts of my work"><a href="#case-studies" role="tab" aria-selected="true">Case Studies</a><a href="#builds" role="tab">AI Builds</a><a href="#documents" role="tab">Documents</a><a href="#experience" role="tab">Experience</a></nav></div></div>
+<section id="case-studies" class="alt wpanel">
   <div class="container">
     <div class="section-head reveal">
-      <nav class="work-jump" aria-label="Parts of my work"><a href="#case-studies">Case Studies</a><a href="#builds">AI Builds</a><a href="#documents">Documents</a><a href="#experience">Experience</a></nav>
       <span class="eyebrow">Work · Case Studies</span>
       <h2 class="section-title">16 case studies, end to end</h2>
       <p class="section-lead">6 Airtribe core assignments and 10 independent case studies. Product strategy, UX evaluations, product rescues and clickable prototypes. Each one goes from research and root cause to solutions, priorities and success metrics, with the full documents attached. The other 6 Airtribe core assignments are under AI Builds.</p>
@@ -674,7 +705,7 @@
     <div class="cases">
 
       <!-- zepto -->
-      <article class="card case reveal" data-cat="product">
+      <article class="card case reveal featured" data-cat="product">
         <div class="case-top">
           <div>
             <div class="case-num">CASE 01</div>
@@ -1208,7 +1239,7 @@
 
 
 <!-- ================= AI BUILDS & NEWER PROJECTS (added Dec 2026) ================= -->
-<section id="builds">
+<section id="builds" class="wpanel">
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">AI Builds &amp; Live Tools</span>
@@ -1293,7 +1324,7 @@
 
 
 <!-- ================= DOCUMENTS ================= -->
-<section id="documents">
+<section id="documents" class="wpanel">
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">Documents &amp; Links</span>
@@ -1311,7 +1342,7 @@
 </section>
 
 <!-- ================= EXPERIENCE ================= -->
-<section id="experience" class="alt">
+<section id="experience" class="alt wpanel">
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">Experience</span>
@@ -1771,7 +1802,7 @@
     var shown = 0;
     cases.forEach(function (c) {
       var show = f === "all" || (c.dataset.cat || "").split(" ").indexOf(f) > -1;
-      if (show && f === "all" && !allOpen && shown >= 6) show = false;
+      if (show && f === "all" && !allOpen && shown >= 7) show = false;
       if (show) shown++;
       c.hidden = !show; if (show) { n++; c.classList.add("visible"); }
     });
@@ -1785,6 +1816,22 @@
   if (mbtn) mbtn.addEventListener("click", function () { allOpen = true; applyFilter("all"); });
   fbtns.forEach(function (b) { b.addEventListener("click", function () { applyFilter(b.dataset.f); }); });
   applyFilter("all");
+})();
+</script>
+<script>
+(function(){
+  var P=["case-studies","builds","documents","experience"];
+  var bar=document.getElementById("work");
+  function show(id,scroll){
+    P.forEach(function(p){var e=document.getElementById(p);if(e)e.hidden=(p!==id);
+      if(e&&p===id)e.querySelectorAll(".reveal").forEach(function(r){r.classList.add("visible")});});
+    bar.querySelectorAll("a").forEach(function(a){a.setAttribute("aria-selected",a.getAttribute("href")==="#"+id?"true":"false")});
+    if(scroll){var y=bar.getBoundingClientRect().top+scrollY-68;scrollTo({top:y,behavior:"smooth"});}
+  }
+  document.addEventListener("click",function(e){var a=e.target.closest('a[href^="#"]');if(!a)return;
+    var id=a.getAttribute("href").slice(1);if(id==="work")id="case-studies";
+    if(P.indexOf(id)<0)return;e.preventDefault();show(id,true);history.replaceState(null,"","#"+id);});
+  var h=location.hash.slice(1);show(P.indexOf(h)>=0?h:"case-studies",P.indexOf(h)>=0);
 })();
 </script>
 </body>
