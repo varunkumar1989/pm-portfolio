@@ -311,6 +311,7 @@ const SKILLS = [
 ];
 
 // Skills page. Sources: his Oct 2026 resume site, one-page resumes, Airtribe projects, his builds and Amex roles.
+const TOPSKILLS = ["Product discovery", "PRDs and user stories", "RICE and ICE prioritisation", "Roadmapping", "Requirements gathering", "Process mapping", "Root cause analysis (5 Whys)", "Stakeholder management", "Funnel analysis", "A/B test design", "SQL", "Agentic AI"];
 const SKILLSET = [
   ["Product Management", "What I use to find the right problem and ship the right thing.", ["Product discovery", "User research and interviews", "Personas and segmentation", "Jobs to be done (JTBD)", "UX teardowns", "Heuristic evaluation", "PRDs and user stories", "RICE and ICE prioritisation", "Roadmapping", "MVP scoping", "Product launch", "Go-to-market (GTM)", "Growth loops and monetisation", "Clickable prototypes", "Working with design teams", "PM communication"]],
   ["Business Analysis", "What I have done for 11+ years with operations and tech teams.", ["Requirements gathering", "Process mapping", "Gap analysis", "Root cause analysis (5 Whys)", "BRDs", "User stories", "Stakeholder management", "Change management", "Training teams on process changes"]],
@@ -352,3 +353,60 @@ const RESUME_POINTS = [
   "Airtribe AI-First Product Management: 9 of 11 mentor-scored projects scored 5/5, 7 marked Top Submission",
   "AI builds: WorkRadar, ThikanawithAI, Split with friends and a customer feedback workflow in n8n"
 ];
+
+// Link fixes, Dec 28 2026. The live Netlify site lost its sub-pages and most PDFs, and the
+// Claude artifacts sit in another account, so visitors could not open them. Each old link
+// points to a working copy (hosted on this site under cs/, or a public site), or to null,
+// which shows as "Available on request".
+const NL = "https://varun-resume-pm.netlify.app/", CA = "https://claude.ai/artifact/";
+const FIX = {
+  [NL + "case-studies/Zepto_AOV.pdf"]: null,
+  [NL + "case-studies/Zepto_AOV_Assignment_Varun_Kumar.pdf"]: "cs/zepto/Zepto_AOV_Varun_detailed_16_slide.pdf",
+  [NL + "case-studies/Zepto_AOV_Varun_Kumar_10_Slides.pdf"]: "cs/zepto/Zepto_AOV_Varun_10_Slides.pdf",
+  [NL + "case-studies/Uber_Find_My_Ride.pdf"]: "cs/uber/Uber_Find_My_Ride_Case_Study_5_Page.pdf",
+  [NL + "case-studies/Uber_Find_My_Ride_Detailed.pdf"]: null,
+  [NL + "case-studies/Nykaa_UX_Analysis.pdf"]: null,
+  [NL + "case-studies/Nykaa_UX_Teardown_7_Slides.pdf"]: "cs/nykaa/Nykaa_UX_Analysis_Final_PPT.pdf",
+  [NL + "case-studies/SkillOS_Product_Strategy.pdf"]: null,
+  [NL + "case-studies/SkillOS_Detailed_Presentation.pdf"]: "cs/skillos/SkillOS_PS_Presentation_Detailed.pdf",
+  [NL + "work/noon/Noon_UAE_UX_Heuristic_Evaluation.pdf"]: "cs/noon/Noon_UAE_UX_Heuristic_Evaluation.pdf",
+  [NL + "work/klook/Klook_UX_Evaluation_Redesign.pdf"]: "cs/klook/Klook_UX_Evaluation_Redesign.pdf",
+  [NL + "work/oyo/OYO_UX_Evaluation_v3_10_Pages.pdf"]: "cs/oyo/OYO_UX_Evaluation_v3_10_Pages.pdf",
+  [NL + "work/oyo/OYO_UX_Evaluation_v3_Detailed_Report.pdf"]: "cs/oyo/OYO_UX_Evaluation_v3_Detailed_Report.pdf",
+  [NL + "work/oyo-app/OYO_UX_Evaluation_9_Pages_Varun_Kumar.pdf"]: null,
+  [NL + "work/oyo-app/OYO_UX_Detailed_Report_Varun_Kumar.pdf"]: null,
+  [NL + "work/oyo/index.html"]: "cs/oyo/",
+  [NL + "work/oyo-v3/index.html"]: "https://oyo-varun-v3.netlify.app/",
+  [NL + "work/oyo-app/index.html"]: "cs/oyo-booking/",
+  [NL + "work/zomato/Zomato_UX_10_Slides_Varun_Kumar.pdf"]: "cs/zomato/Zomato_UX_10_Slides_Varun_Kumar.pdf",
+  [NL + "work/zomato/Zomato_UX_Detailed_Report_Varun_Kumar.pdf"]: "cs/zomato/Zomato_UX_Detailed_Report_Varun_Kumar.pdf",
+  [NL + "work/zomato/index.html"]: "cs/zomato/",
+  [NL + "work/zomato-funnel/Zomato_Funnel_Retention_Brief.pdf"]: GH + "zomato-funnel-retention/Zomato_Funnel_Retention_Brief.pdf",
+  [NL + "work/zomato-funnel/Zomato_Funnel_Retention_Detailed.pdf"]: GH + "zomato-funnel-retention/Zomato_Funnel_Retention_Detailed.pdf",
+  [NL + "work/slack/Slack_Channel_Creation_UX_7_Pages.pdf"]: "cs/slack-channel/Slack_Channel_Creation_UX_7_Pages.pdf",
+  [NL + "work/slack/Slack_UX_Detailed_Report_37_Pages.pdf"]: "cs/slack-channel/Slack_UX_Detailed_Report_37_Pages.pdf",
+  [NL + "work/slack/index.html"]: "cs/slack-channel/",
+  [NL + "work/snapdeal/Snapdeal_Promise_7_Pages_Varun_Kumar.pdf"]: "cs/snapdeal/Snapdeal_Promise_7_Pages_Varun_Kumar.pdf",
+  [NL + "work/ravi-meena/index.html"]: "https://ravi-meena.netlify.app/",
+  [NL + "work/ravi-sip/index.html"]: "https://ravi-meena.netlify.app/",
+  [NL + "work/meena-tatkal/index.html"]: "https://ravi-meena.netlify.app/",
+  [NL + "projects/zepto/index.html"]: "cs/zepto/", [NL + "projects/uber/index.html"]: "cs/uber/",
+  [NL + "projects/nykaa/index.html"]: "cs/nykaa/", [NL + "projects/skillos/index.html"]: "cs/skillos/",
+  [NL + "projects/noon/index.html"]: "cs/noon/", [NL + "projects/klook/index.html"]: "cs/klook/",
+  [NL + "projects/oyo/index.html"]: "cs/oyo/", [NL + "projects/zomato/index.html"]: "cs/zomato/",
+  [NL + "projects/slack/index.html"]: "cs/slack-channel/",
+  [CA + "X16m61bmq12RqtwcoXgvqB"]: "cs/oyo/", [CA + "GmZ4yAiPZKHGvhjAvpmEGD"]: "https://oyo-varun-v3.netlify.app/",
+  [CA + "Q6QratWmqF4DymaNvhp2Vm"]: "cs/oyo-booking/", [CA + "NL8yiaHhdPBHo8Gx5SPfBL"]: "cs/zomato/",
+  [CA + "4tWSkwPvATYBeSuX7fBeac"]: "https://zomato-varun.netlify.app/", [CA + "WnJNSE1AYzAQHhnBinYGzt"]: "cs/noon/",
+  [CA + "NgvkYSWfS4hdnmYe1kjYhf"]: "cs/klook/", [CA + "5C6J3f9tkuNsRa1DzTHA9W"]: "cs/slack-channel/",
+  [CA + "6opkweHAf8ZHoMTcuYQWQQ"]: "cs/slack-onboarding/", [CA + "2w4JAjPQP3aG5RoKatLUzd"]: "https://ravi-meena.netlify.app/",
+  [CA + "P81Sr8spcgg9GJ3fdHa4cV"]: "https://ravi-meena.netlify.app/", [CA + "YY3u6Q7XtSVMQUye8MvLmJ"]: "https://ravi-meena.netlify.app/"
+};
+// Any other Netlify sub-page or Claude artifact is not public right now.
+const fixU = u => u in FIX ? FIX[u] : (u.startsWith(NL + "projects/") || u.startsWith(NL + "work/") || u.startsWith(NL + "case-studies/") || u.startsWith(CA)) ? null : u;
+[...AIRTRIBE, ...MORE, ...BUILDS].forEach(x => x.links = x.links.map(([t, u]) => [t, fixU(u)]));
+DOCS.forEach(g => { g[1] = g[1] && fixU(g[1]); g[2].forEach(l => l[3] = fixU(l[3])); });
+ARTS.forEach(g => g[1].forEach(l => l[3] = fixU(l[3])));
+// Better first links for the independent case studies, now that copies are hosted here.
+const firstLink = { "Zomato customer and partner UX": ["Interactive prototype", "cs/zomato/"], "Slack channel creation": ["Prototype", "cs/slack-channel/"], "Noon UAE first-time buyer": ["Case study", "cs/noon/"], "Klook multi-option booking": ["Case study", "cs/klook/"] };
+MORE.forEach(m => { if (firstLink[m.name]) m.links.unshift(firstLink[m.name]); });
