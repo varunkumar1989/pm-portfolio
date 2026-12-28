@@ -10,8 +10,8 @@ const byId = id => AIRTRIBE.find(p => p.id === id);
 const short = p => p.title.includes(":") ? p.title.split(":").slice(1).join(":").trim().replace(/^./, c => c.toUpperCase()) : p.title;
 const result = p => p.score != null ? `${p.score}/5${p.top ? " · Top submission" : ""}` : p.status;
 const colour = i => PAL[i % PAL.length];
-const cover = (i, meta, name, badge, cls = "") => { const [c, k] = colour(i); return `<div class="cv ${cls}" style="--c:${c};--k:${k}"><div class="m">${meta}</div><div class="nm">${esc(name)}</div>${badge ? `<span class="sc">${esc(badge)}</span>` : "<span></span>"}</div>`; };
-const caseCover = (p, cls) => cover(AIRTRIBE.indexOf(p), `<span>${esc(p.co)}</span><span>${esc(p.when)}</span>`, p.name, p.score != null ? result(p) : "Awaiting score", cls);
+const cover = (i, meta, name, badges = [], cls = "", big = "") => { const [c, k] = colour(i); return `<div class="cv ${cls}" style="--c:${c};--k:${k}"><div class="m">${meta}</div><div class="nm">${esc(name)}</div><div class="bt"><span class="bg">${badges.map(b => `<span class="sc">${esc(b)}</span>`).join("")}</span>${big ? `<span class="bigs">${esc(big)}</span>` : ""}</div></div>`; };
+const caseCover = (p, cls) => cover(AIRTRIBE.indexOf(p), `<span>${esc(p.co)}</span><span>${esc(p.when)}</span>`, p.name, p.score != null ? (p.top ? ["Top submission"] : ["Mentor scored"]) : ["Awaiting score"], cls, p.score != null ? p.score + "/5" : "");
 const pill = ([t, u], cls = "link") => `<a class="${cls}" href="${esc(u)}"${ext(u)}${u.endsWith(".pdf") && !u.startsWith("http") ? " download" : ""}>${esc(t)}</a>`;
 const RA = P.resume.startsWith("http") ? ' target="_blank" rel="noopener"' : " download";
 const scored = AIRTRIBE.filter(p => p.score != null);
@@ -23,10 +23,20 @@ function home() {
   const sel = ["workradar", "pulsereel", "quickbite"].map(byId);
   const builds = BUILDS.filter(b => !b.links.some(l => l[1].startsWith("#"))).slice(0, 4);
   return `
-  <section class="hero">
-    <div class="w"><h1>I Turn Customer Problems Into Product Decisions, Backed By 15+ Years In Operations And Analytics</h1>
-    <p class="sub">${esc(P.role)}, building with AI</p>
-    <p class="open">${esc(P.status)}</p></div>
+  <section class="hero w">
+    <div class="hx">
+      <p class="eye"><span class="dot"></span>Open to work · ${esc(P.location)}</p>
+      <h1>Varun Kumar, Product Manager And Senior Business Analyst</h1>
+      <p class="sub">15+ years in operations and analytics, 11+ of them at American Express. I turn customer problems into product decisions, and now I build them with AI.</p>
+      <p class="tgt"><b>Looking for</b> Product Manager, AI Product Manager, APM and Senior Business Analyst roles, ideally in fintech and BFSI.</p>
+      <div class="cta"><a class="go" href="${P.resume}"${RA}>Download Resume ${AR}</a><a class="link" href="mailto:${esc(P.email)}">Email Me</a><a class="link" href="${P.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a class="link" href="#work">See Case Studies</a></div>
+    </div>
+    <figure class="me"><img src="assets/profile.png" alt="Portrait of Varun Kumar" width="420" height="420"><figcaption><b>Lead Account Analyst, American Express</b><span>${esc(P.email)}</span><span>${esc(P.phone)}</span></figcaption></figure>
+  </section>
+  <div class="w"><ul class="proof">${STATS.map(([n, t, go]) => `<li><a href="#${go === "experience" ? "about" : "work"}"><b>${esc(n)}</b><span>${esc(t)}</span></a></li>`).join("")}</ul></div>
+
+  <div class="sec w"><h2>Top Submissions</h2><p class="sech">Mentor-scored work from Airtribe's AI-First Product Management program. Hover or swipe, then open one.</p></div>
+  <section class="topw">
     <div class="rail" id="rail">${rail.map(p => `<a href="#${p.id}" class="${p.id === "workradar" ? "on" : ""}" data-n="${esc(p.name)}" data-t="${esc(short(p))}" aria-label="${esc(p.name)} case study">${caseCover(p)}</a>`).join("")}</div>
     <p class="cap" id="cap"><b>WorkRadar</b><span>${esc(short(byId("workradar")))}</span><a class="go" href="#workradar">Read The Case Study ${AR}</a></p>
   </section>
@@ -57,11 +67,11 @@ function home() {
 
 function buildCard(b, i) {
   const u = b.links[0][1];
-  return `<div class="p"><a href="${esc(u)}"${ext(u)}><div class="pic" style="margin:0"><span class="orb" aria-hidden="true">${AR}</span>${cover(i, `<span>${esc(b.tag)}</span>`, b.name, "", "wide")}</div><h3>${esc(b.name)}</h3></a><p>${esc(b.what)}</p><div class="links" style="margin-top:20px">${b.links.map(l => pill(l)).join("")}</div></div>`;
+  return `<div class="p"><a href="${esc(u)}"${ext(u)}><div class="pic" style="margin:0"><span class="orb" aria-hidden="true">${AR}</span>${cover(i, `<span>${esc(b.tag)}</span>`, b.name, [b.links[0][0]], "wide")}</div><h3>${esc(b.name)}</h3></a><p>${esc(b.what)}</p><div class="links" style="margin-top:20px">${b.links.map(l => pill(l)).join("")}</div></div>`;
 }
 
 const TOOLS = ["SQL","Python","Excel","Power BI","Mixpanel","Figma","Jira","Confluence","Notion","Miro","n8n","Claude Code","ChatGPT","Codex","Vercel","GitHub"];
-const tools = () => `<section class="w tools"><div class="sec2"><h2>Tools I Build With</h2><p>From the first question to a working product.</p></div><ul>${TOOLS.map(t => `<li><i aria-hidden="true">${esc((t.includes(" ") ? t.split(" ").map(x => x[0]).join("") : t.slice(0, 2)).slice(0, 2))}</i><span>${esc(t)}</span></li>`).join("")}</ul></section>`;
+const tools = () => `<section class="w tools"><div class="sec2"><h2>Tools I Build With</h2><p>From the first question to a working product.</p></div><ul>${TOOLS.map(t => `<li><span>${esc(t)}</span></li>`).join("")}</ul></section>`;
 
 function work() {
   return `<div class="w">
@@ -69,7 +79,7 @@ function work() {
   <h2 class="grp">Airtribe Case Studies</h2><p class="undr">Twelve projects from Airtribe's AI-First Product Management program, Cohort 43, each reviewed by a mentor. ${fives} of the ${scored.length} scored projects got 5/5, and ${tops} were tagged Top submission.</p>
   <div class="cards">${AIRTRIBE.map((p, i) => `<a class="p${i === 0 ? " full" : ""}" href="#${p.id}"><div class="pic" style="margin:0"><span class="orb" aria-hidden="true">${AR}</span>${caseCover(p, "wide")}</div><h3>${esc(p.name)}</h3><p>${esc(short(p))}</p><p class="mw">${esc(p.kind)} · ${esc(result(p))}</p></a>`).join("")}</div>
   <h2 class="grp">AI Builds</h2><p class="undr">Working products I designed and built with AI tools, from the idea and PRD to a live app.</p>
-  <div class="cards">${BUILDS.map((b, i) => buildCard(b, i + 3)).join("")}<div class="p soon"><div class="pic" style="margin:0"><div class="cv wide"><div class="m"><span>Coming January 2027</span></div><div class="nm">More projects coming soon</div><span></span></div></div><h3>More projects coming soon</h3><p>New AI products and tools I am building now. Check back in January.</p></div></div>
+  <div class="cards">${BUILDS.map((b, i) => buildCard(b, i + 3)).join("")}<div class="p soon"><div class="pic" style="margin:0"><div class="cv wide"><div class="m"><span>Coming January 2027</span></div><div class="nm">More projects coming soon</div><div class="bt"></div></div></div><h3>More projects coming soon</h3><p>New AI products and tools I am building now. Check back in January.</p></div></div>
   <h2 class="grp">More Case Studies</h2><p class="undr">Independent product rescues and UX evaluations, not affiliated with the companies named.</p>
   <ul class="list">${MORE.map(m => `<li><a href="${esc(m.links[0][1])}"${ext(m.links[0][1])}><b>${esc(m.name)}</b><span>${esc(m.what)}</span><i>${esc(m.tag)} ${OUT}</i></a></li>`).join("")}</ul>
   </div>`;
