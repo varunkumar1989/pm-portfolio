@@ -19,7 +19,7 @@ const STATS = [
   ["15+", "years in operations and analytics", "work"],
   ["11+", "years at American Express", "work"],
   ["9 of 11", "mentor-scored projects scored 5/5", "work"],
-  ["7", "projects marked Top Submission by mentors", "work"]
+  ["7", "Top Submissions in a cohort of about 100 to 120 learners", "work"]
 ];
 
 // Airtribe AI-First Product Management, Cohort 43 (2026). Rubrics and scores copied from the Airtribe dashboard.
@@ -350,7 +350,7 @@ const RESUME_POINTS = [
   "15+ years in operations and analytics, 11+ at American Express",
   "Lead Account Analyst, Global New Accounts: root cause analysis, volume forecasting, chat and call flows, automation",
   "Requirements, process maps, gap analysis, user stories and BRDs with the GBI team for the Canada website",
-  "Airtribe AI-First Product Management: 9 of 11 mentor-scored projects scored 5/5, 7 marked Top Submission",
+  "Airtribe AI-First Product Management: 9 of 11 mentor-scored projects scored 5/5, 7 marked Top Submission, in a cohort of about 100 to 120 learners",
   "AI builds: WorkRadar, ThikanawithAI, Split with friends and a customer feedback workflow in n8n"
 ];
 

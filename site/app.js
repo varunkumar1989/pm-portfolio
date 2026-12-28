@@ -97,7 +97,7 @@ function work() {
   return `<div class="w wk">
   <h1 class="t">Work</h1><p class="lead2">${AIRTRIBE.length + MORE.length} projects: ${AIRTRIBE.length} Airtribe core assignments and ${MORE.length} independent case studies, plus my AI builds, every document and my experience.</p>
   <nav class="jump wtabs" aria-label="Parts of my work"><div role="tablist">${tabs.map(([id, l], i) => `<button type="button" role="tab" data-tab="${id}"${i ? "" : " aria-current=\"true\""}>${esc(l)}</button>`).join("")}</div></nav>
-  <section id="w-case"><h2 class="grp">Airtribe Core Assignments</h2><p class="undr">${AIRTRIBE.length} core assignments in Airtribe's AI-First Product Management program, Cohort 43. ${scored.length} are mentor-scored: ${fives} scored 5/5, and ${tops} were marked Top Submission by mentors. The ${AIRTRIBE.length}th, the feedback workflow, is awaiting its score.</p>
+  <section id="w-case"><h2 class="grp">Airtribe Core Assignments</h2><p class="undr">${AIRTRIBE.length} core assignments in Airtribe's AI-First Product Management program, Cohort 43, a cohort of about 100 to 120 learners. ${scored.length} are mentor-scored: ${fives} scored 5/5, and ${tops} were marked Top Submission by mentors. The ${AIRTRIBE.length}th, the feedback workflow, is awaiting its score.</p>
   <div class="cards">${BEST.map((p, i) => `<a class="p${i === 0 ? " full" : ""}" href="#${p.id}"><div class="pic" style="margin:0"><span class="orb" aria-hidden="true">${AR}</span>${caseCover(p, "wide")}</div><h3>${esc(p.name)}</h3><p>${esc(short(p))}</p><p class="mw">${esc(p.kind)} · ${esc(result(p))}</p></a>`).join("")}</div>
   <details class="seeall"><summary><span>See All ${AIRTRIBE.length + MORE.length} Projects</span><em>${AIRTRIBE.length - BEST.length} more Airtribe assignments and ${MORE.length} independent case studies</em></summary>
   <div class="cards">${AIRTRIBE.filter(p => !BEST.includes(p)).map(p => `<a class="p" href="#${p.id}"><div class="pic" style="margin:0"><span class="orb" aria-hidden="true">${AR}</span>${caseCover(p, "wide")}</div><h3>${esc(p.name)}</h3><p>${esc(short(p))}</p><p class="mw">${esc(p.kind)} · ${esc(result(p))}</p></a>`).join("")}</div>
@@ -118,7 +118,7 @@ function work() {
 }
 
 const ABOUT_STEPS = () => [
-    ["AI PM", "I Am Moving Into Product Management.", `In Airtribe's AI-First Product Management program I did ${scored.length} mentor-scored projects, ${fives} scored 5/5, and ${tops} were marked Top Submission by mentors. One more is awaiting its score. I also build working apps with AI, such as WorkRadar, ThikanawithAI and Split with friends.`],
+    ["AI PM", "I Am Moving Into Product Management.", `In Airtribe's AI-First Product Management program I did ${scored.length} mentor-scored projects, ${fives} scored 5/5, and ${tops} were marked Top Submission by mentors, in a cohort of about 100 to 120 learners. One more is awaiting its score. I also build working apps with AI, such as WorkRadar, ThikanawithAI and Split with friends.`],
     ["Amex", "11+ Years At American Express.", "As Lead Account Analyst in Global New Accounts I lead root cause analysis on recurring customer issues, forecast call and chat volumes, drive automation and own chat and call flows, and work on AML reviews and fraud risk assessments."],
     ["Analyst", "I Write Requirements Teams Can Build From.", "With the GBI team on the American Express Canada website I did requirements gathering, process mapping, gap analysis, user stories, BRDs and stakeholder management."],
     ["Ops", "15+ Years Close To Customers.", "I started in customer chat and calls at iEnergizer, supported UK telecom customers at FIS Global on the Vodafone UK account, then ran US chat operations at American Express."]
@@ -134,7 +134,7 @@ const REPOS = () => [
 function education() {
   return `<div class="w ed">
   <h1 class="t">Education</h1><p class="lead2">Always building the toolkit: a computer applications degree, the Airtribe AI-First Product Management program and hands-on data analytics.</p>
-  <section class="aw"><h2>From The Airtribe Mentors</h2><ul><li><b>${scored.length}</b><span>mentor-scored projects, Cohort 43</span></li><li><b>${fives} of ${scored.length}</b><span>mentor-scored projects scored 5/5</span></li><li><b>${tops}</b><span>projects marked Top Submission by mentors</span></li></ul></section>
+  <section class="aw"><h2>From The Airtribe Mentors</h2><ul><li><b>${scored.length}</b><span>mentor-scored projects, Cohort 43</span></li><li><b>${fives} of ${scored.length}</b><span>mentor-scored projects scored 5/5</span></li><li><b>${tops}</b><span>projects marked Top Submission by mentors, in a cohort of about 100 to 120 learners</span></li></ul></section>
   <div class="sec2"><h2>Degree And School</h2></div>
   <ul class="edu">${EDU.map(([k, v]) => `<li><b>${esc(k)}</b><span>${esc(v)}</span></li>`).join("")}</ul>
   <div class="sec2"><h2>Programs And Learning</h2><p>What each program covered.</p></div>
