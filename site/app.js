@@ -23,8 +23,9 @@ const TIMELINE = [
 const scored = AIRTRIBE.filter(p => p.score != null);
 const fives = scored.filter(p => p.score === 5).length, tops = AIRTRIBE.filter(p => p.top).length;
 
+const cardGrid = list => `<div class="cards">${list.map((p, i) => `<a class="p${i === 0 ? " full" : ""}" href="#${p.id}"><div class="pic" style="margin:0"><span class="orb" aria-hidden="true">${AR}</span>${caseCover(p, "wide")}</div><h3>${esc(p.name)}</h3><p>${esc(short(p))}</p><p class="mw">${esc(p.kind)} · ${esc(result(p))}</p></a>`).join("")}</div>`;
 function home() {
-  const sel = ["workradar", "pulsereel", "quickbite"].map(byId);
+  const sel = ["workradar", "quickbite", "pulsereel", "airbnb", "zepto"].map(byId);
   return `
   <section class="hero w">
     <div class="hx">
@@ -38,11 +39,8 @@ function home() {
   </section>
   <div class="w"><ul class="proof">${STATS.map(([n, t, go]) => `<li><a href="#${go}"><b>${esc(n)}</b><span>${esc(t)}</span></a></li>`).join("")}</ul></div>
 
-  <div class="sec w"><h2>Selected Work</h2><a class="link" href="#work">See All Projects</a></div>
-  <section class="sel w" aria-label="Selected work">${sel.map((p, i) => `
-    <a class="p" href="#${p.id}"><div class="head"><div class="num" aria-hidden="true">0${i + 1}</div><div class="txt"><h3>${esc(p.name)}</h3><p>${esc(short(p))}</p><span class="go">Read The Case Study ${AR}</span></div></div>
-    <div class="pic"><span class="orb" aria-hidden="true">${AR}</span>${caseCover(p, "wide")}</div></a>`).join("")}
-  </section>
+  <div class="sec w"><h2>Selected Work</h2><a class="link" href="#work">See All 22 Projects</a></div>
+  <section class="w wk hsel" aria-label="Selected work">${cardGrid(sel)}</section>
 
   <details class="more"><summary class="w"><span>More About Me</span><em>Experience, how I work, skills and tools</em></summary>
   <section class="w"><div class="sec2"><h2>Companies And Kinds Of Work</h2></div>
@@ -98,7 +96,7 @@ function work() {
   <h1 class="t">Work</h1><p class="lead2">${AIRTRIBE.length + MORE.length} projects: ${AIRTRIBE.length} Airtribe core assignments and ${MORE.length} independent case studies, plus my AI builds, every document and my experience.</p>
   <nav class="jump wtabs" aria-label="Parts of my work"><div role="tablist">${tabs.map(([id, l], i) => `<button type="button" role="tab" data-tab="${id}"${i ? "" : " aria-current=\"true\""}>${esc(l)}</button>`).join("")}</div></nav>
   <section id="w-case"><h2 class="grp">Airtribe Core Assignments</h2><p class="undr">${AIRTRIBE.length} core assignments in Airtribe's AI-First Product Management program, Cohort 43, a cohort of about 100 to 120 learners. ${scored.length} are mentor-scored: ${fives} scored 5/5, and ${tops} were marked Top Submission by mentors. The ${AIRTRIBE.length}th, the feedback workflow, is awaiting its score.</p>
-  <div class="cards">${BEST.map((p, i) => `<a class="p${i === 0 ? " full" : ""}" href="#${p.id}"><div class="pic" style="margin:0"><span class="orb" aria-hidden="true">${AR}</span>${caseCover(p, "wide")}</div><h3>${esc(p.name)}</h3><p>${esc(short(p))}</p><p class="mw">${esc(p.kind)} · ${esc(result(p))}</p></a>`).join("")}</div>
+  ${cardGrid(BEST)}
   <details class="seeall"><summary><span>See All ${AIRTRIBE.length + MORE.length} Projects</span><em>${AIRTRIBE.length - BEST.length} more Airtribe assignments and ${MORE.length} independent case studies</em></summary>
   <div class="cards">${AIRTRIBE.filter(p => !BEST.includes(p)).map(p => `<a class="p" href="#${p.id}"><div class="pic" style="margin:0"><span class="orb" aria-hidden="true">${AR}</span>${caseCover(p, "wide")}</div><h3>${esc(p.name)}</h3><p>${esc(short(p))}</p><p class="mw">${esc(p.kind)} · ${esc(result(p))}</p></a>`).join("")}</div>
   <h2 class="grp">Independent Case Studies</h2><p class="undr">${MORE.length} product rescues and UX evaluations I did on my own, not affiliated with the companies named.</p>

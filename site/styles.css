@@ -536,3 +536,5 @@ details>summary::-webkit-details-marker{display:none}
 .wk .cards .full .cv.wide{aspect-ratio:2/1}
 .wk .cards .full .cv.wide .nm{font-size:clamp(28px,2.8vw,44px)}
 .wk>.t{padding-top:0}
+@media (max-width:760px){.wk .cards .full{grid-template-columns:minmax(0,1fr)}.wk .cards .full .cv.wide{aspect-ratio:16/9}.wk .cards .full .cv.wide .nm{font-size:clamp(28px,8vw,40px)}}
+.hsel .cards{padding-top:clamp(16px,2vw,24px)}

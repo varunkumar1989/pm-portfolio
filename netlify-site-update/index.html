@@ -524,6 +524,24 @@
   .spot .case-bottom { padding-top: 16px; }
   .spot .case-actions .btn { padding: 10px 16px; font-size: 14px; }
   @media (max-width: 560px) { .spot { padding: 22px; } .spot .case-top { flex-direction: column; } .spot .pao { grid-template-columns: minmax(0,1fr); } .spot .pao-col.approach, .spot .pao-col.outcome { display: none; } .spot .case-actions .btn { width: auto; flex: 1 1 45%; } }
+  .hs { padding: 56px 0 24px; }
+  .hs-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
+  .hs-head .section-title { margin: 0; }
+  .hs-all { font-weight: 700; color: var(--heading); text-decoration: none; border-bottom: 2px solid var(--amber); padding-bottom: 2px; }
+  .hs-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .hs-feat { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px 28px; align-items: center; padding: 26px 28px; border: 1px solid var(--amber); }
+  .hs-feat h3 { font-size: clamp(20px, 2.2vw, 26px); font-weight: 800; color: var(--heading); margin: 6px 0 8px; }
+  .hs-feat p { color: var(--text-muted); font-size: 15px; line-height: 1.6; max-width: 70ch; }
+  .hs-fbtn { display: flex; gap: 10px; flex-wrap: wrap; }
+  .hs-fbtn .btn { padding: 10px 16px; font-size: 14px; }
+  .hs-card { display: flex; flex-direction: column; gap: 6px; padding: 18px; text-decoration: none; color: inherit; transition: border-color .2s, transform .2s; }
+  .hs-card:hover { border-color: var(--amber); transform: translateY(-2px); }
+  .hs-area { font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--amber-strong); }
+  .hs-card h3 { font-size: 18px; font-weight: 800; color: var(--heading); }
+  .hs-card p { font-size: 14px; color: var(--text-muted); line-height: 1.5; }
+  .hs-meta { margin-top: auto; padding-top: 6px; font-size: 13px; color: var(--text-muted); }
+  @media (max-width: 900px) { .hs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hs-feat { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 560px) { .hs-card p { display: none; } .hs-card { padding: 14px; } .hs-feat { padding: 20px; } .hs-fbtn .btn { flex: 1 1 40%; justify-content: center; } }
   .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
   .filters button { font: inherit; font-size: 14px; font-weight: 600; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--heading); cursor: pointer; transition: background-color .2s, color .2s, border-color .2s; }
   .filters button:hover { border-color: var(--amber); }
@@ -606,7 +624,7 @@
     </a>
 
     <nav class="nav-links" id="navLinks" aria-label="Main">
-      <a href="#home" data-s="home about how">Home</a>
+      <a href="#home" data-s="home selected about how">Home</a>
       <a href="#case-studies" data-s="case-studies builds documents experience">Work</a>
       <a href="#education" data-s="education">Education</a>
       <a href="#skills" data-s="skills">Skills</a>
@@ -650,6 +668,30 @@
       </a>
       <a href="#contact" class="btn btn-outline">Contact Me</a>
       <a href="Varun_Kumar_Resume.pdf" class="btn btn-outline" download>Download Resume</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SELECTED WORK (home) ================= -->
+<section id="selected" class="hs">
+  <div class="container">
+    <div class="hs-head reveal"><h2 class="section-title">Selected work</h2><a class="hs-all" href="#case-studies">See all 22 projects →</a></div>
+    <div class="hs-grid">
+      <article class="card hs-feat reveal">
+        <div class="hs-ftxt">
+          <span class="case-num">FEATURED · AIRTRIBE · 5/5 · TOP SUBMISSION</span>
+          <h3>WorkRadar: what a manager should act on first, and why</h3>
+          <p>One morning screen sorts work from Slack, Jira, GitHub and email into Now, Next and Later, each with its reason. Fixed rules rank the work; the AI only writes a checked brief.</p>
+        </div>
+        <div class="hs-fbtn">
+          <a href="https://work-radar-jxzu.vercel.app/work-radar-v2/" class="btn btn-navy" target="_blank" rel="noopener">Live app <span class="arrow">→</span></a>
+          <a href="https://varun-kumar-portfolio-kohl.vercel.app/#workradar" class="btn btn-ghost" target="_blank" rel="noopener">Case study</a>
+        </div>
+      </article>
+        <a class="card hs-card reveal" href="https://varun-kumar-portfolio-kohl.vercel.app/#quickbite" target="_blank" rel="noopener"><span class="hs-area">Food delivery</span><h3>QuickBite</h3><p>Protect orders first while scaling to 20 lakh users</p><span class="hs-meta">Product and system design · 5/5 · Top submission</span></a>
+        <a class="card hs-card reveal" href="https://varun-kumar-portfolio-kohl.vercel.app/#pulsereel" target="_blank" rel="noopener"><span class="hs-area">Trust and safety</span><h3>PulseReel</h3><p>Telling a mobilizing rumour apart from an ordinary viral reel</p><span class="hs-meta">PRD · 5/5 · Top submission</span></a>
+        <a class="card hs-card reveal" href="https://varun-kumar-portfolio-kohl.vercel.app/#airbnb" target="_blank" rel="noopener"><span class="hs-area">Travel</span><h3>Airbnb India</h3><p>Turning one booking into many users</p><span class="hs-meta">Product-led growth strategy · 5/5 · Top submission</span></a>
+        <a class="card hs-card reveal" href="https://varun-kumar-portfolio-kohl.vercel.app/#zepto" target="_blank" rel="noopener"><span class="hs-area">Quick commerce</span><h3>Zepto</h3><p>Grow the basket without slowing Zepto down</p><span class="hs-meta">Growth strategy · team project · 5/5 · Top submission</span></a>
     </div>
   </div>
 </section>
