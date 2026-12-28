@@ -59,7 +59,7 @@ function home() {
   <section class="w"><div class="sec2"><h2>Companies And Kinds Of Work</h2></div>
     <h3 class="tgh">Employers</h3><ul class="tiles">${[["American Express","Lead Account Analyst · 11+ years"],["FIS Global (Vodafone UK account)","Senior Associate"],["iEnergizer","Customer Service Specialist"]].map(([b, s]) => `<li class="on"><b>${esc(b)}</b><span>${esc(s)}</span></li>`).join("")}</ul>
     <h3 class="tgh">Kinds Of Work</h3><ul class="tiles">${[["New accounts","Card onboarding"],["AML reviews","Compliance"],["Fraud risk","Risk assessment"],["Chat and call flows","Operations"],["Volume forecasting","Analytics"],["BRDs and user stories","Business analysis"]].map(([b, s]) => `<li class="pf"><b>${esc(b)}</b><span>${esc(s)}</span></li>`).join("")}</ul>
-    <h3 class="tgh">Education And Learning</h3><ul class="tiles">${[["Airtribe","AI-First Product Management"],["Sikkim Manipal University","BCA, 2008 to 2011"]].map(([b, s]) => `<li class="on"><b>${esc(b)}</b><span>${esc(s)}</span></li>`).join("")}</ul>
+    <h3 class="tgh">Education and Learning</h3><ul class="tiles">${[["Airtribe","AI-First Product Management"],["Sikkim Manipal University","BCA, 2008 to 2011"]].map(([b, s]) => `<li class="on"><b>${esc(b)}</b><span>${esc(s)}</span></li>`).join("")}</ul>
     <p class="undr">Where I have worked, the kind of work I did there, and where I studied.</p></section>
 
   <section class="w role"><h2>I Work Where Customer Problems Meet Product Decisions, Turning Messy Operations Into Clear Requirements.</h2>
@@ -117,7 +117,7 @@ function about() {
   <p class="lead2">15+ years across operations, analytics and business analysis.</p>
   <div class="rol"><ul>${JOBS.map(j => `<li><div><h3>${esc(j.org)}</h3><p class="when">${esc(j.when)}</p></div><div>${j.roles.map(([r, d]) => `<div class="rr"><h4>${esc(r)}</h4><p>${esc(d)}</p></div>`).join("")}</div></li>`).join("")}</ul></div>
   <section class="str"><div class="sec2"><h2>What I Bring</h2></div><ul>${SKILLS.map(([k, v]) => `<li><h3>${esc(k)}</h3><p>${esc(v)}</p></li>`).join("")}</ul></section>
-  <div class="sec2"><h2>Education And Learning</h2></div>
+  <div class="sec2"><h2>Education and Learning</h2></div>
   <ul class="edu">${EDU.map(([k, v]) => `<li><b>${esc(k)}</b><span>${esc(v)}</span></li>`).join("")}</ul>
   </div>
   ${tools()}
