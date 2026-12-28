@@ -242,5 +242,8 @@ document.addEventListener("mouseover", e => { const a = e.target.closest(".rail 
 document.addEventListener("focusin", e => { const a = e.target.closest(".rail a"); if (a) pick(a); });
 addEventListener("scroll", () => document.documentElement.classList.toggle("scr", scrollY > 8), { passive: true });
 addEventListener("hashchange", render);
+const setNavH = () => { const n = document.querySelector(".nav"); if (n) document.documentElement.style.setProperty("--navh", n.getBoundingClientRect().height + "px"); };
+addEventListener("resize", setNavH);
 render();
+setNavH();
 }

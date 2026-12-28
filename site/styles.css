@@ -538,3 +538,8 @@ details>summary::-webkit-details-marker{display:none}
 .wk>.t{padding-top:0}
 @media (max-width:760px){.wk .cards .full{grid-template-columns:minmax(0,1fr)}.wk .cards .full .cv.wide{aspect-ratio:16/9}.wk .cards .full .cv.wide .nm{font-size:clamp(28px,8vw,40px)}}
 .hsel .cards{padding-top:clamp(16px,2vw,24px)}
+/* Work tab bar: solid, flush under the main menu */
+.wtabs{top:var(--navh,var(--n))}
+.wtabs::before{background:var(--bg);box-shadow:0 1px 0 var(--line)}
+[data-theme=light] .wtabs::before{background:var(--bg)}
+.wk section{scroll-margin-top:calc(var(--navh,var(--n)) + 64px)}
