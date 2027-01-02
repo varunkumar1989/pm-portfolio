@@ -12,7 +12,7 @@ The case studies are course or independent projects, not shipped products. Numbe
 
 | What | Link |
 |---|---|
-| Resume (PDF, 2 pages) | [resume/](resume/) |
+| Resume (PDF, 1 page) | [site/assets/Varun_Kumar_Resume.pdf](site/assets/Varun_Kumar_Resume.pdf) |
 
 ## 2. Case studies: Airtribe AI-First Product Management (2026)
 
