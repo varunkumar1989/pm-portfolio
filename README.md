@@ -16,14 +16,14 @@ The case studies are course or independent projects, not shipped products. Numbe
 
 ## 2. Case studies: Airtribe AI-First Product Management (2026)
 
-Mentor-scored: 9 of 11 scored projects at 5/5, 7 tagged Top submission. The feedback workflow has no numeric score and was rated Outstanding by the mentor.
+Mentor-scored: 10 of 12 scored projects at 5/5, 8 tagged Top submission.
 
 | Project | Type | Month | Score |
 |---|---|---|---|
 | [QuickBite: product and system design](quickbite-system-design/) | System design | Dec 2026 | 5/5 · Top |
 | [PulseReel Flashpoint](pulsereel-flashpoint/) | PRD (trust and safety) + live demo | Dec 2026 | 5/5 · Top |
 | [WorkRadar: AI work-prioritisation dashboard](workradar-ai-dashboard/) | AI product build | Dec 2026 | 5/5 · Top |
-| [Customer feedback workflow](customer-feedback-workflow/) | n8n + LLM automation | Dec 2026 | Rated Outstanding by mentor |
+| [Customer feedback workflow](customer-feedback-workflow/) | n8n + LLM automation | Dec 2026 | 5/5 · Top |
 | [Airbnb India: product-led growth](airbnb-india-plg/) | Growth strategy | Nov 2026 | 5/5 · Top |
 | [Zomato: funnel and retention](zomato-funnel-retention/) | Analytics | Nov 2026 | 5/5 |
 | [VitaFit FitStreak](vitafit-fitstreak-prd/) | PRD + decision deck | Nov 2026 | 4.8/5 |
