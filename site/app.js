@@ -11,7 +11,7 @@ const short = p => p.title.includes(":") ? p.title.split(":").slice(1).join(":")
 const result = p => p.score != null ? `${p.score}/5${p.top ? " · Top submission" : ""}` : p.status;
 const colour = i => PAL[i % PAL.length];
 const cover = (i, meta, name, badges = [], cls = "", big = "") => { const [c, k] = colour(i); return `<div class="cv ${cls}" style="--c:${c};--k:${k}"><div class="m">${meta}</div><div class="nm">${esc(name)}</div><div class="bt"><span class="bg">${badges.map(b => `<span class="sc">${esc(b)}</span>`).join("")}</span>${big ? `<span class="bigs">${esc(big)}</span>` : ""}</div></div>`; };
-const caseCover = (p, cls) => cover(AIRTRIBE.indexOf(p), `<span>${esc(p.co)}</span><span>${esc(p.when)}</span>`, p.name, p.score != null ? (p.top ? ["Top submission"] : ["Mentor scored"]) : ["Awaiting score"], cls, p.score != null ? p.score + "/5" : "");
+const caseCover = (p, cls) => cover(AIRTRIBE.indexOf(p), `<span>${esc(p.co)}</span><span>${esc(p.when)}</span>`, p.name, p.score != null ? (p.top ? ["Top submission"] : ["Mentor scored"]) : [p.rating ? "Rated " + p.rating : "Awaiting score"], cls, p.score != null ? p.score + "/5" : "");
 const pill = ([t, u], cls = "link") => !u ? `<span class="${cls} na" title="Available on request">${esc(t)}: on request</span>` : `<a class="${cls}" href="${esc(u)}"${ext(u)}${u.endsWith(".pdf") && !u.startsWith("http") ? " download" : ""}>${esc(t)}</a>`;
 const RA = P.resume.startsWith("http") ? ' target="_blank" rel="noopener"' : " download";
 // Dates marked [DATES: TODO] are not confirmed yet; replace them when Varun supplies exact months.
@@ -95,7 +95,7 @@ function work() {
   return `<div class="w wk">
   <h1 class="t">Work</h1><p class="lead2">${AIRTRIBE.length + MORE.length} projects: ${AIRTRIBE.length} Airtribe core assignments and ${MORE.length} independent case studies, plus my AI builds, every document and my experience.</p>
   <nav class="jump wtabs" aria-label="Parts of my work"><div role="tablist">${tabs.map(([id, l], i) => `<button type="button" role="tab" data-tab="${id}"${i ? "" : " aria-current=\"true\""}>${esc(l)}</button>`).join("")}</div></nav>
-  <section id="w-case"><h2 class="grp">Airtribe Core Assignments</h2><p class="undr">${AIRTRIBE.length} core assignments in Airtribe's AI-First Product Management program, Cohort 43, a cohort of about 100 to 120 learners. ${scored.length} are mentor-scored: ${fives} scored 5/5, and ${tops} were marked Top Submission by mentors. The ${AIRTRIBE.length}th, the feedback workflow, is awaiting its score.</p>
+  <section id="w-case"><h2 class="grp">Airtribe Core Assignments</h2><p class="undr">${AIRTRIBE.length} core assignments in Airtribe's AI-First Product Management program, Cohort 43, a cohort of about 100 to 120 learners. ${scored.length} are mentor-scored: ${fives} scored 5/5, and ${tops} were marked Top Submission by mentors. The ${AIRTRIBE.length}th, the feedback workflow, has no numeric score and was rated Outstanding by the mentor.</p>
   ${cardGrid(BEST)}
   <details class="seeall"><summary><span>See All ${AIRTRIBE.length + MORE.length} Projects</span><em>${AIRTRIBE.length - BEST.length} more Airtribe assignments and ${MORE.length} independent case studies</em></summary>
   <div class="cards">${AIRTRIBE.filter(p => !BEST.includes(p)).map(p => `<a class="p" href="#${p.id}"><div class="pic" style="margin:0"><span class="orb" aria-hidden="true">${AR}</span>${caseCover(p, "wide")}</div><h3>${esc(p.name)}</h3><p>${esc(short(p))}</p><p class="mw">${esc(p.kind)} · ${esc(result(p))}</p></a>`).join("")}</div>
@@ -116,7 +116,7 @@ function work() {
 }
 
 const ABOUT_STEPS = () => [
-    ["AI PM", "I Am Moving Into Product Management.", `In Airtribe's AI-First Product Management program I did ${scored.length} mentor-scored projects, ${fives} scored 5/5, and ${tops} were marked Top Submission by mentors, in a cohort of about 100 to 120 learners. One more is awaiting its score. I also build working apps with AI, such as WorkRadar, ThikanawithAI and Split with friends.`],
+    ["AI PM", "I Am Moving Into Product Management.", `In Airtribe's AI-First Product Management program I did ${scored.length} mentor-scored projects, ${fives} scored 5/5, and ${tops} were marked Top Submission by mentors, in a cohort of about 100 to 120 learners. One more, my n8n feedback workflow, was rated Outstanding by the mentor. I also build working apps with AI, such as WorkRadar, ThikanawithAI and Split with friends.`],
     ["Amex", "11+ Years At American Express.", "As Lead Account Analyst in Global New Accounts I lead root cause analysis on recurring customer issues, forecast call and chat volumes, drive automation and own chat and call flows, and work on AML reviews and fraud risk assessments."],
     ["Analyst", "I Write Requirements Teams Can Build From.", "With the GBI team on the American Express Canada website I did requirements gathering, process mapping, gap analysis, user stories, BRDs and stakeholder management."],
     ["Ops", "15+ Years Close To Customers.", "I started in customer chat and calls at iEnergizer, supported UK telecom customers at FIS Global on the Vodafone UK account, then ran US chat operations at American Express."]

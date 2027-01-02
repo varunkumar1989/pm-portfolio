@@ -256,12 +256,12 @@ const AIRTRIBE = [
   {
     id: "feedback-workflow", name: "Feedback workflow", co: "AI automation", kind: "n8n workflow with an LLM", when: "Dec 2026",
     title: "Customer Feedback Summary Workflow",
-    score: null, status: "Submitted Dec 24, awaiting mentor score", top: false,
+    score: null, rating: "Outstanding", status: "Rated Outstanding by the mentor (no numeric score)", top: false,
     brief: "Build a workflow that reads customer feedback from a Google Sheet and sends a weekly summary to Slack or email, with LLM classification, aggregation and a privacy guardrail.",
     rubric: [["Workflow setup and automation", 25], ["LLM processing and feedback classification", 25], ["Aggregation, summary and privacy guardrail", 25], ["Evaluation, accuracy and deliverables", 25]],
     problem: "Teams collect feedback from app reviews, surveys and support emails but rarely read all of it every week, so urgent issues sit next to praise and get missed.",
     did: ["n8n workflow that reads 40 feedback rows from Google Sheets every Monday at 9 AM IST, or on demand.", "Privacy guardrail runs before any AI step: names, emails and phone numbers are masked.", "An LLM labels each row with theme, sentiment and severity as strict JSON; counts by theme are done in code.", "Emails the product team a top-3 summary with a checked quote and an action for each theme.", "Accuracy: 87% on 15 rows, with labels AI-drafted and checked by hand."],
-    metrics: ["Label accuracy against hand-checked rows", "High-severity items flagged in the same week"], feedback: [], peers: [], learned: [],
+    metrics: ["Label accuracy against hand-checked rows", "High-severity items flagged in the same week"], feedback: ["Outstanding submission. It had all the details I was looking for (how it's built, workflows, guardrails, etc.)."], peers: [], learned: [],
     files: [["Workflow JSON, sample data and README", "https://github.com/varunkumar1989/pm-portfolio/tree/main/customer-feedback-workflow"]], links: []
   }
 ];
@@ -275,7 +275,7 @@ const BUILDS = [
     { name: "PM Master Handbook", what: "Interactive PM study system: 12 modules, 29 frameworks, 106 interview questions and a 444-page PDF, built from Markdown with a Python build script.", tag: "Personal build · Nov 2026", links: [["Live site", "https://pm-master-handbook-varun.netlify.app"]] },
   { name: "SkillNavora", what: "AI learning business I'm founding: WhatsApp enquiry assistant on a structured knowledge base, and the website's information architecture.", tag: "Founder · pre-launch", links: [["Website", "https://skillnavora.in"]] },
   { name: "AI-First Data Engineer Handbooks", what: "Learning library I curated: two paths (AI-First Data Engineer and GenAI Launchpad) covering SQL, Power BI, Python, ML, RAG, agents and evaluation, with practice links.", tag: "Learning library", links: [["Handbooks", "https://github.com/varunkumar1989/Gpt-handbook-DSA"]] },
-  { name: "Customer feedback workflow", what: "n8n workflow that masks personal details, classifies feedback with an LLM and emails a weekly top-3 summary. 87% label accuracy on a checked sample.", tag: "Airtribe · Submitted Dec 2026", links: [["Details", "#feedback-workflow"]] }
+  { name: "Customer feedback workflow", what: "n8n workflow that masks personal details, classifies feedback with an LLM and emails a weekly top-3 summary. 87% label accuracy on a checked sample.", tag: "Airtribe · Rated Outstanding by mentor", links: [["Details", "#feedback-workflow"]] }
 ];
 
 const MORE = [

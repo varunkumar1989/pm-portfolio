@@ -2,6 +2,12 @@
 
 > **Airtribe AI-First Product Management · December 2026**
 > Type: Automation (n8n workflow with an LLM) · Solo · Data: 40 made-up feedback rows for a fictional UPI wallet, "PocketPay"
+> Result: **rated Outstanding by the Airtribe mentor**
+
+## Mentor's remark
+> "Outstanding submission. It had all the details I was looking for (how it's built, workflows, guardrails, etc.)."
+>
+> Airtribe mentor, lightly cleaned for typos.
 
 ## The problem
 Feedback comes in from app reviews, in-app surveys and support emails. Reading 40+ comments by hand each week takes a product manager an hour or more, and urgent ones (money stuck, an account blocked) sit next to praise and get missed.
